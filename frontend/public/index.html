@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Sync: comparador de preços de supermercados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <h1>Market Sync</h1>
+      <p>Compare o preço de um produto no Atacadão, Carrefour, Mateus e Pão de Açúcar ao mesmo tempo.</p>
+    </div>
+    <form id="busca" class="busca" role="search">
+      <label for="termo" class="visualmente-oculto">Produto</label>
+      <input id="termo" name="termo" type="search" placeholder="arroz 5kg, café 500g, leite…" autocomplete="off" required>
+      <select id="ordenar" aria-label="Ordenar por">
+        <option value="preco">Menor preço</option>
+        <option value="preco_unitario">Menor preço por kg/L</option>
+        <option value="mercado">Mercado</option>
+      </select>
+      <button type="submit" id="botao-buscar">Comparar preços</button>
+    </form>
+  </header>
+
+  <section class="caixas" aria-labelledby="titulo-caixas">
+    <div class="caixas-cabecalho">
+      <h2 id="titulo-caixas">Mercados consultados</h2>
+      <p class="legenda">
+        <span class="luz luz-fechado"></span> respondendo
+        <span class="luz luz-meio_aberto"></span> testando recuperação
+        <span class="luz luz-aberto"></span> bloqueado pelo disjuntor
+      </p>
+    </div>
+    <ol id="lista-caixas" class="lista-caixas"></ol>
+  </section>
+
+  <main class="conteudo">
+    <section class="resultados" aria-live="polite">
+      <div id="aviso" class="aviso" hidden></div>
+      <div id="tempos" class="tempos" hidden></div>
+      <div id="melhor" class="melhor" hidden></div>
+      <div id="vazio" class="vazio">
+        <p>Digite um produto para ver o preço em cada mercado.</p>
+        <p class="sugestoes">Experimente:
+          <button type="button" class="sugestao">arroz 5kg</button>
+          <button type="button" class="sugestao">café 500g</button>
+          <button type="button" class="sugestao">leite integral</button>
+          <button type="button" class="sugestao">sabão em pó</button>
+        </p>
+      </div>
+      <ul id="produtos" class="produtos"></ul>
+    </section>
+
+    <aside class="registro" aria-labelledby="titulo-registro">
+      <div class="registro-cabecalho">
+        <h2 id="titulo-registro">Registro de chamadas</h2>
+        <button type="button" id="limpar-registro" class="link">Limpar</button>
+      </div>
+      <ol id="eventos" class="eventos"></ol>
+    </aside>
+  </main>
+
+  <template id="tpl-caixa">
+    <li class="caixa">
+      <div class="caixa-torre"><span class="caixa-numero"></span><span class="luz"></span></div>
+      <div class="caixa-corpo">
+        <h3 class="caixa-nome"></h3>
+        <p class="caixa-estado"></p>
+        <p class="caixa-detalhe"></p>
+        <details class="caixa-controles">
+          <summary>Simular falha</summary>
+          <div class="modos" role="group" aria-label="Modo de falha">
+            <button type="button" data-modo="normal">Normal</button>
+            <button type="button" data-modo="indisponivel">Fora do ar</button>
+            <button type="button" data-modo="sem_resposta">Sem resposta</button>
+            <button type="button" data-modo="intermitente">Instável</button>
+          </div>
+          <label class="atraso">Atraso <output>0 ms</output>
+            <input type="range" min="0" max="8000" step="250" value="0">
+          </label>
+          <label class="temporaria"><input type="checkbox"> Voltar ao normal após 20 s</label>
+          <button type="button" class="link resetar-circuito">Fechar o disjuntor manualmente</button>
+        </details>
+      </div>
+    </li>
+  </template>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

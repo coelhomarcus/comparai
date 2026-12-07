@@ -1,0 +1,2515 @@
+{
+ "servico_id": "paodeacucar",
+ "produtos": [
+  {
+   "id": "31117",
+   "nome": "Arroz Agulhinha Tipo 1 Tio João Pacote 1kg",
+   "marca": "Tio João",
+   "preco": 7.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/789/33024789.png",
+   "url": "https://www.paodeacucar.com/produto/31117/arroz-agulhinha-tipo-1-tio-joao-pacote-1kg"
+  },
+  {
+   "id": "138068",
+   "nome": "Arroz Agulhinha Tipo 1 TIO JOÃO Pacote 5kg",
+   "marca": "Tio João",
+   "preco": 36.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/757/33024757.jpg",
+   "url": "https://www.paodeacucar.com/produto/138068/arroz-agulhinha-tipo-1-tio-joao-pacote-5kg"
+  },
+  {
+   "id": "107050",
+   "nome": "Arroz Branco Tipo 1 Qualitá Pacote 5kg",
+   "marca": "Qualitá",
+   "preco": 22.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/12/33065012.png",
+   "url": "https://www.paodeacucar.com/produto/107050/arroz-branco-tipo-1-qualita-pacote-5kg"
+  },
+  {
+   "id": "168429",
+   "nome": "Arroz Agulhinha Longo Fino Tipo 1 TIO JOÃO Pacote 2kg",
+   "marca": "Tio João",
+   "preco": 15.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/412/33029412.png",
+   "url": "https://www.paodeacucar.com/produto/168429/arroz-agulhinha-longo-fino-tipo-1-tio-joao-pacote-2kg"
+  },
+  {
+   "id": "126639",
+   "nome": "Arroz Integral Tipo 1 TIO JOÃO Pacote 1kg",
+   "marca": "Tio João",
+   "preco": 8.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/79/33069079.png",
+   "url": "https://www.paodeacucar.com/produto/126639/arroz-integral-tipo-1-tio-joao-pacote-1kg"
+  },
+  {
+   "id": "168465",
+   "nome": "Arroz Parboilizado Tipo 1 TIO JOÃO Pacote 1kg",
+   "marca": "Tio João",
+   "preco": 8.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/461/33063461.png",
+   "url": "https://www.paodeacucar.com/produto/168465/arroz-parboilizado-tipo-1-tio-joao-pacote-1kg"
+  },
+  {
+   "id": "102639",
+   "nome": "Arroz Branco Tipo 1 Qualitá Pacote 1kg",
+   "marca": "Qualitá",
+   "preco": 4.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/393/33065393.png",
+   "url": "https://www.paodeacucar.com/produto/102639/arroz-branco-tipo-1-qualita-pacote-1kg"
+  },
+  {
+   "id": "201984",
+   "nome": "Arroz Branco Tipo 1 Solito Pacote 5kg",
+   "marca": "Solito",
+   "preco": 24.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/20/33025020.png",
+   "url": "https://www.paodeacucar.com/produto/201984/arroz-branco-tipo-1-solito-pacote-5kg"
+  },
+  {
+   "id": "162907",
+   "nome": "Arroz Parboilizado Tipo 1 Qualitá Pacote 5kg",
+   "marca": "Qualitá",
+   "preco": 19.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/960/33065960.png",
+   "url": "https://www.paodeacucar.com/produto/162907/arroz-parboilizado-tipo-1-qualita-pacote-5kg"
+  },
+  {
+   "id": "139643",
+   "nome": "Arroz Parboilizado Tipo 1 CAMIL Pacote 5kg",
+   "marca": "Camil",
+   "preco": 27.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/752/33030752.jpg",
+   "url": "https://www.paodeacucar.com/produto/139643/arroz-parboilizado-tipo-1-camil-pacote-5kg"
+  },
+  {
+   "id": "180896",
+   "nome": "Arroz Integral 7 Grãos com Quinoa TIO JOÃO Pacote 500g",
+   "marca": "Tio João",
+   "preco": 18.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/457/33070457.png",
+   "url": "https://www.paodeacucar.com/produto/180896/arroz-integral-7-graos-com-quinoa-tio-joao-pacote-500g"
+  },
+  {
+   "id": "161867",
+   "nome": "Arroz Integral Tipo 1 CAMIL Pacote 1kg",
+   "marca": "Camil",
+   "preco": 8.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/869/33069869.jpg",
+   "url": "https://www.paodeacucar.com/produto/161867/arroz-integral-tipo-1-camil-pacote-1kg"
+  },
+  {
+   "id": "117236",
+   "nome": "Arroz Parboilizado Tipo 1 TIO JOÃO Pacote 5kg",
+   "marca": "Tio João",
+   "preco": 29.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/556/33063556.png",
+   "url": "https://www.paodeacucar.com/produto/117236/arroz-parboilizado-tipo-1-tio-joao-pacote-5kg"
+  },
+  {
+   "id": "476715",
+   "nome": "Arroz Branco Tipo 1 Qualitá Pacote 2kg",
+   "marca": "Qualitá",
+   "preco": 9.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/1/33047001.png",
+   "url": "https://www.paodeacucar.com/produto/476715/arroz-branco-tipo-1-qualita-pacote-2kg"
+  },
+  {
+   "id": "34982",
+   "nome": "Arroz Parboilizado Tipo 1 CAMIL Pacote 1kg",
+   "marca": "Camil",
+   "preco": 6.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/623/33063623.jpg",
+   "url": "https://www.paodeacucar.com/produto/34982/arroz-parboilizado-tipo-1-camil-pacote-1kg"
+  },
+  {
+   "id": "9461",
+   "nome": "Feijão Carioca Tipo 1 CAMIL Pacote 1kg",
+   "marca": "Camil",
+   "preco": 10.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/791/33028791.jpeg",
+   "url": "https://www.paodeacucar.com/produto/9461/feijao-carioca-tipo-1-camil-pacote-1kg"
+  },
+  {
+   "id": "162822",
+   "nome": "Feijão Preto Tipo 1 Qualitá Pacote 1kg",
+   "marca": "Qualitá",
+   "preco": 4.99,
+   "preco_original": 6.49,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/38/33067038.png",
+   "url": "https://www.paodeacucar.com/produto/162822/feijao-preto-tipo-1-qualita-pacote-1kg"
+  },
+  {
+   "id": "16961",
+   "nome": "Feijão Carioca Tipo 1 Pantera Premium Pacote 1kg",
+   "marca": "Pantera",
+   "preco": 10.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/737/33059737.png",
+   "url": "https://www.paodeacucar.com/produto/16961/feijao-carioca-tipo-1-pantera-premium-pacote-1kg"
+  },
+  {
+   "id": "162207",
+   "nome": "Feijão Carioca Tipo 1 Cores Qualitá Pacote 1kg",
+   "marca": "Qualitá",
+   "preco": 9.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/562/33067562.png",
+   "url": "https://www.paodeacucar.com/produto/162207/feijao-carioca-tipo-1-cores-qualita-pacote-1kg"
+  },
+  {
+   "id": "43708",
+   "nome": "Feijão Preto Pronto CAMIL Caixa 380g",
+   "marca": "Camil",
+   "preco": 11.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/110/33067110.png",
+   "url": "https://www.paodeacucar.com/produto/43708/feijao-preto-pronto-camil-caixa-380g"
+  },
+  {
+   "id": "108464",
+   "nome": "Feijão Preto Tipo 1 Pantera Pacote 1kg",
+   "marca": "Pantera",
+   "preco": 7.29,
+   "preco_original": 7.79,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/321/33075321.png",
+   "url": "https://www.paodeacucar.com/produto/108464/feijao-preto-tipo-1-pantera-pacote-1kg"
+  },
+  {
+   "id": "1639459",
+   "nome": "Feijão Branco Tipo 1 Qualitá Pacote 500g",
+   "marca": "Qualitá",
+   "preco": 10.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/559/33075559.png",
+   "url": "https://www.paodeacucar.com/produto/1639459/feijao-branco-tipo-1-qualita-pacote-500g"
+  },
+  {
+   "id": "1639462",
+   "nome": "Feijão Fradinho Tipo 1 Qualitá Pacote 500g",
+   "marca": "Qualitá",
+   "preco": 4.09,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/567/33075567.png",
+   "url": "https://www.paodeacucar.com/produto/1639462/feijao-fradinho-tipo-1-qualita-pacote-500g"
+  },
+  {
+   "id": "410792",
+   "nome": "Feijão Carioca Empório São João 1kg",
+   "marca": "Emporio Sao Joao",
+   "preco": 12.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/195/33089195.png",
+   "url": "https://www.paodeacucar.com/produto/410792/feijao-carioca-emporio-sao-joao-1kg"
+  },
+  {
+   "id": "90446",
+   "nome": "Feijão Bolinha CAMIL Pacote 500g",
+   "marca": "Camil",
+   "preco": 15.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/821/33063821.jpeg",
+   "url": "https://www.paodeacucar.com/produto/90446/feijao-bolinha-camil-pacote-500g"
+  },
+  {
+   "id": "121896",
+   "nome": "Feijão Carioca Tipo 1 Saboroso Pacote 1kg",
+   "marca": "Saboroso",
+   "preco": 8.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/465/33066465.png",
+   "url": "https://www.paodeacucar.com/produto/121896/feijao-carioca-tipo-1-saboroso-pacote-1kg"
+  },
+  {
+   "id": "46646",
+   "nome": "Feijão Branco em Conserva CAMIL Caixa 380g",
+   "marca": "Camil",
+   "preco": 9.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/71/33063071.png",
+   "url": "https://www.paodeacucar.com/produto/46646/feijao-branco-em-conserva-camil-caixa-380g"
+  },
+  {
+   "id": "69961",
+   "nome": "Feijão Branco CAMIL Pacote 500g",
+   "marca": "Camil",
+   "preco": 13.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/772/33028772.jpg",
+   "url": "https://www.paodeacucar.com/produto/69961/feijao-branco-camil-pacote-500g"
+  },
+  {
+   "id": "433239",
+   "nome": "Feijão Carioca Temperado Qualitá Lata 420g",
+   "marca": "Qualitá",
+   "preco": 11.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/171/33041171.png",
+   "url": "https://www.paodeacucar.com/produto/433239/feijao-carioca-temperado-qualita-lata-420g"
+  },
+  {
+   "id": "95407",
+   "nome": "Feijão Fradinho CAMIL Pacote 500g",
+   "marca": "Camil",
+   "preco": 5.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/18/33060018.jpg",
+   "url": "https://www.paodeacucar.com/produto/95407/feijao-fradinho-camil-pacote-500g"
+  },
+  {
+   "id": "434986",
+   "nome": "Café au Lait em Cápsula Nescafé Dolce Gusto Caixa 140g 10 Unidades",
+   "marca": "Nescafé Dolce Gusto",
+   "preco": 17.79,
+   "preco_original": 27.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/937/33079937.png",
+   "url": "https://www.paodeacucar.com/produto/434986/cafe-au-lait-em-capsula-nescafe-dolce-gusto-caixa-140g-10-unidades"
+  },
+  {
+   "id": "152052",
+   "nome": "Café Torrado e Moído Tradicional Pilão Pacote 500g",
+   "marca": "Pilão",
+   "preco": 38.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/403/33028403.png",
+   "url": "https://www.paodeacucar.com/produto/152052/cafe-torrado-e-moido-tradicional-pilao-pacote-500g"
+  },
+  {
+   "id": "82810",
+   "nome": "Café Torrado e Moído Tradicional 3 Corações Pacote 500g",
+   "marca": "3 Corações",
+   "preco": 23.9,
+   "preco_original": 30.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/967/33079967.png",
+   "url": "https://www.paodeacucar.com/produto/82810/cafe-torrado-e-moido-tradicional-3-coracoes-pacote-500g"
+  },
+  {
+   "id": "37565",
+   "nome": "Café Torrado e Moído Tradicional Melitta Caixa 500g",
+   "marca": "Melitta",
+   "preco": 37.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/363/33082363.png",
+   "url": "https://www.paodeacucar.com/produto/37565/cafe-torrado-e-moido-tradicional-melitta-caixa-500g"
+  },
+  {
+   "id": "90515",
+   "nome": "Café Torrado e Moído a Vácuo Tradicional Pilão Pacote 500g",
+   "marca": "Pilão",
+   "preco": 38.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/883/33079883.png",
+   "url": "https://www.paodeacucar.com/produto/90515/cafe-torrado-e-moido-a-vacuo-tradicional-pilao-pacote-500g"
+  },
+  {
+   "id": "434983",
+   "nome": "Café em Cápsula Torrado e Moído Espresso Nescafé Dolce Gusto Caixa 60g 10 Unidades",
+   "marca": "Nescafé Dolce Gusto",
+   "preco": 17.79,
+   "preco_original": 27.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/938/33079938.png",
+   "url": "https://www.paodeacucar.com/produto/434983/cafe-em-capsula-torrado-e-moido-espresso-nescafe-dolce-gusto-caixa-60g-10-unidades"
+  },
+  {
+   "id": "57156",
+   "nome": "Café Torrado e Moído Extraforte 3 Corações Pacote 500g",
+   "marca": "3 Corações",
+   "preco": 23.9,
+   "preco_original": 30.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/732/33025732.png",
+   "url": "https://www.paodeacucar.com/produto/57156/cafe-torrado-e-moido-extraforte-3-coracoes-pacote-500g"
+  },
+  {
+   "id": "389389",
+   "nome": "Café em Cápsula Torrado e Moído Ristretto Espresso Lor Caixa 104g 20 Unidades",
+   "marca": "L'Or",
+   "preco": 48.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/127/33038127.png",
+   "url": "https://www.paodeacucar.com/produto/389389/cafe-em-capsula-torrado-e-moido-ristretto-espresso-lor-caixa-104g-20-unidades"
+  },
+  {
+   "id": "1406868",
+   "nome": "Mochaccino em Cápsula Canela Nescafé Dolce Gusto Caixa 172g 10 Unidades",
+   "marca": "Nescafé Dolce Gusto",
+   "preco": 17.79,
+   "preco_original": 27.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/754/33051754.png",
+   "url": "https://www.paodeacucar.com/produto/1406868/mochaccino-em-capsula-canela-nescafe-dolce-gusto-caixa-172g-10-unidades"
+  },
+  {
+   "id": "292186",
+   "nome": "Café Torrado e Moído Extraforte Pilão Pacote 500g",
+   "marca": "Pilão",
+   "preco": 38.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/18/33033018.png",
+   "url": "https://www.paodeacucar.com/produto/292186/cafe-torrado-e-moido-extraforte-pilao-pacote-500g"
+  },
+  {
+   "id": "123836",
+   "nome": "Café Torrado e Moído Tradicional Melitta Caixa 250g",
+   "marca": "Melitta",
+   "preco": 20.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/350/33082350.png",
+   "url": "https://www.paodeacucar.com/produto/123836/cafe-torrado-e-moido-tradicional-melitta-caixa-250g"
+  },
+  {
+   "id": "62387",
+   "nome": "Café Torrado e Moído a Vácuo Tradicional Pilão Pacote 250g",
+   "marca": "Pilão",
+   "preco": 19.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/341/33060341.png",
+   "url": "https://www.paodeacucar.com/produto/62387/cafe-torrado-e-moido-a-vacuo-tradicional-pilao-pacote-250g"
+  },
+  {
+   "id": "470099",
+   "nome": "Café Torrado e Moído Cerrado Mineiro 3 Corações Gourmet Pacote 250g",
+   "marca": "3 Corações",
+   "preco": 34.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/913/33079913.png",
+   "url": "https://www.paodeacucar.com/produto/470099/cafe-torrado-e-moido-cerrado-mineiro-3-coracoes-gourmet-pacote-250g"
+  },
+  {
+   "id": "389382",
+   "nome": "Café em Cápsula Torrado e Moído Ristretto Espresso Lor Caixa 52g 10 Unidades",
+   "marca": "L'Or",
+   "preco": 24.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/943/33079943.png",
+   "url": "https://www.paodeacucar.com/produto/389382/cafe-em-capsula-torrado-e-moido-ristretto-espresso-lor-caixa-52g-10-unidades"
+  },
+  {
+   "id": "470100",
+   "nome": "Café Torrado e Moído Sul de Minas 3 Corações Gourmet Pacote 250g",
+   "marca": "3 Corações",
+   "preco": 34.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/392/33046392.png",
+   "url": "https://www.paodeacucar.com/produto/470100/cafe-torrado-e-moido-sul-de-minas-3-coracoes-gourmet-pacote-250g"
+  },
+  {
+   "id": "165471",
+   "nome": "Leite UHT Desnatado Qualitá 1L",
+   "marca": "Qualitá",
+   "preco": 5.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/761/33067761.png",
+   "url": "https://www.paodeacucar.com/produto/165471/leite-uht-desnatado-qualita-1l"
+  },
+  {
+   "id": "145673",
+   "nome": "Leite Longa Vida Semidesnatado QUALITÁ 1 Litro",
+   "marca": "Qualitá",
+   "preco": 5.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/737/33068737.png",
+   "url": "https://www.paodeacucar.com/produto/145673/leite-longa-vida-semidesnatado-qualita-1-litro"
+  },
+  {
+   "id": "463527",
+   "nome": "Leite UHT Integral Ninho Forti+ Caixa com Tampa 1L",
+   "marca": "Ninho",
+   "preco": 8.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/332/33045332.png",
+   "url": "https://www.paodeacucar.com/produto/463527/leite-uht-integral-ninho-forti-caixa-com-tampa-1l"
+  },
+  {
+   "id": "463524",
+   "nome": "Leite UHT Desnatado Molico Caixa com Tampa 1L",
+   "marca": "Molico",
+   "preco": 8.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/175/33045175.png",
+   "url": "https://www.paodeacucar.com/produto/463524/leite-uht-desnatado-molico-caixa-com-tampa-1l"
+  },
+  {
+   "id": "175471",
+   "nome": "Leite Longa Vida Integral LEITÍSSIMO 1 Litro",
+   "marca": "Leitíssimo",
+   "preco": 12.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/96/33064096.png",
+   "url": "https://www.paodeacucar.com/produto/175471/leite-longa-vida-integral-leitissimo-1-litro"
+  },
+  {
+   "id": "441806",
+   "nome": "Leite UHT Semidesnatado Zero Lactose Parmalat Zymil Caixa com Tampa 1l",
+   "marca": "Parmalat",
+   "preco": 7.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/982/33042982.png",
+   "url": "https://www.paodeacucar.com/produto/441806/leite-uht-semidesnatado-zero-lactose-parmalat-zymil-caixa-com-tampa-1l"
+  },
+  {
+   "id": "463523",
+   "nome": "Leite Desnatado Molico Zero Lactose 1L",
+   "marca": "Molico",
+   "preco": 8.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/206/33045206.png",
+   "url": "https://www.paodeacucar.com/produto/463523/leite-desnatado-molico-zero-lactose-1l"
+  },
+  {
+   "id": "441805",
+   "nome": "Leite UHT Desnatado Zero Lactose Zymil PARMALAT 1 Litro",
+   "marca": "Parmalat",
+   "preco": 7.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/945/33043945.png",
+   "url": "https://www.paodeacucar.com/produto/441805/leite-uht-desnatado-zero-lactose-zymil-parmalat-1-litro"
+  },
+  {
+   "id": "43463",
+   "nome": "Leite UHT Semidesnatado Piracanjuba Caixa com Tampa 1l",
+   "marca": "Piracanjuba",
+   "preco": 6.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/261/33063261.png",
+   "url": "https://www.paodeacucar.com/produto/43463/leite-uht-semidesnatado-piracanjuba-caixa-com-tampa-1l"
+  },
+  {
+   "id": "232466",
+   "nome": "Leite UHT Semidesnatado Zero Lactose Piracanjuba Caixa com Tampa 1L",
+   "marca": "Piracanjuba",
+   "preco": 8.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/499/33078499.png",
+   "url": "https://www.paodeacucar.com/produto/232466/leite-uht-semidesnatado-zero-lactose-piracanjuba-caixa-com-tampa-1l"
+  },
+  {
+   "id": "1625637",
+   "nome": "Leite UHT Desnatado Zero Lactose Batavo Pense Zero Caixa com Tampa 1l",
+   "marca": "Batavo",
+   "preco": 6.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/232/32843232.png",
+   "url": "https://www.paodeacucar.com/produto/1625637/leite-uht-desnatado-zero-lactose-batavo-pense-zero-caixa-com-tampa-1l"
+  },
+  {
+   "id": "1645122",
+   "nome": "Leite UHT Desnatado Quatá 1L",
+   "marca": "Quatá",
+   "preco": 5.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/241/33010241.png",
+   "url": "https://www.paodeacucar.com/produto/1645122/leite-uht-desnatado-quata-1l"
+  },
+  {
+   "id": "1634084",
+   "nome": "Leite UHT Desnatado Zero Lactose Italac 1l",
+   "marca": "Italac",
+   "preco": 7.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/101/33084101.png",
+   "url": "https://www.paodeacucar.com/produto/1634084/leite-uht-desnatado-zero-lactose-italac-1l"
+  },
+  {
+   "id": "1644345",
+   "nome": "Leite Uht Semidesnatado Zero Lactose Leitíssimo Garrafa 1l",
+   "marca": "Leitíssimo",
+   "preco": 13.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/877/33003877.png",
+   "url": "https://www.paodeacucar.com/produto/1644345/leite-uht-semidesnatado-zero-lactose-leitissimo-garrafa-1l"
+  },
+  {
+   "id": "1634502",
+   "nome": "Leite UHT Semidesnatado Zero Lactose Paulista Caixa com Tampa 1l",
+   "marca": "Paulista",
+   "preco": 6.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/355/33057355.png",
+   "url": "https://www.paodeacucar.com/produto/1634502/leite-uht-semidesnatado-zero-lactose-paulista-caixa-com-tampa-1l"
+  },
+  {
+   "id": "74215",
+   "nome": "Açúcar Refinado União Pacote 1kg",
+   "marca": "União",
+   "preco": 4.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/236/33029236.jpg",
+   "url": "https://www.paodeacucar.com/produto/74215/acucar-refinado-uniao-pacote-1kg"
+  },
+  {
+   "id": "103403",
+   "nome": "Açúcar Refinado Qualitá Pacote 1kg",
+   "marca": "Qualitá",
+   "preco": 4.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/872/33065872.png",
+   "url": "https://www.paodeacucar.com/produto/103403/acucar-refinado-qualita-pacote-1kg"
+  },
+  {
+   "id": "602691",
+   "nome": "Açúcar Demerara Orgânico Taeq Pacote 1kg",
+   "marca": "Taeq",
+   "preco": 8.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/561/33049561.png",
+   "url": "https://www.paodeacucar.com/produto/602691/acucar-demerara-organico-taeq-pacote-1kg"
+  },
+  {
+   "id": "464153",
+   "nome": "Açúcar Mascavo União 1kg",
+   "marca": "União",
+   "preco": 31.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/822/33046822.jpg",
+   "url": "https://www.paodeacucar.com/produto/464153/acucar-mascavo-uniao-1kg"
+  },
+  {
+   "id": "166661",
+   "nome": "Açúcar Claro Orgânico NATIVE Pacote 1kg",
+   "marca": "Native",
+   "preco": 8.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/2/33062002.jpg",
+   "url": "https://www.paodeacucar.com/produto/166661/acucar-claro-organico-native-pacote-1kg"
+  },
+  {
+   "id": "10669",
+   "nome": "Açúcar Refinado Da Barra Pacote 1kg",
+   "marca": "Da Barra",
+   "preco": 4.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/339/33028339.png",
+   "url": "https://www.paodeacucar.com/produto/10669/acucar-refinado-da-barra-pacote-1kg"
+  },
+  {
+   "id": "175342",
+   "nome": "Açúcar Naturale Demerara UNIÃO Pacote 1kg",
+   "marca": "União",
+   "preco": 9.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/499/33063499.png",
+   "url": "https://www.paodeacucar.com/produto/175342/acucar-naturale-demerara-uniao-pacote-1kg"
+  },
+  {
+   "id": "176582",
+   "nome": "Açúcar Refinado Light UNIÃO Fit Pacote 500g",
+   "marca": "União",
+   "preco": 5.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/829/33069829.png",
+   "url": "https://www.paodeacucar.com/produto/176582/acucar-refinado-light-uniao-fit-pacote-500g"
+  },
+  {
+   "id": "820406",
+   "nome": "Açúcar Mascavo União Naturais Pacote 400g",
+   "marca": "União",
+   "preco": 12.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/792/33051792.png",
+   "url": "https://www.paodeacucar.com/produto/820406/acucar-mascavo-uniao-naturais-pacote-400g"
+  },
+  {
+   "id": "407910",
+   "nome": "Refrigerante sem Açúcar Coca-Cola Garrafa 200ml",
+   "marca": "Coca-Cola",
+   "preco": 2.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/361/33040361.png",
+   "url": "https://www.paodeacucar.com/produto/407910/refrigerante-sem-acucar-coca-cola-garrafa-200ml"
+  },
+  {
+   "id": "459408",
+   "nome": "Refrigerante Guaraná Zero Açúcar Antarctica Garrafa 200ml",
+   "marca": "Guaraná Antarctica",
+   "preco": 1.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/170/33046170.png",
+   "url": "https://www.paodeacucar.com/produto/459408/refrigerante-guarana-zero-acucar-antarctica-garrafa-200ml"
+  },
+  {
+   "id": "13627",
+   "nome": "Refrigerante sem Açúcar Coca-Cola Garrafa 1,5l",
+   "marca": "Coca-Cola",
+   "preco": 9.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/299/33064299.png",
+   "url": "https://www.paodeacucar.com/produto/13627/refrigerante-sem-acucar-coca-cola-garrafa-1-5l"
+  },
+  {
+   "id": "74949",
+   "nome": "Refrigerante sem Açúcar Coca-Cola Lata 350ml",
+   "marca": "Coca-Cola",
+   "preco": 4.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/848/33062848.png",
+   "url": "https://www.paodeacucar.com/produto/74949/refrigerante-sem-acucar-coca-cola-lata-350ml"
+  },
+  {
+   "id": "59785",
+   "nome": "Refrigerante Zero Açúcar Coca-Cola Garrafa 2L",
+   "marca": "Coca-Cola",
+   "preco": 10.99,
+   "preco_original": 12.49,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/705/33062705.png",
+   "url": "https://www.paodeacucar.com/produto/59785/refrigerante-zero-acucar-coca-cola-garrafa-2l"
+  },
+  {
+   "id": "820410",
+   "nome": "Refrigerante Zero Açúcar Pepsi Black Garrafa 200ml",
+   "marca": "Pepsi",
+   "preco": 1.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/540/33069540.png",
+   "url": "https://www.paodeacucar.com/produto/820410/refrigerante-zero-acucar-pepsi-black-garrafa-200ml"
+  },
+  {
+   "id": "1646040",
+   "nome": "Macarrão Italiano Maggi Sabor Tomate Pacote 65g",
+   "marca": "Maggi",
+   "preco": 5.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/845/33074845.png",
+   "url": "https://www.paodeacucar.com/produto/1646040/macarrao-italiano-maggi-sabor-tomate-pacote-65g"
+  },
+  {
+   "id": "279928",
+   "nome": "Macarrão com Ovos Espaguete 8 Barilla Pacote 500g",
+   "marca": "Barilla",
+   "preco": 6.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/568/33082568.png",
+   "url": "https://www.paodeacucar.com/produto/279928/macarrao-com-ovos-espaguete-8-barilla-pacote-500g"
+  },
+  {
+   "id": "279929",
+   "nome": "Macarrão com Ovos Parafuso Barilla Pacote 500g",
+   "marca": "Barilla",
+   "preco": 6.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/573/33082573.png",
+   "url": "https://www.paodeacucar.com/produto/279929/macarrao-com-ovos-parafuso-barilla-pacote-500g"
+  },
+  {
+   "id": "51762",
+   "nome": "Macarrão Grano Duro Linguine 13 Barilla Caixa 500g",
+   "marca": "Barilla",
+   "preco": 15.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/474/33082474.png",
+   "url": "https://www.paodeacucar.com/produto/51762/macarrao-grano-duro-linguine-13-barilla-caixa-500g"
+  },
+  {
+   "id": "147694",
+   "nome": "Macarrão de Sêmola de Trigo Duro Espaguete 5 Barilla Classic Caixa 500g",
+   "marca": "Barilla",
+   "preco": 15.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/656/33078656.png",
+   "url": "https://www.paodeacucar.com/produto/147694/macarrao-de-semola-de-trigo-duro-espaguete-5-barilla-classic-caixa-500g"
+  },
+  {
+   "id": "7649",
+   "nome": "Macarrão de Sêmola de Trigo Duro Fusilli 98 Barilla Classic Caixa 500g",
+   "marca": "Barilla",
+   "preco": 18.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/436/33082436.png",
+   "url": "https://www.paodeacucar.com/produto/7649/macarrao-de-semola-de-trigo-duro-fusilli-98-barilla-classic-caixa-500g"
+  },
+  {
+   "id": "106664",
+   "nome": "Macarrão Instantâneo Sabor Galinha Qualitá 85g",
+   "marca": "Qualitá",
+   "preco": 1.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/963/33065963.png",
+   "url": "https://www.paodeacucar.com/produto/106664/macarrao-instantaneo-sabor-galinha-qualita-85g"
+  },
+  {
+   "id": "111375",
+   "nome": "Macarrão de Sêmola com Ovos Espaguete 8 Adria Pacote 500g",
+   "marca": "Adria",
+   "preco": 4.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/99/33031099.png",
+   "url": "https://www.paodeacucar.com/produto/111375/macarrao-de-semola-com-ovos-espaguete-8-adria-pacote-500g"
+  },
+  {
+   "id": "111323",
+   "nome": "Macarrão de Sêmola com Ovos Parafuso Adria Pacote 500g",
+   "marca": "Adria",
+   "preco": 4.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/771/33030771.png",
+   "url": "https://www.paodeacucar.com/produto/111323/macarrao-de-semola-com-ovos-parafuso-adria-pacote-500g"
+  },
+  {
+   "id": "107343",
+   "nome": "Macarrão Instantâneo Carne Qualitá Pacote 85g",
+   "marca": "Qualitá",
+   "preco": 1.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/969/33066969.png",
+   "url": "https://www.paodeacucar.com/produto/107343/macarrao-instantaneo-carne-qualita-pacote-85g"
+  },
+  {
+   "id": "7727",
+   "nome": "Macarrão de Sêmola de Trigo Duro Farfalle Generose 265 Barilla Collezione Caixa 500g",
+   "marca": "Barilla",
+   "preco": 18.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/431/33082431.png",
+   "url": "https://www.paodeacucar.com/produto/7727/macarrao-de-semola-de-trigo-duro-farfalle-generose-265-barilla-collezione-caixa-500g"
+  },
+  {
+   "id": "106366",
+   "nome": "Macarrão Instantâneo com Tempero Galinha Caipira Qualitá Pacote 85g Sendo 80g de Macarrão e 5g de Tempero",
+   "marca": "Qualitá",
+   "preco": 1.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/28/33068028.png",
+   "url": "https://www.paodeacucar.com/produto/106366/macarrao-instantaneo-com-tempero-galinha-caipira-qualita-pacote-85g-sendo-80g-de-macarrao-e-5g-de-tempero"
+  },
+  {
+   "id": "170163",
+   "nome": "Macarrão Instantâneo de Galinha Nissin Miojo Lámen Pacote 85g",
+   "marca": "Nissin",
+   "preco": 3.59,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/736/33052736.png",
+   "url": "https://www.paodeacucar.com/produto/170163/macarrao-instantaneo-de-galinha-nissin-miojo-lamen-pacote-85g"
+  },
+  {
+   "id": "279927",
+   "nome": "Macarrão Barilla com Ovos Espaguetinho N°9 500g",
+   "marca": "Barilla",
+   "preco": 6.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/527/33082527.png",
+   "url": "https://www.paodeacucar.com/produto/279927/macarrao-barilla-com-ovos-espaguetinho-n-9-500g"
+  },
+  {
+   "id": "7419",
+   "nome": "Macarrão Instantâneo Sabor Legumes Qualitá 85g",
+   "marca": "Qualitá",
+   "preco": 1.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/846/33067846.png",
+   "url": "https://www.paodeacucar.com/produto/7419/macarrao-instantaneo-sabor-legumes-qualita-85g"
+  },
+  {
+   "id": "124153",
+   "nome": "Óleo De Soja SOYA Garrafa 900ml",
+   "marca": "Soya",
+   "preco": 8.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/232/33025232.png",
+   "url": "https://www.paodeacucar.com/produto/124153/oleo-de-soja-soya-garrafa-900ml"
+  },
+  {
+   "id": "131661",
+   "nome": "Óleo de Soja Tipo 1 Liza Garrafa 900ml",
+   "marca": "Liza",
+   "preco": 8.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/557/33046557.png",
+   "url": "https://www.paodeacucar.com/produto/131661/oleo-de-soja-tipo-1-liza-garrafa-900ml"
+  },
+  {
+   "id": "30450",
+   "nome": "Óleo de Soja Tipo 1 Qualitá Garrafa 900ml",
+   "marca": "Qualitá",
+   "preco": 8.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/46/33067046.png",
+   "url": "https://www.paodeacucar.com/produto/30450/oleo-de-soja-tipo-1-qualita-garrafa-900ml"
+  },
+  {
+   "id": "8403",
+   "nome": "Óleo Composto de Soja e Oliva Tradicional Qualitá Garrafa 500ml",
+   "marca": "Qualitá",
+   "preco": 11.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/610/33086610.png",
+   "url": "https://www.paodeacucar.com/produto/8403/oleo-composto-de-soja-e-oliva-tradicional-qualita-garrafa-500ml"
+  },
+  {
+   "id": "430149",
+   "nome": "Óleo Composto de Soja e Oliva Ervas Finas Qualitá Garrafa 500ml",
+   "marca": "Qualitá",
+   "preco": 13.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/579/33086579.png",
+   "url": "https://www.paodeacucar.com/produto/430149/oleo-composto-de-soja-e-oliva-ervas-finas-qualita-garrafa-500ml"
+  },
+  {
+   "id": "43619",
+   "nome": "Farinha de Trigo Tradicional DONA BENTA Pacote 1kg",
+   "marca": "Dona Benta",
+   "preco": 6.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/121/33027121.png",
+   "url": "https://www.paodeacucar.com/produto/43619/farinha-de-trigo-tradicional-dona-benta-pacote-1kg"
+  },
+  {
+   "id": "54439",
+   "nome": "Farinha De Trigo Tradicional SOL Pacote 1Kg",
+   "marca": "Sol",
+   "preco": 4.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/912/32893912.png",
+   "url": "https://www.paodeacucar.com/produto/54439/farinha-de-trigo-tradicional-sol-pacote-1kg"
+  },
+  {
+   "id": "23692",
+   "nome": "Farinha de Trigo Tipo 1 Tradicional Qualitá Pacote 1kg",
+   "marca": "Qualitá",
+   "preco": 5.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/75/33065075.png",
+   "url": "https://www.paodeacucar.com/produto/23692/farinha-de-trigo-tipo-1-tradicional-qualita-pacote-1kg"
+  },
+  {
+   "id": "10467",
+   "nome": "Farinha de Trigo Especial NITA Pacote 1kg",
+   "marca": "Nita",
+   "preco": 5.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/747/33068747.jpg",
+   "url": "https://www.paodeacucar.com/produto/10467/farinha-de-trigo-especial-nita-pacote-1kg"
+  },
+  {
+   "id": "392103",
+   "nome": "Farinha de Trigo Tipo 1 Famiglia Venturelli Pacote 1kg",
+   "marca": "Venturelli",
+   "preco": 5.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/558/32969558.png",
+   "url": "https://www.paodeacucar.com/produto/392103/farinha-de-trigo-tipo-1-famiglia-venturelli-pacote-1kg"
+  },
+  {
+   "id": "467425",
+   "nome": "Farinha Trigo NITA PREMIUM 1KG",
+   "marca": "Nita",
+   "preco": 8.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/346/33046346.png",
+   "url": "https://www.paodeacucar.com/produto/467425/farinha-trigo-nita-premium-1kg"
+  },
+  {
+   "id": "352005",
+   "nome": "Farinha de Trigo Tipo 00 La Molisana Di Grano Tenero Pacote 1kg",
+   "marca": "La Molisana",
+   "preco": 18.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/812/33037812.png",
+   "url": "https://www.paodeacucar.com/produto/352005/farinha-de-trigo-tipo-00-la-molisana-di-grano-tenero-pacote-1kg"
+  },
+  {
+   "id": "455482",
+   "nome": "Farinha de Trigo para Pães Dona Benta Especialidades Pacote 1kg",
+   "marca": "Dona Benta",
+   "preco": 8.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/189/32935189.png",
+   "url": "https://www.paodeacucar.com/produto/455482/farinha-de-trigo-para-paes-dona-benta-especialidades-pacote-1kg"
+  },
+  {
+   "id": "1638701",
+   "nome": "Queijo Fundido e Palitos de Farinha de Trigo 4 unidades",
+   "marca": "Bel",
+   "preco": 34.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/549/32967549.png",
+   "url": "https://www.paodeacucar.com/produto/1638701/queijo-fundido-e-palitos-de-farinha-de-trigo-4-unidades"
+  },
+  {
+   "id": "1376948",
+   "nome": "Farinha de Trigo Tipo 1 Extra Clara Adria Premium Pacote 1kg",
+   "marca": "Adria",
+   "preco": 6.39,
+   "preco_original": null,
+   "disponivel": false,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/449/33051449.png",
+   "url": "https://www.paodeacucar.com/produto/1376948/farinha-de-trigo-tipo-1-extra-clara-adria-premium-pacote-1kg"
+  },
+  {
+   "id": "413240",
+   "nome": "Farinha de Trigo 100% Integral Taeq Pacote 1kg",
+   "marca": "Taeq",
+   "preco": 9.79,
+   "preco_original": null,
+   "disponivel": false,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/400/33040400.png",
+   "url": "https://www.paodeacucar.com/produto/413240/farinha-de-trigo-100-integral-taeq-pacote-1kg"
+  },
+  {
+   "id": "568304",
+   "nome": "Farinha de Trigo Tipo 1 CAPUTO Doppio Zero Pacote 1kg",
+   "marca": "Caputo",
+   "preco": 23.99,
+   "preco_original": null,
+   "disponivel": false,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/277/33058277.png",
+   "url": "https://www.paodeacucar.com/produto/568304/farinha-de-trigo-tipo-1-caputo-doppio-zero-pacote-1kg"
+  },
+  {
+   "id": "39605",
+   "nome": "Farinha de Trigo Especial com Fermento DONA BENTA Pacote 1kg",
+   "marca": "Dona Benta",
+   "preco": 9.79,
+   "preco_original": null,
+   "disponivel": false,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/881/33070881.png",
+   "url": "https://www.paodeacucar.com/produto/39605/farinha-de-trigo-especial-com-fermento-dona-benta-pacote-1kg"
+  },
+  {
+   "id": "1111951",
+   "nome": "Lava-roupas Pó Concentrado Primavera Tixan Caixa 800g",
+   "marca": "Tixan",
+   "preco": 14.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/236/33091236.png",
+   "url": "https://www.paodeacucar.com/produto/1111951/lava-roupas-po-concentrado-primavera-tixan-caixa-800g"
+  },
+  {
+   "id": "1309992",
+   "nome": "Lava-Roupas Pó Roupas Brancas e Coloridas Brilhante Limpeza Total Caixa 2,2kg Tamanho Família",
+   "marca": "Brilhante",
+   "preco": 22.99,
+   "preco_original": 29.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/596/33086596.png",
+   "url": "https://www.paodeacucar.com/produto/1309992/lava-roupas-po-roupas-brancas-e-coloridas-brilhante-limpeza-total-caixa-2-2kg-tamanho-familia"
+  },
+  {
+   "id": "1647119",
+   "nome": "Lava-Roupas Em Pó Todo Ciclo Omo Caixa Tamanho Família 2Kg",
+   "marca": "Omo",
+   "preco": 27.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/985/33084985.png",
+   "url": "https://www.paodeacucar.com/produto/1647119/lava-roupas-em-po-todo-ciclo-omo-caixa-tamanho-familia-2kg"
+  },
+  {
+   "id": "1607219",
+   "nome": "Lava-roupas Pó Concentrado Primavera Tixan Caixa 2,2kg Embalagem Econômica",
+   "marca": "Tixan",
+   "preco": 34.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/463/33054463.png",
+   "url": "https://www.paodeacucar.com/produto/1607219/lava-roupas-po-concentrado-primavera-tixan-caixa-2-2kg-embalagem-economica"
+  },
+  {
+   "id": "1623165",
+   "nome": "Lava-Roupas Pó Roupas Brancas e Coloridas Qualitá Home Caixa 800g",
+   "marca": "Qualitá",
+   "preco": 11.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/850/33053850.png",
+   "url": "https://www.paodeacucar.com/produto/1623165/lava-roupas-po-roupas-brancas-e-coloridas-qualita-home-caixa-800g"
+  },
+  {
+   "id": "1646748",
+   "nome": "Lava-Roupas Pó Omo Todo Ciclo Caixa 1,4kg",
+   "marca": "Omo",
+   "preco": 20.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/853/33084853.png",
+   "url": "https://www.paodeacucar.com/produto/1646748/lava-roupas-po-omo-todo-ciclo-caixa-1-4kg"
+  },
+  {
+   "id": "1599123",
+   "nome": "Lava-Roupas Pó Roupas Brancas Omo Expert Caixa 720g",
+   "marca": "Omo",
+   "preco": 17.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/625/33081625.png",
+   "url": "https://www.paodeacucar.com/produto/1599123/lava-roupas-po-roupas-brancas-omo-expert-caixa-720g"
+  },
+  {
+   "id": "1647118",
+   "nome": "Lava-Roupas Em Pó Omo Puro Cuidado Caixa Tamanho Família 2kg",
+   "marca": "Omo",
+   "preco": 27.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/76/33083076.png",
+   "url": "https://www.paodeacucar.com/produto/1647118/lava-roupas-em-po-omo-puro-cuidado-caixa-tamanho-familia-2kg"
+  },
+  {
+   "id": "1640052",
+   "nome": "Lava-Roupas Pó Brilhante Perfume e Cuidado Extraordinário Caixa 2,2kg Tamanho Família",
+   "marca": "Brilhante",
+   "preco": 22.99,
+   "preco_original": 29.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/601/33086601.png",
+   "url": "https://www.paodeacucar.com/produto/1640052/lava-roupas-po-brilhante-perfume-e-cuidado-extraordinario-caixa-2-2kg-tamanho-familia"
+  },
+  {
+   "id": "1646743",
+   "nome": "Lava-Roupas Pó Lavanda Omo Caixa 1,4kg",
+   "marca": "Omo",
+   "preco": 20.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/858/33084858.png",
+   "url": "https://www.paodeacucar.com/produto/1646743/lava-roupas-po-lavanda-omo-caixa-1-4kg"
+  },
+  {
+   "id": "1111950",
+   "nome": "Lava-roupas Pó Concentrado Maciez Tixan Caixa 800g",
+   "marca": "Tixan",
+   "preco": 14.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/238/33091238.png",
+   "url": "https://www.paodeacucar.com/produto/1111950/lava-roupas-po-concentrado-maciez-tixan-caixa-800g"
+  },
+  {
+   "id": "1618741",
+   "nome": "Lava-roupas Pó Concentrado Primavera Tixan Caixa 2,2kg Grátis 10% Embalagem Econômica",
+   "marca": "Tixan",
+   "preco": 31.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/249/33091249.png",
+   "url": "https://www.paodeacucar.com/produto/1618741/lava-roupas-po-concentrado-primavera-tixan-caixa-2-2kg-gratis-10-embalagem-economica"
+  },
+  {
+   "id": "1628819",
+   "nome": "Lava-roupas Pó Perfume Intenso Qualitá Home Caixa 800g",
+   "marca": "Qualitá",
+   "preco": 11.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/484/33058484.png",
+   "url": "https://www.paodeacucar.com/produto/1628819/lava-roupas-po-perfume-intenso-qualita-home-caixa-800g"
+  },
+  {
+   "id": "1647117",
+   "nome": "Lava-Roupas Em Pó Omo Todo Ciclo Caixa 800g",
+   "marca": "Omo",
+   "preco": 12.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/206/33086206.png",
+   "url": "https://www.paodeacucar.com/produto/1647117/lava-roupas-em-po-omo-todo-ciclo-caixa-800g"
+  },
+  {
+   "id": "1619368",
+   "nome": "Lava-Roupas Pó Roupas Brancas e Coloridas Ativo Concentrado Brilhante Limpeza Total Caixa 800g",
+   "marca": "Brilhante",
+   "preco": 12.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/720/33079720.png",
+   "url": "https://www.paodeacucar.com/produto/1619368/lava-roupas-po-roupas-brancas-e-coloridas-ativo-concentrado-brilhante-limpeza-total-caixa-800g"
+  },
+  {
+   "id": "568596",
+   "nome": "Papel Higiênico NEVE Supreme Folha Tripla 12 Rolos",
+   "marca": "Neve",
+   "preco": 30.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/414/33050414.png",
+   "url": "https://www.paodeacucar.com/produto/568596/papel-higienico-neve-supreme-folha-tripla-12-rolos"
+  },
+  {
+   "id": "1645681",
+   "nome": "Papel Higiênico Folha Tripla Supra Com12 Rolos 20m",
+   "marca": "Supra",
+   "preco": 27.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/741/33031741.png",
+   "url": "https://www.paodeacucar.com/produto/1645681/papel-higienico-folha-tripla-supra-com12-rolos-20m"
+  },
+  {
+   "id": "415724",
+   "nome": "Papel Higiênico Folha Tripla Premium Qualitá 20m Pacote 12 Unidades",
+   "marca": "Qualitá",
+   "preco": 23.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/312/33040312.png",
+   "url": "https://www.paodeacucar.com/produto/415724/papel-higienico-folha-tripla-premium-qualita-20m-pacote-12-unidades"
+  },
+  {
+   "id": "1634540",
+   "nome": "Papel Higiênico Supra Folha Dupla 24 Rolos 30m",
+   "marca": "Supra",
+   "preco": 49.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/258/33055258.png",
+   "url": "https://www.paodeacucar.com/produto/1634540/papel-higienico-supra-folha-dupla-24-rolos-30m"
+  },
+  {
+   "id": "284478",
+   "nome": "Papel Higiênico Folha Dupla Neutro Personal Vip 30m Pacote Leve 12 Pague 11 Unidades",
+   "marca": "Personal",
+   "preco": 18.88,
+   "preco_original": 29.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/802/33032802.png",
+   "url": "https://www.paodeacucar.com/produto/284478/papel-higienico-folha-dupla-neutro-personal-vip-30m-pacote-leve-12-pague-11-unidades"
+  },
+  {
+   "id": "336142",
+   "nome": "Papel Higiênico Folha Tripla Neutro Neve Supreme 20m Pacote Leve 24 Pague 21 Unidades",
+   "marca": "Neve",
+   "preco": 49.99,
+   "preco_original": 55.9,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/354/33086354.png",
+   "url": "https://www.paodeacucar.com/produto/336142/papel-higienico-folha-tripla-neutro-neve-supreme-20m-pacote-leve-24-pague-21-unidades"
+  },
+  {
+   "id": "172235",
+   "nome": "Papel Higiênico Folha Dupla Neutro Qualitá 30m Pacote 4 Unidades",
+   "marca": "Qualitá",
+   "preco": 10.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/969/33067969.png",
+   "url": "https://www.paodeacucar.com/produto/172235/papel-higienico-folha-dupla-neutro-qualita-30m-pacote-4-unidades"
+  },
+  {
+   "id": "415727",
+   "nome": "Papel Higiênico Folha Tripla Qualitá Premium 20m Pacote 16 Unidades",
+   "marca": "Qualitá",
+   "preco": 32.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/646/33040646.png",
+   "url": "https://www.paodeacucar.com/produto/415727/papel-higienico-folha-tripla-qualita-premium-20m-pacote-16-unidades"
+  },
+  {
+   "id": "335989",
+   "nome": "Papel Higiênico Folha Dupla Neutro Neve Toque da Seda 30m Pacote Leve 24 Pague 21 Unidades",
+   "marca": "Neve",
+   "preco": 49.99,
+   "preco_original": 55.9,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/353/33086353.png",
+   "url": "https://www.paodeacucar.com/produto/335989/papel-higienico-folha-dupla-neutro-neve-toque-da-seda-30m-pacote-leve-24-pague-21-unidades"
+  },
+  {
+   "id": "1645821",
+   "nome": "Papel Higiênico Folha Dupla Supra Com 12 Rolos 30m",
+   "marca": "Supra",
+   "preco": 25.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/932/33070932.png",
+   "url": "https://www.paodeacucar.com/produto/1645821/papel-higienico-folha-dupla-supra-com-12-rolos-30m"
+  },
+  {
+   "id": "1634626",
+   "nome": "Papel Higiênico Supra Folha Tripla 4 Rolos 20m",
+   "marca": "Supra",
+   "preco": 11.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/543/32985543.png",
+   "url": "https://www.paodeacucar.com/produto/1634626/papel-higienico-supra-folha-tripla-4-rolos-20m"
+  },
+  {
+   "id": "153708",
+   "nome": "Papel Higiênico Personal Vip Folha Dupla Neutro 30m 24 Rolos - L24P22",
+   "marca": "Personal",
+   "preco": 36.99,
+   "preco_original": 55.9,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/2/33063002.png",
+   "url": "https://www.paodeacucar.com/produto/153708/papel-higienico-personal-vip-folha-dupla-neutro-30m-24-rolos-l24p22"
+  },
+  {
+   "id": "398436",
+   "nome": "Papel Higiênico Folha Dupla Neutro Qualitá 30m Pacote Leve 12 Pague 11 Unidades",
+   "marca": "Qualitá",
+   "preco": 30.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/567/33039567.png",
+   "url": "https://www.paodeacucar.com/produto/398436/papel-higienico-folha-dupla-neutro-qualita-30m-pacote-leve-12-pague-11-unidades"
+  },
+  {
+   "id": "91101",
+   "nome": "Papel Higiênico Folha Dupla Neutro Neve Toque da Seda 30m Pacote 4 Unidades",
+   "marca": "Neve",
+   "preco": 11.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/493/33063493.png",
+   "url": "https://www.paodeacucar.com/produto/91101/papel-higienico-folha-dupla-neutro-neve-toque-da-seda-30m-pacote-4-unidades"
+  },
+  {
+   "id": "1644692",
+   "nome": "Papel Higiênico Folha Tripla Supra Com 24 Rolos 20m",
+   "marca": "Supra",
+   "preco": 55.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/744/33031744.png",
+   "url": "https://www.paodeacucar.com/produto/1644692/papel-higienico-folha-tripla-supra-com-24-rolos-20m"
+  },
+  {
+   "id": "328418",
+   "nome": "Biscoito Recheado Oreo Chocolate 90g",
+   "marca": "Oreo",
+   "preco": 5.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/279/33036279.png",
+   "url": "https://www.paodeacucar.com/produto/328418/biscoito-recheado-oreo-chocolate-90g"
+  },
+  {
+   "id": "1606434",
+   "nome": "Biscoito Maizena Piraquê Pacote 175g",
+   "marca": "Piraquê",
+   "preco": 5.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/898/33054898.png",
+   "url": "https://www.paodeacucar.com/produto/1606434/biscoito-maizena-piraque-pacote-175g"
+  },
+  {
+   "id": "51365",
+   "nome": "Biscoito Maizena Tostines Pacote 200g",
+   "marca": "Tostines",
+   "preco": 4.99,
+   "preco_original": 6.29,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/510/33028510.png",
+   "url": "https://www.paodeacucar.com/produto/51365/biscoito-maizena-tostines-pacote-200g"
+  },
+  {
+   "id": "470165",
+   "nome": "Biscoito Piraquê Roladinho de Goiaba 75g",
+   "marca": "Piraquê",
+   "preco": 6.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/374/33047374.png",
+   "url": "https://www.paodeacucar.com/produto/470165/biscoito-piraque-roladinho-de-goiaba-75g"
+  },
+  {
+   "id": "442458",
+   "nome": "Biscoito Chocolate ao Leite Bauducco Choco Biscuit Pacote 80g",
+   "marca": "Bauducco",
+   "preco": 10.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/653/33044653.png",
+   "url": "https://www.paodeacucar.com/produto/442458/biscoito-chocolate-ao-leite-bauducco-choco-biscuit-pacote-80g"
+  },
+  {
+   "id": "444497",
+   "nome": "Biscoito Recheado Trakinas Chocolate 126g",
+   "marca": "Trakinas",
+   "preco": 3.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/438/33042438.png",
+   "url": "https://www.paodeacucar.com/produto/444497/biscoito-recheado-trakinas-chocolate-126g"
+  },
+  {
+   "id": "1568079",
+   "nome": "Biscoito Recheio Chocolate Bono Pacote 90g",
+   "marca": "Bono",
+   "preco": 2.99,
+   "preco_original": 3.39,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/785/33053785.png",
+   "url": "https://www.paodeacucar.com/produto/1568079/biscoito-recheio-chocolate-bono-pacote-90g"
+  },
+  {
+   "id": "193975",
+   "nome": "Biscoito Passatempo Leite 150g",
+   "marca": "Passatempo",
+   "preco": 3.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/788/33074788.png",
+   "url": "https://www.paodeacucar.com/produto/193975/biscoito-passatempo-leite-150g"
+  },
+  {
+   "id": "444500",
+   "nome": "Biscoito Recheado Trakinas Morango 126g",
+   "marca": "Trakinas",
+   "preco": 3.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/937/33041937.png",
+   "url": "https://www.paodeacucar.com/produto/444500/biscoito-recheado-trakinas-morango-126g"
+  },
+  {
+   "id": "1606436",
+   "nome": "Biscoito Água com Gergelim Piraquê Pacote 215g",
+   "marca": "Piraquê",
+   "preco": 6.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/692/33054692.png",
+   "url": "https://www.paodeacucar.com/produto/1606436/biscoito-agua-com-gergelim-piraque-pacote-215g"
+  },
+  {
+   "id": "710352",
+   "nome": "Biscoito Recheado Chocolícia 132g",
+   "marca": "Chocolicia",
+   "preco": 7.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/509/33049509.png",
+   "url": "https://www.paodeacucar.com/produto/710352/biscoito-recheado-chocolicia-132g"
+  },
+  {
+   "id": "1625664",
+   "nome": "Biscoito Maisena Chocolate ao Leite Nestlé Choco Biscuit Pacote 78g",
+   "marca": "Nestlé",
+   "preco": 5.99,
+   "preco_original": 9.79,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/174/33054174.png",
+   "url": "https://www.paodeacucar.com/produto/1625664/biscoito-maisena-chocolate-ao-leite-nestle-choco-biscuit-pacote-78g"
+  },
+  {
+   "id": "177670",
+   "nome": "Biscoito Recheio Chocolate Passatempo Pacote 130g",
+   "marca": "Passatempo",
+   "preco": 2.99,
+   "preco_original": 4.39,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/6/33068006.png",
+   "url": "https://www.paodeacucar.com/produto/177670/biscoito-recheio-chocolate-passatempo-pacote-130g"
+  },
+  {
+   "id": "310906",
+   "nome": "Biscoito Wafer Recheio Chocolate Bauducco Pacote 140g",
+   "marca": "Bauducco",
+   "preco": 5.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/631/33077631.png",
+   "url": "https://www.paodeacucar.com/produto/310906/biscoito-wafer-recheio-chocolate-bauducco-pacote-140g"
+  },
+  {
+   "id": "176129",
+   "nome": "Biscoito Wafer Recheio Chocolate Passatempo Pacote 20g",
+   "marca": "Passatempo",
+   "preco": 1.59,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/484/33064484.png",
+   "url": "https://www.paodeacucar.com/produto/176129/biscoito-wafer-recheio-chocolate-passatempo-pacote-20g"
+  },
+  {
+   "id": "29992",
+   "nome": "Manteiga Extra com Sal Président Gastronomique 200g",
+   "marca": "President",
+   "preco": 15.5,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/888/33059888.png",
+   "url": "https://www.paodeacucar.com/produto/29992/manteiga-extra-com-sal-president-gastronomique-200g"
+  },
+  {
+   "id": "6971",
+   "nome": "Manteiga com Sal Aviação Pote 200g",
+   "marca": "Aviação",
+   "preco": 16.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/282/33081282.png",
+   "url": "https://www.paodeacucar.com/produto/6971/manteiga-com-sal-aviacao-pote-200g"
+  },
+  {
+   "id": "44934",
+   "nome": "Manteiga Extra sem Sal Président Gastronomique 200g",
+   "marca": "President",
+   "preco": 15.5,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/394/33060394.png",
+   "url": "https://www.paodeacucar.com/produto/44934/manteiga-extra-sem-sal-president-gastronomique-200g"
+  },
+  {
+   "id": "704825",
+   "nome": "Manteiga com Sal Sô Minas 200G",
+   "marca": "Só Minas",
+   "preco": 12.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/624/33050624.png",
+   "url": "https://www.paodeacucar.com/produto/704825/manteiga-com-sal-so-minas-200g"
+  },
+  {
+   "id": "175478",
+   "nome": "Manteiga Extra com Sal Qualitá 200g",
+   "marca": "Qualitá",
+   "preco": 12.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/965/33070965.png",
+   "url": "https://www.paodeacucar.com/produto/175478/manteiga-extra-com-sal-qualita-200g"
+  },
+  {
+   "id": "172102",
+   "nome": "Manteiga Extra com Sal Aviação 200g",
+   "marca": "Aviação",
+   "preco": 16.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/964/33065964.png",
+   "url": "https://www.paodeacucar.com/produto/172102/manteiga-extra-com-sal-aviacao-200g"
+  },
+  {
+   "id": "4286",
+   "nome": "Manteiga sem Sal Batavo 200g",
+   "marca": "Batavo",
+   "preco": 13.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/652/33036652.png",
+   "url": "https://www.paodeacucar.com/produto/4286/manteiga-sem-sal-batavo-200g"
+  },
+  {
+   "id": "176207",
+   "nome": "Manteiga Extra sem Sal Qualitá 200g",
+   "marca": "Qualitá",
+   "preco": 12.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/994/33070994.png",
+   "url": "https://www.paodeacucar.com/produto/176207/manteiga-extra-sem-sal-qualita-200g"
+  },
+  {
+   "id": "218862",
+   "nome": "Manteiga de Primeira Qualidade com Sal Aviação Pote 500g",
+   "marca": "Aviação",
+   "preco": 37.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/178/33065178.png",
+   "url": "https://www.paodeacucar.com/produto/218862/manteiga-de-primeira-qualidade-com-sal-aviacao-pote-500g"
+  },
+  {
+   "id": "450165",
+   "nome": "Manteiga Extra com Sal Président Gastronomique Pote 200g",
+   "marca": "President",
+   "preco": 16.5,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/645/33043645.png",
+   "url": "https://www.paodeacucar.com/produto/450165/manteiga-extra-com-sal-president-gastronomique-pote-200g"
+  },
+  {
+   "id": "1624413",
+   "nome": "Manteiga Extra com Sal Galbani Pote 200g",
+   "marca": "Galbani",
+   "preco": 16.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/293/33054293.png",
+   "url": "https://www.paodeacucar.com/produto/1624413/manteiga-extra-com-sal-galbani-pote-200g"
+  },
+  {
+   "id": "1624412",
+   "nome": "Manteiga Extra com Sal Galbani 200g",
+   "marca": "Galbani",
+   "preco": 14.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/246/33055246.png",
+   "url": "https://www.paodeacucar.com/produto/1624412/manteiga-extra-com-sal-galbani-200g"
+  },
+  {
+   "id": "53023",
+   "nome": "Manteiga com Sal Batavo 200g",
+   "marca": "Batavo",
+   "preco": 13.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/443/33037443.png",
+   "url": "https://www.paodeacucar.com/produto/53023/manteiga-com-sal-batavo-200g"
+  },
+  {
+   "id": "171781",
+   "nome": "Manteiga Extra sem Sal Aviação 200g",
+   "marca": "Aviação",
+   "preco": 16.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/228/33065228.png",
+   "url": "https://www.paodeacucar.com/produto/171781/manteiga-extra-sem-sal-aviacao-200g"
+  },
+  {
+   "id": "113530",
+   "nome": "Manteiga de Primeira Qualidade com Sal Aviação Lata 200g",
+   "marca": "Aviação",
+   "preco": 21.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/792/33030792.png",
+   "url": "https://www.paodeacucar.com/produto/113530/manteiga-de-primeira-qualidade-com-sal-aviacao-lata-200g"
+  },
+  {
+   "id": "365990",
+   "nome": "Refrigerante Coca-Cola Garrafa 200ml",
+   "marca": "Coca-Cola",
+   "preco": 2.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/482/33035482.png",
+   "url": "https://www.paodeacucar.com/produto/365990/refrigerante-coca-cola-garrafa-200ml"
+  },
+  {
+   "id": "290414",
+   "nome": "Refrigerante H2OH Limoneto Garrafa 500ML",
+   "marca": "H2Oh",
+   "preco": 4.0,
+   "preco_original": 4.79,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/878/33031878.jpg",
+   "url": "https://www.paodeacucar.com/produto/290414/refrigerante-h2oh-limoneto-garrafa-500ml"
+  },
+  {
+   "id": "365395",
+   "nome": "Refrigerante sem Açúcar Coca-Cola Lata 220ml",
+   "marca": "Coca-Cola",
+   "preco": 3.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/448/33086448.jpg",
+   "url": "https://www.paodeacucar.com/produto/365395/refrigerante-sem-acucar-coca-cola-lata-220ml"
+  },
+  {
+   "id": "459409",
+   "nome": "Refrigerante Guaraná Antarctica Garrafa 200ml",
+   "marca": "Guaraná Antarctica",
+   "preco": 1.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/515/33045515.png",
+   "url": "https://www.paodeacucar.com/produto/459409/refrigerante-guarana-antarctica-garrafa-200ml"
+  },
+  {
+   "id": "287414",
+   "nome": "Refrigerante Tutti Frutti Itubaína Retrô Lata 350ml",
+   "marca": "Itubaína",
+   "preco": 3.19,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/584/33087584.png",
+   "url": "https://www.paodeacucar.com/produto/287414/refrigerante-tutti-frutti-itubaina-retro-lata-350ml"
+  },
+  {
+   "id": "116962",
+   "nome": "Refrigerante H2OH! Limão Garrafa 500ml",
+   "marca": "H2Oh",
+   "preco": 4.0,
+   "preco_original": 4.79,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/243/33083243.png",
+   "url": "https://www.paodeacucar.com/produto/116962/refrigerante-h2oh-limao-garrafa-500ml"
+  },
+  {
+   "id": "290415",
+   "nome": "Refrigerante H2OH Limoneto Garrafa 1,5L",
+   "marca": "H2Oh",
+   "preco": 8.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/939/33031939.png",
+   "url": "https://www.paodeacucar.com/produto/290415/refrigerante-h2oh-limoneto-garrafa-1-5l"
+  },
+  {
+   "id": "13204",
+   "nome": "Refrigerante Coca-Cola Original Garrafa 1,5l",
+   "marca": "Coca-Cola",
+   "preco": 9.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/291/33063291.png",
+   "url": "https://www.paodeacucar.com/produto/13204/refrigerante-coca-cola-original-garrafa-1-5l"
+  },
+  {
+   "id": "44656",
+   "nome": "Refrigerante Guaraná Antarctica Garrafa 2L",
+   "marca": "Guaraná Antarctica",
+   "preco": 8.79,
+   "preco_original": 9.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/88/33036088.jpg",
+   "url": "https://www.paodeacucar.com/produto/44656/refrigerante-guarana-antarctica-garrafa-2l"
+  },
+  {
+   "id": "11672",
+   "nome": "Sal Refinado CISNE Tradicional Pacote 1Kg",
+   "marca": "Cisne",
+   "preco": 4.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/875/33029875.jpg",
+   "url": "https://www.paodeacucar.com/produto/11672/sal-refinado-cisne-tradicional-pacote-1kg"
+  },
+  {
+   "id": "176320",
+   "nome": "Sal Refinado Qualitá Pacote 1kg",
+   "marca": "Qualitá",
+   "preco": 3.39,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/516/33063516.png",
+   "url": "https://www.paodeacucar.com/produto/176320/sal-refinado-qualita-pacote-1kg"
+  },
+  {
+   "id": "1636377",
+   "nome": "Sal Marinho Mossoró Br Spices 500g",
+   "marca": "Br Spices",
+   "preco": 6.8,
+   "preco_original": 7.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/134/33070134.png",
+   "url": "https://www.paodeacucar.com/produto/1636377/sal-marinho-mossoro-br-spices-500g"
+  },
+  {
+   "id": "66655",
+   "nome": "Sal Refinado LEBRE Pacote 1Kg",
+   "marca": "Lebre",
+   "preco": 3.39,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/132/33029132.png",
+   "url": "https://www.paodeacucar.com/produto/66655/sal-refinado-lebre-pacote-1kg"
+  },
+  {
+   "id": "176340",
+   "nome": "Sal Grosso Tipo 1 Qualitá Pacote 1kg",
+   "marca": "Qualitá",
+   "preco": 3.59,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/596/33063596.png",
+   "url": "https://www.paodeacucar.com/produto/176340/sal-grosso-tipo-1-qualita-pacote-1kg"
+  },
+  {
+   "id": "13448",
+   "nome": "Sal Refinado Light CISNE Pacote 500g",
+   "marca": "Refinaria Nacional De Sal S.A.",
+   "preco": 11.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/42/33062042.jpg",
+   "url": "https://www.paodeacucar.com/produto/13448/sal-refinado-light-cisne-pacote-500g"
+  },
+  {
+   "id": "1287690",
+   "nome": "Sal Rosa do Himalaia Fino Bombay Herbs e Spices Pouch 500g",
+   "marca": "Bombay Herbs E Spices",
+   "preco": 14.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/759/33090759.png",
+   "url": "https://www.paodeacucar.com/produto/1287690/sal-rosa-do-himalaia-fino-bombay-herbs-e-spices-pouch-500g"
+  },
+  {
+   "id": "94682",
+   "nome": "Sal Marinho Grosso para Churrasco Lebre Pacote 1kg",
+   "marca": "Lebre",
+   "preco": 3.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/631/33031631.png",
+   "url": "https://www.paodeacucar.com/produto/94682/sal-marinho-grosso-para-churrasco-lebre-pacote-1kg"
+  },
+  {
+   "id": "110482",
+   "nome": "Sal Grosso para Churrasco Cisne Pacote 1kg",
+   "marca": "Cisne",
+   "preco": 4.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/282/33029282.png",
+   "url": "https://www.paodeacucar.com/produto/110482/sal-grosso-para-churrasco-cisne-pacote-1kg"
+  },
+  {
+   "id": "1287688",
+   "nome": "Sal Rosa do Himalaia Grosso Bombay Herbs e Spices Pouch 500g Refil",
+   "marca": "Kook",
+   "preco": 15.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/892/33051892.png",
+   "url": "https://www.paodeacucar.com/produto/1287688/sal-rosa-do-himalaia-grosso-bombay-herbs-e-spices-pouch-500g-refil"
+  },
+  {
+   "id": "1628797",
+   "nome": "Sal Rosa do Himalaia com Moedor BR Spices Salt Selection Vidro 100g",
+   "marca": "Br Spices",
+   "preco": 18.95,
+   "preco_original": 19.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/758/33055758.png",
+   "url": "https://www.paodeacucar.com/produto/1628797/sal-rosa-do-himalaia-com-moedor-br-spices-salt-selection-vidro-100g"
+  },
+  {
+   "id": "1624395",
+   "nome": "Sal Rosa do Himalaia Fino BR Spices Salt Selection Pouch 500g",
+   "marca": "Br Spices",
+   "preco": 13.06,
+   "preco_original": 14.49,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/66/33055066.png",
+   "url": "https://www.paodeacucar.com/produto/1624395/sal-rosa-do-himalaia-fino-br-spices-salt-selection-pouch-500g"
+  },
+  {
+   "id": "1628798",
+   "nome": "Sal de Parrilla Argentino Original BR Spices Churrasco Frasco 1,1kg",
+   "marca": "Br Spices",
+   "preco": 20.39,
+   "preco_original": 22.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/162/33055162.png",
+   "url": "https://www.paodeacucar.com/produto/1628798/sal-de-parrilla-argentino-original-br-spices-churrasco-frasco-1-1kg"
+  },
+  {
+   "id": "1624397",
+   "nome": "Sal Marinho com Moedor Integral BR Spices Salt Selection Vidro 100g",
+   "marca": "Br Spices",
+   "preco": 19.95,
+   "preco_original": 24.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/909/33055909.png",
+   "url": "https://www.paodeacucar.com/produto/1624397/sal-marinho-com-moedor-integral-br-spices-salt-selection-vidro-100g"
+  },
+  {
+   "id": "137290",
+   "nome": "Detergente Líquido Neutro Limpol Squeeze 500ml",
+   "marca": "Limpol",
+   "preco": 2.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/510/33076510.png",
+   "url": "https://www.paodeacucar.com/produto/137290/detergente-liquido-neutro-limpol-squeeze-500ml"
+  },
+  {
+   "id": "103465",
+   "nome": "Detergente Líquido Cristal Limpol Squeeze 500ml",
+   "marca": "Limpol",
+   "preco": 2.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/593/33091593.png",
+   "url": "https://www.paodeacucar.com/produto/103465/detergente-liquido-cristal-limpol-squeeze-500ml"
+  },
+  {
+   "id": "72578",
+   "nome": "Detergente Líquido Clear Qualitá Squeeze 500ml",
+   "marca": "Qualitá",
+   "preco": 2.69,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/781/33062781.png",
+   "url": "https://www.paodeacucar.com/produto/72578/detergente-liquido-clear-qualita-squeeze-500ml"
+  },
+  {
+   "id": "70008",
+   "nome": "Detergente Líquido Coco Limpol Squeeze 500ml",
+   "marca": "Limpol",
+   "preco": 2.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/270/33089270.png",
+   "url": "https://www.paodeacucar.com/produto/70008/detergente-liquido-coco-limpol-squeeze-500ml"
+  },
+  {
+   "id": "201893",
+   "nome": "Detergente Líquido Coco Qualitá Squeeze 500ml",
+   "marca": "Qualitá",
+   "preco": 2.69,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/149/33065149.png",
+   "url": "https://www.paodeacucar.com/produto/201893/detergente-liquido-coco-qualita-squeeze-500ml"
+  },
+  {
+   "id": "71240",
+   "nome": "Detergente Líquido Neutro QUALITÁ 500ml",
+   "marca": "Qualitá",
+   "preco": 2.69,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/0/33063000.png",
+   "url": "https://www.paodeacucar.com/produto/71240/detergente-liquido-neutro-qualita-500ml"
+  },
+  {
+   "id": "169400",
+   "nome": "Detergente Líquido Limão Limpol Squeeze 500ml",
+   "marca": "Limpol",
+   "preco": 2.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/268/33089268.png",
+   "url": "https://www.paodeacucar.com/produto/169400/detergente-liquido-limao-limpol-squeeze-500ml"
+  },
+  {
+   "id": "71370",
+   "nome": "Detergente Líquido de Limão QUALITÁ 500ml",
+   "marca": "Qualitá",
+   "preco": 2.69,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/439/33062439.png",
+   "url": "https://www.paodeacucar.com/produto/71370/detergente-liquido-de-limao-qualita-500ml"
+  },
+  {
+   "id": "72149",
+   "nome": "Detergente Líquido Maçã Qualitá Squeeze 500ml",
+   "marca": "Qualitá",
+   "preco": 2.69,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/199/33062199.png",
+   "url": "https://www.paodeacucar.com/produto/72149/detergente-liquido-maca-qualita-squeeze-500ml"
+  },
+  {
+   "id": "68697",
+   "nome": "Detergente Líquido Maçã Limpol Squeeze 500ml",
+   "marca": "Limpol",
+   "preco": 2.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/271/33089271.png",
+   "url": "https://www.paodeacucar.com/produto/68697/detergente-liquido-maca-limpol-squeeze-500ml"
+  },
+  {
+   "id": "267159",
+   "nome": "Detergente Pastilha para Máquina de Lavar Louças Qualitá Caixa 500g 25 Unidades",
+   "marca": "Qualitá",
+   "preco": 27.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/338/33031338.png",
+   "url": "https://www.paodeacucar.com/produto/267159/detergente-pastilha-para-maquina-de-lavar-loucas-qualita-caixa-500g-25-unidades"
+  },
+  {
+   "id": "267166",
+   "nome": "Detergente Pó para Máquina de Lavar Louças Qualitá Frasco 500g",
+   "marca": "Qualitá",
+   "preco": 29.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/709/33030709.png",
+   "url": "https://www.paodeacucar.com/produto/267166/detergente-po-para-maquina-de-lavar-loucas-qualita-frasco-500g"
+  },
+  {
+   "id": "87396",
+   "nome": "Detergente Pó para Máquina de Lavar Louças Finish Power Powder Advanced Pote 1kg",
+   "marca": "Finish",
+   "preco": 75.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/459/33074459.png",
+   "url": "https://www.paodeacucar.com/produto/87396/detergente-po-para-maquina-de-lavar-loucas-finish-power-powder-advanced-pote-1kg"
+  },
+  {
+   "id": "443470",
+   "nome": "Detergente Pó para Máquina de Lavar Louças Finish Power Powder Advanced Pote 450g",
+   "marca": "Finish",
+   "preco": 34.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/431/33042431.png",
+   "url": "https://www.paodeacucar.com/produto/443470/detergente-po-para-maquina-de-lavar-loucas-finish-power-powder-advanced-pote-450g"
+  },
+  {
+   "id": "466644",
+   "nome": "Detergente Tablete para Máquina de Lavar Louças Finish Powerball All In 1 Sachê 480g 30 Unidades Embalagem Econômica",
+   "marca": "Finish",
+   "preco": 79.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/924/33047924.png",
+   "url": "https://www.paodeacucar.com/produto/466644/detergente-tablete-para-maquina-de-lavar-loucas-finish-powerball-all-in-1-sache-480g-30-unidades-embalagem-economica"
+  },
+  {
+   "id": "1404204",
+   "nome": "Molho de Tomate Pomarola Tradicional 300g",
+   "marca": "Pomarola",
+   "preco": 4.09,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/823/33052823.png",
+   "url": "https://www.paodeacucar.com/produto/1404204/molho-de-tomate-pomarola-tradicional-300g"
+  },
+  {
+   "id": "1567692",
+   "nome": "Molho de Tomate Tradicional Knorr",
+   "marca": "Knorr",
+   "preco": 3.39,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/122/33054122.png",
+   "url": "https://www.paodeacucar.com/produto/1567692/molho-de-tomate-tradicional-knorr"
+  },
+  {
+   "id": "81017",
+   "nome": "Molho de Tomate Basílico Barilla Vidro 400g",
+   "marca": "Barilla",
+   "preco": 24.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/540/33082540.png",
+   "url": "https://www.paodeacucar.com/produto/81017/molho-de-tomate-basilico-barilla-vidro-400g"
+  },
+  {
+   "id": "1464650",
+   "nome": "Molho de Tomate Passata Pomarola 300g",
+   "marca": "Pomarola",
+   "preco": 5.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/830/33008830.png",
+   "url": "https://www.paodeacucar.com/produto/1464650/molho-de-tomate-passata-pomarola-300g"
+  },
+  {
+   "id": "1616063",
+   "nome": "Molho de Tomate Passata Qualitá Sachê 300g",
+   "marca": "Qualitá",
+   "preco": 4.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/785/33055785.png",
+   "url": "https://www.paodeacucar.com/produto/1616063/molho-de-tomate-passata-qualita-sache-300g"
+  },
+  {
+   "id": "791647",
+   "nome": "Molho de Tomate Refogado Qualitá Sachê 300g",
+   "marca": "Qualitá",
+   "preco": 3.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/192/33086192.png",
+   "url": "https://www.paodeacucar.com/produto/791647/molho-de-tomate-refogado-qualita-sache-300g"
+  },
+  {
+   "id": "464310",
+   "nome": "Molho de Tomate Pomodoro Barilla Vidro 400g",
+   "marca": "Barilla",
+   "preco": 24.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/537/33082537.png",
+   "url": "https://www.paodeacucar.com/produto/464310/molho-de-tomate-pomodoro-barilla-vidro-400g"
+  },
+  {
+   "id": "1551449",
+   "nome": "Molho de Tomate Tradicional Salsaretti Sachê 300g",
+   "marca": "Salsaretti",
+   "preco": 2.59,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/332/33053332.png",
+   "url": "https://www.paodeacucar.com/produto/1551449/molho-de-tomate-tradicional-salsaretti-sache-300g"
+  },
+  {
+   "id": "1633718",
+   "nome": "Molho de Tomate com Pedaços Tradicional Heinz Sachê 240g",
+   "marca": "Heinz",
+   "preco": 3.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/254/33071254.png",
+   "url": "https://www.paodeacucar.com/produto/1633718/molho-de-tomate-com-pedacos-tradicional-heinz-sache-240g"
+  },
+  {
+   "id": "1633716",
+   "nome": "Molho de Tomate Tradicional Quero Sachê 240g",
+   "marca": "Quero",
+   "preco": 2.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/614/33058614.png",
+   "url": "https://www.paodeacucar.com/produto/1633716/molho-de-tomate-tradicional-quero-sache-240g"
+  },
+  {
+   "id": "1492194",
+   "nome": "Molho de Tomate Tradicional Hemmer 300G",
+   "marca": "Hemmer",
+   "preco": 3.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/263/33051263.png",
+   "url": "https://www.paodeacucar.com/produto/1492194/molho-de-tomate-tradicional-hemmer-300g"
+  },
+  {
+   "id": "273147",
+   "nome": "Molho Tomate Pomarola Caseiro Sachê 300g",
+   "marca": "Pomarola",
+   "preco": 5.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/130/33033130.png",
+   "url": "https://www.paodeacucar.com/produto/273147/molho-tomate-pomarola-caseiro-sache-300g"
+  },
+  {
+   "id": "108930",
+   "nome": "Molho de Tomate Passata La Pastina Vidro 680g",
+   "marca": "La Pastina",
+   "preco": 25.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/193/33061193.png",
+   "url": "https://www.paodeacucar.com/produto/108930/molho-de-tomate-passata-la-pastina-vidro-680g"
+  },
+  {
+   "id": "468855",
+   "nome": "Molho de Tomate Passata Pomarola Chef Vidro 700g",
+   "marca": "Pomarola",
+   "preco": 23.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/174/33048174.png",
+   "url": "https://www.paodeacucar.com/produto/468855/molho-de-tomate-passata-pomarola-chef-vidro-700g"
+  },
+  {
+   "id": "1633719",
+   "nome": "Molho de Tomate com Manjericão Heinz Sachê 240g",
+   "marca": "Heinz",
+   "preco": 5.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/240/33078240.png",
+   "url": "https://www.paodeacucar.com/produto/1633719/molho-de-tomate-com-manjericao-heinz-sache-240g"
+  },
+  {
+   "id": "1376194",
+   "nome": "Achocolatado em Pó Original Toddy 370g",
+   "marca": "Toddy",
+   "preco": 11.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/168/33052168.png",
+   "url": "https://www.paodeacucar.com/produto/1376194/achocolatado-em-po-original-toddy-370g"
+  },
+  {
+   "id": "1627879",
+   "nome": "Achocolatado Pó Nescau Lata 350g",
+   "marca": "Nescau",
+   "preco": 13.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/166/33056166.png",
+   "url": "https://www.paodeacucar.com/produto/1627879/achocolatado-po-nescau-lata-350g"
+  },
+  {
+   "id": "302990",
+   "nome": "Achocolatado Em Pó Original Toddy 700g + Econômica",
+   "marca": "Toddy",
+   "preco": 18.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/643/33032643.png",
+   "url": "https://www.paodeacucar.com/produto/302990/achocolatado-em-po-original-toddy-700g-economica"
+  },
+  {
+   "id": "105092",
+   "nome": "Achocolatado Em Pó Light Toddy Pote 380g",
+   "marca": "Toddy",
+   "preco": 19.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/818/33062818.png",
+   "url": "https://www.paodeacucar.com/produto/105092/achocolatado-em-po-light-toddy-pote-380g"
+  },
+  {
+   "id": "586542",
+   "nome": "Achocolatado Pó Nescau Pacote 550g Refil Econômico",
+   "marca": "Nescau",
+   "preco": 19.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/542/33048542.png",
+   "url": "https://www.paodeacucar.com/produto/586542/achocolatado-po-nescau-pacote-550g-refil-economico"
+  },
+  {
+   "id": "1617743",
+   "nome": "Achocolatado Pó Nescau Lata 350g",
+   "marca": "Nescau",
+   "preco": 16.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/159/33055159.png",
+   "url": "https://www.paodeacucar.com/produto/1617743/achocolatado-po-nescau-lata-350g"
+  },
+  {
+   "id": "807863",
+   "nome": "Achocolatado Em Pó Original Toddy Pote 750g",
+   "marca": "Toddy",
+   "preco": 20.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/656/33052656.png",
+   "url": "https://www.paodeacucar.com/produto/807863/achocolatado-em-po-original-toddy-pote-750g"
+  },
+  {
+   "id": "1607113",
+   "nome": "Achocolatado Pó Nescau Lata 200g",
+   "marca": "Nescau",
+   "preco": 10.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/347/33054347.png",
+   "url": "https://www.paodeacucar.com/produto/1607113/achocolatado-po-nescau-lata-200g"
+  },
+  {
+   "id": "1571140",
+   "nome": "Achocolatado Pó 60% Cacau Nescau Extra Cacau Lata 180g",
+   "marca": "Nescau",
+   "preco": 20.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/381/33055381.png",
+   "url": "https://www.paodeacucar.com/produto/1571140/achocolatado-po-60-cacau-nescau-extra-cacau-lata-180g"
+  },
+  {
+   "id": "1583425",
+   "nome": "Achocolatado Pó Nescau Lata 670g",
+   "marca": "Nescau",
+   "preco": 24.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/210/33055210.png",
+   "url": "https://www.paodeacucar.com/produto/1583425/achocolatado-po-nescau-lata-670g"
+  },
+  {
+   "id": "1376193",
+   "nome": "Achocolatado em Pó Original Toddy 480g + Econômica",
+   "marca": "Toddy",
+   "preco": 12.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/187/33051187.png",
+   "url": "https://www.paodeacucar.com/produto/1376193/achocolatado-em-po-original-toddy-480g-economica"
+  },
+  {
+   "id": "394035",
+   "nome": "Achocolatado Chocolatto 3 Corações Refil Pacote 700g",
+   "marca": "3 Corações",
+   "preco": 19.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/333/33039333.png",
+   "url": "https://www.paodeacucar.com/produto/394035/achocolatado-chocolatto-3-coracoes-refil-pacote-700g"
+  },
+  {
+   "id": "1617278",
+   "nome": "Achocolatado em Pó Original Toddy 300G + Econômica",
+   "marca": "Toddy",
+   "preco": 10.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/272/33055272.png",
+   "url": "https://www.paodeacucar.com/produto/1617278/achocolatado-em-po-original-toddy-300g-economica"
+  },
+  {
+   "id": "335965",
+   "nome": "Achocolatado Chocolatto 3 Corações Refil Pacote 300g",
+   "marca": "3 Corações",
+   "preco": 8.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/422/33056422.png",
+   "url": "https://www.paodeacucar.com/produto/335965/achocolatado-chocolatto-3-coracoes-refil-pacote-300g"
+  },
+  {
+   "id": "91384",
+   "nome": "Bebida Láctea Uht Chocolate Toddynho Caixa 200Ml",
+   "marca": "Toddynho",
+   "preco": 4.19,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/374/33079374.png",
+   "url": "https://www.paodeacucar.com/produto/91384/bebida-lactea-uht-chocolate-toddynho-caixa-200ml"
+  },
+  {
+   "id": "178252",
+   "nome": "Ovos Vermelhos Grande Orgânico Taeq Bandeja 10 Unidades",
+   "marca": "Taeq",
+   "preco": 20.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/575/33063575.png",
+   "url": "https://www.paodeacucar.com/produto/178252/ovos-vermelhos-grande-organico-taeq-bandeja-10-unidades"
+  },
+  {
+   "id": "455115",
+   "nome": "Ovos Caipira Grande Qualitá Bandeja 20 Unidades",
+   "marca": "Qualitá",
+   "preco": 18.99,
+   "preco_original": 26.99,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/893/33085893.png",
+   "url": "https://www.paodeacucar.com/produto/455115/ovos-caipira-grande-qualita-bandeja-20-unidades"
+  },
+  {
+   "id": "1636359",
+   "nome": "Ovos Vermelhos Qualitá Livre de Gaiola Bandeja 20 Unidades",
+   "marca": "Qualitá",
+   "preco": 24.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/250/33056250.png",
+   "url": "https://www.paodeacucar.com/produto/1636359/ovos-vermelhos-qualita-livre-de-gaiola-bandeja-20-unidades"
+  },
+  {
+   "id": "1567345",
+   "nome": "Ovos Vermelhos Happy Eggs com 10 Unidades",
+   "marca": "Genérico",
+   "preco": 15.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/422/33055422.png",
+   "url": "https://www.paodeacucar.com/produto/1567345/ovos-vermelhos-happy-eggs-com-10-unidades"
+  },
+  {
+   "id": "60810",
+   "nome": "Ovos Caipira Bandeja Happy Eggs com 20 Unidades",
+   "marca": "Mantiqueira",
+   "preco": 26.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/120/33086120.png",
+   "url": "https://www.paodeacucar.com/produto/60810/ovos-caipira-bandeja-happy-eggs-com-20-unidades"
+  },
+  {
+   "id": "1640606",
+   "nome": "Ovo Branco Grande Com 20 Unidades Mantiqueira",
+   "marca": "Generico Flv",
+   "preco": 17.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/366/33090366.png",
+   "url": "https://www.paodeacucar.com/produto/1640606/ovo-branco-grande-com-20-unidades-mantiqueira"
+  },
+  {
+   "id": "1640897",
+   "nome": "Ovo Vermelho Grande Caipira com 15 Unidades",
+   "marca": "Generico Flv",
+   "preco": 26.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/631/32989631.png",
+   "url": "https://www.paodeacucar.com/produto/1640897/ovo-vermelho-grande-caipira-com-15-unidades"
+  },
+  {
+   "id": "447316",
+   "nome": "Ovos Caipira Grande Korin Boa Pedida Bandeja 10 Unidades",
+   "marca": "Korin",
+   "preco": 21.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/165/32964165.png",
+   "url": "https://www.paodeacucar.com/produto/447316/ovos-caipira-grande-korin-boa-pedida-bandeja-10-unidades"
+  },
+  {
+   "id": "1454039",
+   "nome": "Ovo Vermelho Happy Eggs Mantiqueira Grande Bandeja com 20 Unidades",
+   "marca": "Mantiqueira",
+   "preco": 24.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/119/33086119.png",
+   "url": "https://www.paodeacucar.com/produto/1454039/ovo-vermelho-happy-eggs-mantiqueira-grande-bandeja-com-20-unidades"
+  },
+  {
+   "id": "245703",
+   "nome": "Ovos Caipira Grande Qualitá Bandeja 10 Unidades",
+   "marca": "Qualitá",
+   "preco": 16.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/470/33069470.png",
+   "url": "https://www.paodeacucar.com/produto/245703/ovos-caipira-grande-qualita-bandeja-10-unidades"
+  },
+  {
+   "id": "379199",
+   "nome": "Ovos Branco Jumbo com 20 Unidades",
+   "marca": "Generico Flv",
+   "preco": 21.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/469/33090469.png",
+   "url": "https://www.paodeacucar.com/produto/379199/ovos-branco-jumbo-com-20-unidades"
+  },
+  {
+   "id": "1539169",
+   "nome": "Ovo Vermelho Grande Happy Eggs Bandeja com 10 unidade",
+   "marca": "Genérico",
+   "preco": 14.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/508/33052508.jpg",
+   "url": "https://www.paodeacucar.com/produto/1539169/ovo-vermelho-grande-happy-eggs-bandeja-com-10-unidade"
+  },
+  {
+   "id": "1567344",
+   "nome": "Ovos Branco Jumbo Happy Eggs com 10 Unidades",
+   "marca": "Genérico",
+   "preco": 12.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/926/33054926.png",
+   "url": "https://www.paodeacucar.com/produto/1567344/ovos-branco-jumbo-happy-eggs-com-10-unidades"
+  },
+  {
+   "id": "1464647",
+   "nome": "Ovos Orgânicos Caipiras Vermelhos Fazenda da Toca Tipo Jumbo 10 Unidades",
+   "marca": "Fazenda Da Toca",
+   "preco": 24.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/294/32965294.jpg",
+   "url": "https://www.paodeacucar.com/produto/1464647/ovos-organicos-caipiras-vermelhos-fazenda-da-toca-tipo-jumbo-10-unidades"
+  },
+  {
+   "id": "123706",
+   "nome": "Ovos Branco Grandes Bandeja com 12 Unidades",
+   "marca": "Genérico",
+   "preco": 12.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://static.paodeacucar.com/img/uploads/1/678/33062678.png",
+   "url": "https://www.paodeacucar.com/produto/123706/ovos-branco-grandes-bandeja-com-12-unidades"
+  }
+ ]
+}

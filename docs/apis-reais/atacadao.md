@@ -1,0 +1,5 @@
+Supermercado Atacadão
+
+rota: https://www.atacadao.com.br/api/graphql?operationName=ProductsQuery&variables=%7B%22first%22%3A20%2C%22after%22%3A%2220%22%2C%22sort%22%3A%22score_desc%22%2C%22term%22%3A%22arroz%22%2C%22selectedFacets%22%3A%5B%7B%22key%22%3A%22channel%22%2C%22value%22%3A%22%7B%5C%22salesChannel%5C%22%3A%5C%221%5C%22%2C%5C%22seller%5C%22%3A%5C%22atacadaobr60%5C%22%2C%5C%22regionId%5C%22%3A%5C%22U1cjYXRhY2FkYW9icjYw%5C%22%7D%22%7D%2C%7B%22key%22%3A%22locale%22%2C%22value%22%3A%22pt-BR%22%7D%5D%7D
+
+payload: operationName=ProductsQuery&variables=%7B%22first%22%3A20%2C%22after%22%3A%2220%22%2C%22sort%22%3A%22score_desc%22%2C%22term%22%3A%22arroz%22%2C%22selectedFacets%22%3A%5B%7B%22key%22%3A%22channel%22%2C%22value%22%3A%22%7B%5C%22salesChannel%5C%22%3A%5C%221%5C%22%2C%5C%22seller%5C%22%3A%5C%22atacadaobr60%5C%22%2C%5C%22regionId%5C%22%3A%5C%22U1cjYXRhY2FkYW9icjYw%5C%22%7D%22%7D%2C%7B%22key%22%3A%22locale%22%2C%22value%22%3A%22pt-BR%22%7D%5D%7D
