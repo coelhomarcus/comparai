@@ -1,8 +1,0 @@
-# Python
-.venv/
-__pycache__/
-.pytest_cache/
-markets/*/*.db
-logs/
-
-.claude/
