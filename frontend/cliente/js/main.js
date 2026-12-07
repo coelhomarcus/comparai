@@ -31,8 +31,9 @@ form.addEventListener("submit", (e) => {
 ordenar.addEventListener("change", () => ultimoTermo && buscar(ultimoTermo));
 document.querySelectorAll(".sugestao").forEach((b) =>
   b.addEventListener("click", () => {
-    campo.value = b.textContent;
-    buscar(b.textContent);
+    const termo = b.dataset.termo || b.textContent.trim();
+    campo.value = termo;
+    buscar(termo);
   }),
 );
 

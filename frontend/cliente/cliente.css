@@ -84,23 +84,69 @@ a { color: inherit; }
 .aviso strong { display: block; }
 .aviso ul { margin: 0.25rem 0 0; padding-left: 1.1rem; }
 
-/* boas-vindas, antes da primeira busca */
-.boas-vindas {
-  display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem; align-items: end;
-  background: var(--loja); color: var(--papel); border-radius: 14px; padding: clamp(1.5rem, 4vw, 3rem);
+/* boas-vindas, antes da primeira busca: banner com a foto de um corredor recortada
+   em forma de etiqueta de preço (a mesma do logotipo), com o "trilho" da prateleira
+   embaixo mostrando os quatro supermercados; depois, atalhos com foto dos produtos. */
+.boas-vindas { display: grid; gap: 1.25rem; }
+.vitrine {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center; background: var(--loja); color: var(--papel); border-radius: 14px;
+  padding: clamp(1.5rem, 4vw, 3rem); overflow: hidden;
 }
-.boas-vindas h1 {
-  font-size: clamp(1.8rem, 3.6vw, 2.9rem); font-weight: 900; font-stretch: 75%; line-height: 1.02; max-width: 20ch;
+.vitrine h1 {
+  font-size: clamp(2rem, 4.4vw, 3.6rem); font-weight: 900; font-stretch: 70%; line-height: 0.98;
+  letter-spacing: -0.01em; max-width: 17ch; text-wrap: balance;
 }
-.boas-vindas-texto p { margin-top: 0.9rem; max-width: 52ch; color: #d4eadc; }
-.mais-buscados { background: var(--papel); color: var(--tinta); border-radius: 10px; padding: 1.1rem 1.2rem; }
-.mais-buscados h2 { font-size: 1rem; font-weight: 800; margin-bottom: 0.6rem; }
-.sugestoes { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.vitrine-texto p { margin-top: 1.1rem; max-width: 46ch; color: #d4eadc; font-size: 1.05rem; }
+
+.vitrine-foto { position: relative; margin: 0; }
+.vitrine-foto img {
+  display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--loja-escura);
+  border-radius: 0 18px 18px 0;
+  /* ponta da etiqueta à esquerda */
+  clip-path: polygon(13% 0, 100% 0, 100% 100%, 13% 100%, 0 50%);
+}
+/* furo do barbante */
+.vitrine-foto::before {
+  content: ""; position: absolute; z-index: 1; left: 6.5%; top: 50%; width: 1.4rem; height: 1.4rem;
+  translate: -50% -50%; border-radius: 50%; background: var(--loja); box-shadow: 0 0 0 4px var(--etiqueta);
+}
+.vitrine-foto figcaption {
+  position: absolute; right: 0.6rem; top: 0.5rem; font-size: 0.68rem; color: #fff;
+  text-shadow: 0 1px 2px rgb(0 0 0 / 0.6);
+}
+
+/* trilho de preços da prateleira, com os supermercados */
+.logos-mercados {
+  position: absolute; left: 13%; right: 0; bottom: 0; list-style: none; margin: 0; padding: 0.5rem;
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem;
+  background: var(--etiqueta); border-radius: 0 0 18px 0;
+}
+.logos-mercados li {
+  display: flex; align-items: center; gap: 0.4rem; min-width: 0; padding: 0.4rem 0.5rem;
+  background: var(--papel); border-radius: 6px; border-bottom: 3px solid var(--cor-mercado, var(--loja));
+  font-size: 0.8rem; font-weight: 800; line-height: 1.1; color: var(--tinta);
+}
+.logos-mercados .simbolo { flex: none; width: 1.6rem; height: 1.6rem; object-fit: contain; }
+
+/* atalhos de busca com foto */
+.mais-buscados h2 { font-size: 1.25rem; font-weight: 900; font-stretch: 80%; margin-bottom: 0.75rem; }
+.sugestoes {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 0.75rem;
+}
 .sugestao {
-  border: 1px solid var(--linha); background: var(--papel); border-radius: 999px;
-  padding: 0.35rem 0.85rem; cursor: pointer; font-size: 0.92rem;
+  display: grid; justify-items: center; gap: 0.5rem; width: 100%; height: 100%;
+  padding: 0.9rem 0.6rem 0.8rem; border: 1px solid var(--linha); border-radius: 12px;
+  background: var(--papel); color: var(--tinta); cursor: pointer; font-weight: 700; font-size: 0.95rem;
 }
+.sugestao-foto {
+  display: grid; place-items: center; width: 5.5rem; height: 5.5rem; border-radius: 50%;
+  background: var(--loja-clara); overflow: hidden;
+}
+.sugestao-foto img { width: 78%; height: 78%; object-fit: contain; mix-blend-mode: multiply; }
 .sugestao:hover { border-color: var(--loja); color: var(--loja); }
+.sugestao:hover .sugestao-foto { background: #d3e9db; }
 
 /* banner da melhor oferta */
 .melhor {
@@ -204,22 +250,11 @@ a { color: inherit; }
 .lista-rodape { list-style: none; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 0.3rem; font-size: 0.9rem; }
 .lista-rodape li { display: flex; align-items: center; min-height: 1.9rem; }
 
-/* logos dos supermercados (boas-vindas e rodapé) */
+/* logos dos supermercados (trilho das boas-vindas e rodapé) */
 .logo-mercado { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 0.92rem; color: var(--tinta); }
 .logo-mercado .simbolo { height: 1.25rem; width: 1.5rem; object-fit: contain; }
 .logo-mercado-imagem { width: auto; display: block; }
 
-.logos-mercados {
-  list-style: none; padding: 0; margin: 1.4rem 0 0;
-  display: flex; flex-wrap: wrap; gap: 0.6rem;
-}
-.logos-mercados li {
-  display: grid; place-items: center; min-width: 8.5rem; height: 4rem; padding: 0 1rem;
-  background: var(--papel); border-radius: 10px;
-}
-.logos-mercados .logo-mercado { font-size: 1.1rem; font-weight: 800; }
-.logos-mercados .logo-mercado .simbolo { height: 2rem; width: 2.4rem; }
-.logos-mercados .logo-mercado-imagem { max-height: 2.9rem; max-width: 9rem; }
 .rodape-final {
   max-width: var(--largura); margin: 0 auto; padding: 1rem var(--margem) 1.5rem;
   border-top: 1px solid #e1e6e2; font-size: 0.8rem; color: var(--tinta-suave);
@@ -232,7 +267,8 @@ a { color: inherit; }
   .topo-linha { grid-template-columns: auto minmax(0, 1fr); }
   .melhor { grid-template-columns: auto minmax(0, 1fr); }
   .melhor-preco { grid-column: 1 / -1; grid-template-columns: auto auto; justify-content: space-between; align-items: center; }
-  .boas-vindas { grid-template-columns: 1fr; }
+  .vitrine { grid-template-columns: 1fr; }
+  .vitrine h1 { max-width: 18ch; }
   .rodape-conteudo { grid-template-columns: 1fr 1fr; }
   .rodape-conteudo > :last-child { grid-column: 1 / -1; }
 }
@@ -248,11 +284,14 @@ a { color: inherit; }
   .melhor-foto { width: 5.5rem; height: 5.5rem; padding: 0.4rem; }
   .melhor .etiqueta .valor { font-size: 2.6rem; }
   .rodape-conteudo { grid-template-columns: 1fr; }
-  .logos-mercados { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .logos-mercados li { min-width: 0; height: 3.4rem; padding: 0 0.6rem; }
-  .logos-mercados .logo-mercado { font-size: 0.95rem; }
-  .logos-mercados .logo-mercado .simbolo { height: 1.6rem; width: 1.9rem; }
-  .logos-mercados .logo-mercado-imagem { max-height: 2.3rem; max-width: 100%; }
+  .vitrine-foto img { aspect-ratio: 5 / 4; }
+  /* no celular o trilho mostra só os símbolos (os nomes estão no texto ao lado) */
+  .logos-mercados li { justify-content: center; padding: 0.35rem; }
+  .logos-mercados li span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .logos-mercados .simbolo { width: 1.7rem; height: 1.7rem; }
+  .sugestoes { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem; }
+  .sugestao { font-size: 0.76rem; padding: 0.55rem 0.2rem 0.5rem; gap: 0.35rem; border-radius: 10px; line-height: 1.15; }
+  .sugestao-foto { width: 3.6rem; height: 3.6rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {

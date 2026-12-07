@@ -35,7 +35,7 @@ São **sete processos independentes**: o site do cliente e o painel de controle 
 - mantém um cache de 5 min das respostas da API real e um **snapshot local** (~260 produtos), usado quando o site real falha ou demora mais de 4 s, ou para rodar sem internet;
 - permite simular falhas em tempo de execução (`PUT /admin/falhas`): atraso, indisponibilidade (503), ausência de resposta, falha intermitente e recuperação automática após um tempo.
 
-O backend consulta os quatro serviços **em paralelo** (`asyncio.gather`), isola a falha de cada um, consolida os produtos (ordenação por preço ou por preço por kg/L, calculado a partir do nome) e devolve sempre uma resposta, mesmo parcial. Diagramas de arquitetura, casos de uso, sequência e circuit breaker estão em [arquitetura.md](../arquitetura.md).
+O backend consulta os quatro serviços **em paralelo** (`asyncio.gather`), isola a falha de cada um, consolida os produtos (ordenação por preço ou por preço por kg/L, calculado com a medida informada pela API do supermercado ou, na falta dela, a partir do nome) e devolve sempre uma resposta, mesmo parcial. Diagramas de arquitetura, casos de uso, sequência e circuit breaker estão em [arquitetura.md](../arquitetura.md).
 
 ## 3. Protocolo de comunicação
 

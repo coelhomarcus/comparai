@@ -9,7 +9,7 @@
 | RF03 | O backend deve consultar quatro serviços independentes de supermercado (Atacadão, Carrefour, Mateus, Pão de Açúcar). | `backend/aggregator.py`, `services/*` |
 | RF04 | Cada serviço deve obter os produtos da API real do seu supermercado e devolvê-los em um formato JSON comum. | `services/*/adapter.py`, `services/core/models.py` |
 | RF05 | O backend deve consolidar as respostas em uma única lista, ordenável por preço, preço por kg/L, mercado ou nome, e indicar a melhor oferta. | `backend/consolidation.py` |
-| RF06 | O sistema deve calcular o preço por quilo ou por litro a partir do nome do produto, para comparar embalagens diferentes. | `extrair_medida()` |
+| RF06 | O sistema deve calcular o preço por quilo ou por litro, para comparar embalagens diferentes: primeiro com a medida informada pela API do supermercado (peso, volume ou preço por kg dos produtos a granel) e, quando ela não vem, a partir do nome do produto. | `services/*/adapter.py`, `_preco_unitario()` e `extrair_medida()` em `backend/consolidation.py` |
 | RF07 | O sistema deve identificar serviços indisponíveis (conexão recusada, HTTP 503, timeout) e informar o motivo ao usuário. | `backend/service_client.py`, aviso no site do cliente |
 | RF08 | O sistema deve apresentar resultados parciais quando algum serviço falhar, e usar o último resultado salvo daquele serviço quando houver. | `backend/aggregator.py` |
 | RF09 | Cada serviço deve permitir simular atraso artificial, indisponibilidade (503), ausência de resposta, falhas intermitentes e recuperação, ativáveis em tempo de execução. | `services/core/faults.py`, `PUT /admin/falhas`, botões das caixas no painel de controle |

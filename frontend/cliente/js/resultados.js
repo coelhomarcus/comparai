@@ -3,7 +3,7 @@
 // vitrine de produtos.
 
 import { el, hora, preco, tempo } from "/comum/formato.js";
-import { comNome, logoCompleto, simbolo } from "/comum/logos.js";
+import { comNome, simbolo } from "/comum/logos.js";
 
 const abas = document.getElementById("mercados");
 const rodape = document.getElementById("lista-rodape");
@@ -274,7 +274,10 @@ export function definirMercados(lista) {
   rodape.replaceChildren(
     ...lista.map((m) => el("li", {}, comNome(m.id, m.nome))),
   );
-  logosBoasVindas.replaceChildren(...lista.map((m) => el("li", {}, logoCompleto(m.id, m.nome))));
+  // Trilho de preços da foto de boas-vindas: símbolo e nome de cada supermercado.
+  logosBoasVindas.replaceChildren(
+    ...lista.map((m) => el("li", { style: `--cor-mercado:${m.cor}` }, simbolo(m.id), el("span", {}, m.nome))),
+  );
   desenharAbas();
 }
 
