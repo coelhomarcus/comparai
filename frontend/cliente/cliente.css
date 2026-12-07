@@ -1,0 +1,260 @@
+/* Site do cliente: vitrine de supermercado para busca e comparação de preços.
+   Cabeçalho na cor da loja com a busca no centro, faixa com os supermercados
+   (filtro), banner com a melhor oferta e vitrine de produtos em grade. */
+
+:root {
+  --loja: #0b6a3b;
+  --loja-escura: #07502c;
+  --loja-clara: #e6f2ea;
+  --fundo: #f3f5f2;
+  --oferta: #10a14e;
+  --preco: #0b6a3b;
+  --largura: 82rem;
+}
+
+body { background: var(--fundo); }
+a { color: inherit; }
+
+/* ---------- cabeçalho ---------- */
+
+.topo { background: var(--loja); color: var(--papel); }
+.topo-linha {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1.5rem 2rem; align-items: center;
+  max-width: var(--largura); margin: 0 auto; padding: 1rem var(--margem);
+}
+
+.logo { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; color: inherit; }
+.logo .marca-nome { font-size: 2.5rem; }
+
+.form-busca {
+  display: flex; background: var(--papel); border-radius: 999px; padding: 0.3rem;
+  max-width: 44rem; width: 100%; justify-self: center;
+}
+.form-busca input {
+  flex: 1; min-width: 0; border: 0; background: none; padding: 0.55rem 1rem; color: var(--tinta); font-size: 1rem;
+}
+.form-busca input:focus { outline: none; }
+.form-busca:focus-within { outline: 3px solid var(--etiqueta); outline-offset: 2px; }
+.form-busca button {
+  display: inline-flex; align-items: center; gap: 0.45rem;
+  border: 0; border-radius: 999px; padding: 0 1.2rem; cursor: pointer;
+  background: var(--etiqueta); color: var(--tinta); font-weight: 800;
+}
+.form-busca button:hover { background: #ffdf55; }
+.form-busca button:disabled { cursor: progress; opacity: 0.75; }
+
+.topo-frase { font-size: 0.85rem; color: #cfe6d7; max-width: 17ch; line-height: 1.3; }
+
+/* faixa dos supermercados: abas que filtram a vitrine */
+.faixa-mercados { background: var(--loja-escura); }
+.mercados {
+  list-style: none; margin: 0 auto; padding: 0 var(--margem); max-width: var(--largura);
+  display: flex; gap: 0.25rem; overflow-x: auto; scrollbar-width: none;
+}
+.aba {
+  display: flex; align-items: center; gap: 0.55rem; height: 100%;
+  padding: 0.55rem 0.9rem; border: 0; border-bottom: 3px solid transparent; background: none;
+  color: var(--papel); cursor: pointer; text-align: left; white-space: nowrap;
+}
+.aba:hover:not(:disabled) { background: rgb(255 255 255 / 0.08); }
+.aba[aria-pressed="true"] { border-bottom-color: var(--etiqueta); background: rgb(255 255 255 / 0.1); }
+.aba:disabled { cursor: default; }
+.aba-texto { display: grid; line-height: 1.2; }
+.aba b { font-weight: 700; font-size: 0.92rem; }
+.aba small { font-size: 0.75rem; color: #b8d9c4; }
+.aba.falhou small { color: #ffb3bd; }
+.aba.salvo small { color: #ffe27a; }
+.aba-logo {
+  display: grid; place-items: center; flex: none;
+  width: 2rem; height: 2rem; border-radius: 50%; background: var(--papel);
+  box-shadow: inset 0 0 0 2px var(--cor-mercado);
+}
+.aba-logo .simbolo { width: 1.3rem; height: 1.3rem; object-fit: contain; }
+.aba.falhou .aba-logo { filter: grayscale(1); opacity: 0.7; }
+
+/* ---------- página ---------- */
+
+.pagina { max-width: var(--largura); margin: 0 auto; padding: 1.5rem var(--margem) 3.5rem; }
+
+.aviso {
+  padding: 0.8rem 1rem; border-radius: 8px; margin-bottom: 1.25rem;
+  background: #fff6d6; border: 1px solid #f1d98a;
+}
+.aviso.erro { background: #fde8eb; border-color: #f3b8c1; }
+.aviso strong { display: block; }
+.aviso ul { margin: 0.25rem 0 0; padding-left: 1.1rem; }
+
+/* boas-vindas, antes da primeira busca */
+.boas-vindas {
+  display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem; align-items: end;
+  background: var(--loja); color: var(--papel); border-radius: 14px; padding: clamp(1.5rem, 4vw, 3rem);
+}
+.boas-vindas h1 {
+  font-size: clamp(1.8rem, 3.6vw, 2.9rem); font-weight: 900; font-stretch: 75%; line-height: 1.02; max-width: 20ch;
+}
+.boas-vindas-texto p { margin-top: 0.9rem; max-width: 52ch; color: #d4eadc; }
+.mais-buscados { background: var(--papel); color: var(--tinta); border-radius: 10px; padding: 1.1rem 1.2rem; }
+.mais-buscados h2 { font-size: 1rem; font-weight: 800; margin-bottom: 0.6rem; }
+.sugestoes { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.sugestao {
+  border: 1px solid var(--linha); background: var(--papel); border-radius: 999px;
+  padding: 0.35rem 0.85rem; cursor: pointer; font-size: 0.92rem;
+}
+.sugestao:hover { border-color: var(--loja); color: var(--loja); }
+
+/* banner da melhor oferta */
+.melhor {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1.5rem; align-items: center;
+  background: var(--loja); color: var(--papel); border-radius: 14px;
+  padding: 1.25rem clamp(1.25rem, 3vw, 2.25rem) 1.25rem 1.25rem; margin-bottom: 1.75rem;
+}
+.melhor-foto {
+  width: 8.5rem; height: 8.5rem; background: var(--papel); border-radius: 10px; padding: 0.6rem; overflow: hidden;
+}
+.melhor-foto img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.melhor-chamada { color: var(--etiqueta); font-weight: 700; font-size: 0.95rem; }
+.melhor h2 {
+  font-size: clamp(1.35rem, 2.6vw, 2rem); font-weight: 900; font-stretch: 80%; line-height: 1.08;
+  margin: 0.25rem 0 0.55rem; max-width: 32ch;
+}
+.melhor-onde { color: #d4eadc; font-size: 0.95rem; }
+.melhor-preco { display: grid; justify-items: end; gap: 0.7rem; }
+.melhor .etiqueta .valor { font-size: 3.4rem; }
+.melhor .botao-mercado { background: var(--papel); border-color: var(--papel); color: var(--tinta); }
+.melhor .botao-mercado:hover { background: var(--etiqueta); border-color: var(--etiqueta); }
+
+.pilula {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  padding: 0.15rem 0.55rem 0.15rem 0.45rem; border-radius: 999px;
+  background: var(--papel); color: var(--tinta); font-size: 0.78rem; font-weight: 700;
+}
+.pilula .simbolo { width: 1rem; height: 0.85rem; object-fit: contain; }
+
+/* barra acima da vitrine */
+.barra-lista { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 0.9rem; flex-wrap: wrap; }
+.contagem { font-size: 1rem; }
+.contagem small { color: var(--tinta-suave); font-size: 0.85rem; }
+.ordenar { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--tinta-suave); }
+.ordenar select {
+  padding: 0.45rem 0.7rem; border: 1px solid var(--linha); border-radius: 8px; background: var(--papel); color: var(--tinta);
+}
+
+/* ---------- vitrine ---------- */
+
+.produtos {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr)); gap: 0.9rem;
+  transition: opacity 0.2s;
+}
+.produtos.carregando { opacity: 0.4; pointer-events: none; }
+
+.produto {
+  display: flex; flex-direction: column;
+  background: var(--papel); border: 1px solid #e1e6e2; border-radius: 10px; padding: 0.7rem;
+}
+.produto:hover { border-color: #b9c6bd; }
+.produto.mais-barato { border-color: var(--etiqueta); box-shadow: 0 0 0 2px var(--etiqueta); }
+
+.produto-vitrine { position: relative; aspect-ratio: 1; border-radius: 8px; background: #f7f8f6; overflow: hidden; }
+.produto-foto { width: 100%; height: 100%; object-fit: contain; padding: 0.8rem; display: block; mix-blend-mode: multiply; }
+.sem-foto { display: block; }
+.selos { position: absolute; top: 0.45rem; left: 0.45rem; display: grid; justify-items: start; gap: 0.25rem; }
+.selo { font-size: 0.72rem; font-weight: 800; padding: 0.15rem 0.45rem; border-radius: 4px; }
+.selo-oferta { background: var(--oferta); color: var(--papel); }
+.selo-melhor { background: var(--etiqueta); color: var(--tinta); }
+.produto-mercado { position: absolute; left: 0.45rem; bottom: 0.45rem; box-shadow: 0 1px 2px rgb(0 0 0 / 0.12); }
+
+.produto-info { display: flex; flex-direction: column; flex: 1; padding: 0.7rem 0.15rem 0.6rem; }
+.produto-marca { font-size: 0.72rem; color: var(--tinta-suave); font-weight: 600; text-transform: uppercase; letter-spacing: 0.02em; }
+.produto-nome {
+  font-size: 0.9rem; font-weight: 700; line-height: 1.25; margin-top: 0.15rem;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.5em;
+}
+.produto-preco { margin-top: auto; padding-top: 0.55rem; font-variant-numeric: tabular-nums; }
+.produto-preco .de { display: block; font-size: 0.78rem; color: var(--tinta-suave); }
+.produto-preco .por { font-size: 1.55rem; font-weight: 900; font-stretch: 80%; color: var(--preco); line-height: 1.05; }
+.produto-preco .por small { font-size: 0.6em; }
+.produto-preco .unitario { font-size: 0.78rem; color: var(--tinta-suave); }
+.avisos-produto { display: flex; gap: 0.3rem; flex-wrap: wrap; margin-top: 0.4rem; }
+.avisos-produto span { font-size: 0.72rem; font-weight: 700; background: #eef1ed; padding: 0.1rem 0.4rem; border-radius: 4px; }
+
+.produto.indisponivel .produto-foto { filter: grayscale(1); opacity: 0.5; }
+.produto.indisponivel .por { color: var(--tinta-suave); }
+
+.botao-mercado {
+  display: block; text-align: center; text-decoration: none;
+  padding: 0.55rem 0.8rem; border-radius: 8px; border: 2px solid var(--cor-mercado);
+  color: var(--tinta); font-weight: 700; font-size: 0.88rem;
+}
+.botao-mercado:hover { background: var(--cor-mercado); color: var(--papel); }
+
+.nada { grid-column: 1 / -1; background: var(--papel); border-radius: 10px; padding: 2rem 1.5rem; }
+
+/* ---------- rodapé ---------- */
+
+.rodape { background: var(--papel); border-top: 1px solid #e1e6e2; }
+.rodape-conteudo {
+  display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 2rem;
+  max-width: var(--largura); margin: 0 auto; padding: 2.25rem var(--margem);
+}
+.rodape .logo { color: var(--loja); }
+.rodape .logo .marca-nome { font-size: 2rem; --cor-acento: var(--loja); }
+.rodape p { color: var(--tinta-suave); font-size: 0.9rem; margin-top: 0.5rem; max-width: 46ch; }
+.rodape h2 { font-size: 0.95rem; font-weight: 800; }
+.lista-rodape { list-style: none; padding: 0; margin: 0.5rem 0 0; display: grid; gap: 0.3rem; font-size: 0.9rem; }
+.lista-rodape li { display: flex; align-items: center; min-height: 1.9rem; }
+
+/* logos dos supermercados (boas-vindas e rodapé) */
+.logo-mercado { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 0.92rem; color: var(--tinta); }
+.logo-mercado .simbolo { height: 1.25rem; width: 1.5rem; object-fit: contain; }
+.logo-mercado-imagem { width: auto; display: block; }
+
+.logos-mercados {
+  list-style: none; padding: 0; margin: 1.4rem 0 0;
+  display: flex; flex-wrap: wrap; gap: 0.6rem;
+}
+.logos-mercados li {
+  display: grid; place-items: center; min-width: 8.5rem; height: 4rem; padding: 0 1rem;
+  background: var(--papel); border-radius: 10px;
+}
+.logos-mercados .logo-mercado { font-size: 1.1rem; font-weight: 800; }
+.logos-mercados .logo-mercado .simbolo { height: 2rem; width: 2.4rem; }
+.logos-mercados .logo-mercado-imagem { max-height: 2.9rem; max-width: 9rem; }
+.rodape-final {
+  max-width: var(--largura); margin: 0 auto; padding: 1rem var(--margem) 1.5rem;
+  border-top: 1px solid #e1e6e2; font-size: 0.8rem; color: var(--tinta-suave);
+}
+
+/* ---------- telas menores ---------- */
+
+@media (max-width: 960px) {
+  .topo-frase { display: none; }
+  .topo-linha { grid-template-columns: auto minmax(0, 1fr); }
+  .melhor { grid-template-columns: auto minmax(0, 1fr); }
+  .melhor-preco { grid-column: 1 / -1; grid-template-columns: auto auto; justify-content: space-between; align-items: center; }
+  .boas-vindas { grid-template-columns: 1fr; }
+  .rodape-conteudo { grid-template-columns: 1fr 1fr; }
+  .rodape-conteudo > :last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  .topo-linha { grid-template-columns: 1fr; gap: 0.75rem; padding-block: 0.8rem; }
+  .logo .marca-nome { font-size: 2.1rem; }
+  .form-busca button span { display: none; }
+  .form-busca button { padding: 0 0.9rem; }
+  .produtos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .produto { padding: 0.5rem; }
+  .produto-preco .por { font-size: 1.35rem; }
+  .melhor { gap: 1rem; padding: 1rem; }
+  .melhor-foto { width: 5.5rem; height: 5.5rem; padding: 0.4rem; }
+  .melhor .etiqueta .valor { font-size: 2.6rem; }
+  .rodape-conteudo { grid-template-columns: 1fr; }
+  .logos-mercados { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .logos-mercados li { min-width: 0; height: 3.4rem; padding: 0 0.6rem; }
+  .logos-mercados .logo-mercado { font-size: 0.95rem; }
+  .logos-mercados .logo-mercado .simbolo { height: 1.6rem; width: 1.9rem; }
+  .logos-mercados .logo-mercado-imagem { max-height: 2.3rem; max-width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .produtos { transition: none; }
+}

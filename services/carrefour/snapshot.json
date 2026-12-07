@@ -9,7 +9,11 @@
    "preco_original": 6.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211783/3142248_1.jpg?v=637272514336670000",
-   "url": "https://mercado.carrefour.com.br/arroz-branco-longofino-tipo-1-prato-fino-1-kg-3142248/p"
+   "url": "https://mercado.carrefour.com.br/arroz-branco-longofino-tipo-1-prato-fino-1-kg-3142248/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6992035",
@@ -19,7 +23,11 @@
    "preco_original": 12.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/58423513/arroz-tipo-1-prato-fino-2kg-1.jpg?v=637898600235670000",
-   "url": "https://mercado.carrefour.com.br/arroz-tipo-1-prato-fino-2-kg-1430262/p"
+   "url": "https://mercado.carrefour.com.br/arroz-tipo-1-prato-fino-2-kg-1430262/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5852",
@@ -29,7 +37,11 @@
    "preco_original": 23.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/196492/443298_1.jpg?v=637272438136930000",
-   "url": "https://mercado.carrefour.com.br/arroz-branco-longo-fino-tipo-1-namorado-5kg-443298/p"
+   "url": "https://mercado.carrefour.com.br/arroz-branco-longo-fino-tipo-1-namorado-5kg-443298/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9977",
@@ -39,7 +51,11 @@
    "preco_original": 13.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/203188/115657_1.jpg?v=637272452216400000",
-   "url": "https://mercado.carrefour.com.br/arroz-branco-longofino-tipo-1-tio-joao-2kg-115657/p"
+   "url": "https://mercado.carrefour.com.br/arroz-branco-longofino-tipo-1-tio-joao-2kg-115657/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "317994701",
@@ -49,7 +65,11 @@
    "preco_original": 11.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/108260811/Arroz-Branco-Camil-Tipo-2Kg.jpg?v=638158882178930000",
-   "url": "https://mercado.carrefour.com.br/arroz-branco-camil-tipo-2kg-6688110/p"
+   "url": "https://mercado.carrefour.com.br/arroz-branco-camil-tipo-2kg-6688110/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "93",
@@ -59,7 +79,11 @@
    "preco_original": 26.19,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215367438/315907_1.jpg?v=639174112243170000",
-   "url": "https://mercado.carrefour.com.br/arroz-parboilizado-camil-tipo-1-5kg-315907/p"
+   "url": "https://mercado.carrefour.com.br/arroz-parboilizado-camil-tipo-1-5kg-315907/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "19821706",
@@ -69,7 +93,11 @@
    "preco_original": 29.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/141696965/6677746_1.jpg?v=638491335339600000",
-   "url": "https://mercado.carrefour.com.br/arroz-parboilizado-longo-fino-tipo-1-carrefour-5kg-6677746/p"
+   "url": "https://mercado.carrefour.com.br/arroz-parboilizado-longo-fino-tipo-1-carrefour-5kg-6677746/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "19821705",
@@ -79,7 +107,11 @@
    "preco_original": 5.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/141696296/6677711_1.jpg?v=638491334477730000",
-   "url": "https://mercado.carrefour.com.br/arroz-parboilizado-longo-fino-tipo-1-carrefour-1kg-6677711/p"
+   "url": "https://mercado.carrefour.com.br/arroz-parboilizado-longo-fino-tipo-1-carrefour-1kg-6677711/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4300",
@@ -89,47 +121,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193571/906417_1.jpg?v=639039314542900000",
-   "url": "https://mercado.carrefour.com.br/arroz-branco-prato-fino-tipo-1-5kg-906417/p"
-  },
-  {
-   "id": "332574426",
-   "nome": "Arroz Carreteiro Na Panelinha Seara 300g",
-   "marca": "Seara",
-   "preco": 23.99,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218149688/3496520_1.jpg?v=639288710581700000",
-   "url": "https://mercado.carrefour.com.br/arroz-carreteiro-na-panelinha-seara-300g-3496520/p"
-  },
-  {
-   "id": "1970",
-   "nome": "Arroz Branco Longo-fino Tipo 1 Tio João 1 Kg",
-   "marca": "Tio João",
-   "preco": 6.59,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193506/387606_1.jpg?v=637272430273870000",
-   "url": "https://mercado.carrefour.com.br/arroz-branco-longofino-tipo-1-tio-joao-1-kg-387606/p"
-  },
-  {
-   "id": "1968",
-   "nome": "Arroz Branco Camil Tipo 1 5kg",
-   "marca": "Camil",
-   "preco": 24.99,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/205951054/115789_1.jpg?v=638977929408970000",
-   "url": "https://mercado.carrefour.com.br/arroz-branco-camil-tipo-1-5kg-115789/p"
-  },
-  {
-   "id": "14972",
-   "nome": "Arroz Branco Longo-fino Tipo 1 Tio João 5 Kg",
-   "marca": "Tio João",
-   "preco": 29.99,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211136/115690_1.jpg?v=637272513228570000",
-   "url": "https://mercado.carrefour.com.br/arroz-branco-longo-fino-tipo-1-tio-joao-5-kg/p"
+   "url": "https://mercado.carrefour.com.br/arroz-branco-prato-fino-tipo-1-5kg-906417/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340078236",
@@ -139,7 +135,67 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/214210090/4021487_1.jpg?v=639126352173970000",
-   "url": "https://mercado.carrefour.com.br/arroz-tipo-1-seletto-tradicional-5kg-4021487/p"
+   "url": "https://mercado.carrefour.com.br/arroz-tipo-1-seletto-tradicional-5kg-4021487/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "332574426",
+   "nome": "Arroz Carreteiro Na Panelinha Seara 300g",
+   "marca": "Seara",
+   "preco": 23.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218149688/3496520_1.jpg?v=639288710581700000",
+   "url": "https://mercado.carrefour.com.br/arroz-carreteiro-na-panelinha-seara-300g-3496520/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "1970",
+   "nome": "Arroz Branco Longo-fino Tipo 1 Tio João 1 Kg",
+   "marca": "Tio João",
+   "preco": 6.59,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193506/387606_1.jpg?v=637272430273870000",
+   "url": "https://mercado.carrefour.com.br/arroz-branco-longofino-tipo-1-tio-joao-1-kg-387606/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "1968",
+   "nome": "Arroz Branco Camil Tipo 1 5kg",
+   "marca": "Camil",
+   "preco": 24.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/205951054/115789_1.jpg?v=638977929408970000",
+   "url": "https://mercado.carrefour.com.br/arroz-branco-camil-tipo-1-5kg-115789/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "14972",
+   "nome": "Arroz Branco Longo-fino Tipo 1 Tio João 5 Kg",
+   "marca": "Tio João",
+   "preco": 29.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211136/115690_1.jpg?v=637272513228570000",
+   "url": "https://mercado.carrefour.com.br/arroz-branco-longo-fino-tipo-1-tio-joao-5-kg/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "14962",
@@ -149,7 +205,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211118/3136396_1.jpg?v=637272513201400000",
-   "url": "https://mercado.carrefour.com.br/arroz-integral-longofino-tipo-1-tio-joao-1-kg-3136396/p"
+   "url": "https://mercado.carrefour.com.br/arroz-integral-longofino-tipo-1-tio-joao-1-kg-3136396/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "327252712",
@@ -159,7 +219,11 @@
    "preco_original": 8.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/188354011/feijao-carioca-confiare-1kg-1.jpg?v=638792110174930000",
-   "url": "https://mercado.carrefour.com.br/feijao-carioca-confiare-1kg-3240690/p"
+   "url": "https://mercado.carrefour.com.br/feijao-carioca-confiare-1kg-3240690/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340570756",
@@ -169,7 +233,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216423328/4333004_1.jpg?v=639221290357630000",
-   "url": "https://mercado.carrefour.com.br/feijao-carioca-bulnez-tipo-1-1kg-4333004/p"
+   "url": "https://mercado.carrefour.com.br/feijao-carioca-bulnez-tipo-1-1kg-4333004/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340570754",
@@ -179,7 +247,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216423356/4348010_1.jpg?v=639221309611930000",
-   "url": "https://mercado.carrefour.com.br/feijao-preto-bulnez-tipo-1-1kg-4348010/p"
+   "url": "https://mercado.carrefour.com.br/feijao-preto-bulnez-tipo-1-1kg-4348010/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2925",
@@ -189,7 +261,11 @@
    "preco_original": 9.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/205951056/871281_1.jpg?v=638977930499330000",
-   "url": "https://mercado.carrefour.com.br/feijao-carioca-camil-1kg-871281/p"
+   "url": "https://mercado.carrefour.com.br/feijao-carioca-camil-1kg-871281/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4929",
@@ -199,7 +275,11 @@
    "preco_original": 8.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/182493351/feijao-solito-carioca-tipo-1-1kg-1.jpg?v=638723876609400000",
-   "url": "https://mercado.carrefour.com.br/feijao-solito-carioca-tipo-1-1kg-8118361/p"
+   "url": "https://mercado.carrefour.com.br/feijao-solito-carioca-tipo-1-1kg-8118361/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "10141",
@@ -209,7 +289,11 @@
    "preco_original": 6.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/203461/178829_1.jpg?v=637272453037170000",
-   "url": "https://mercado.carrefour.com.br/feijao-carioca-tipo-1-5-estrelas-1-kg-178829/p"
+   "url": "https://mercado.carrefour.com.br/feijao-carioca-tipo-1-5-estrelas-1-kg-178829/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2965",
@@ -219,7 +303,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/194917/466506_1.jpg?v=639039321349470000",
-   "url": "https://mercado.carrefour.com.br/feijao-carioca-tipo-1-kicaldo-1kg-466506/p"
+   "url": "https://mercado.carrefour.com.br/feijao-carioca-tipo-1-kicaldo-1kg-466506/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8064",
@@ -229,7 +317,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/200280/8160708_1.jpg?v=637272446020730000",
-   "url": "https://mercado.carrefour.com.br/feijao-preto-tipo-1-kicaldo-1kg-8160708/p"
+   "url": "https://mercado.carrefour.com.br/feijao-preto-tipo-1-kicaldo-1kg-8160708/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4862",
@@ -239,7 +331,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/194999/7128738_1.jpg?v=637272434126130000",
-   "url": "https://mercado.carrefour.com.br/feijao-vermelho-tipo-1-meu-biju-500g-7128738/p"
+   "url": "https://mercado.carrefour.com.br/feijao-vermelho-tipo-1-meu-biju-500g-7128738/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4743690",
@@ -249,17 +345,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/42857610/feijao-carioca-da-casa-1kg-1.jpg?v=637844264816270000",
-   "url": "https://mercado.carrefour.com.br/feijao-carioca-da-casa-1-kg-4555902/p"
-  },
-  {
-   "id": "15287",
-   "nome": "Feijão Carioca Tipo 1 Super Máximo 1Kg",
-   "marca": "Super Máximo",
-   "preco": 8.99,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211731/3989127_1.jpg?v=637272514303700000",
-   "url": "https://mercado.carrefour.com.br/feijao-carioca-tipo-1-super-maximo-1kg-3989127/p"
+   "url": "https://mercado.carrefour.com.br/feijao-carioca-da-casa-1-kg-4555902/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4743593",
@@ -269,7 +359,25 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/7527630/452726_null_1_Zoom.jpg?v=637352307367630000",
-   "url": "https://mercado.carrefour.com.br/feijao-rosinha-tipo-1-camil-500g-452726/p"
+   "url": "https://mercado.carrefour.com.br/feijao-rosinha-tipo-1-camil-500g-452726/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "15287",
+   "nome": "Feijão Carioca Tipo 1 Super Máximo 1Kg",
+   "marca": "Super Máximo",
+   "preco": 8.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211731/3989127_1.jpg?v=637272514303700000",
+   "url": "https://mercado.carrefour.com.br/feijao-carioca-tipo-1-super-maximo-1kg-3989127/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "12334",
@@ -279,7 +387,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206921/7128746_1.jpg?v=637272503560900000",
-   "url": "https://mercado.carrefour.com.br/feijao-branco-tipo-1-meu-biju-500g-7128746/p"
+   "url": "https://mercado.carrefour.com.br/feijao-branco-tipo-1-meu-biju-500g-7128746/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "12090718",
@@ -289,7 +401,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/30424583/6491600_1.jpg?v=637765007930970000",
-   "url": "https://mercado.carrefour.com.br/feijao-jalo-tipo-1-broto-legal-500-g-6491600/p"
+   "url": "https://mercado.carrefour.com.br/feijao-jalo-tipo-1-broto-legal-500-g-6491600/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8973",
@@ -299,7 +415,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/182493354/feijao-solito-preto-tipo-1kg-1.jpg?v=638723876809930000",
-   "url": "https://mercado.carrefour.com.br/feijao-solito-preto-tipo-1kg-9772561/p"
+   "url": "https://mercado.carrefour.com.br/feijao-solito-preto-tipo-1kg-9772561/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340566247",
@@ -309,7 +429,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216351217/4440170_0.jpg?v=639219622884530000",
-   "url": "https://mercado.carrefour.com.br/chocolate-garoto-baton-chocostick-triplo-chocolate-26g-4440170/p"
+   "url": "https://mercado.carrefour.com.br/chocolate-garoto-baton-chocostick-triplo-chocolate-26g-4440170/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "339890808",
@@ -319,7 +443,11 @@
    "preco_original": 18.77,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/213449793/4289781--1-.png?v=639092680620100000",
-   "url": "https://mercado.carrefour.com.br/chocolate-bombom-garoto-sortido-caixa-220g-4289781/p"
+   "url": "https://mercado.carrefour.com.br/chocolate-bombom-garoto-sortido-caixa-220g-4289781/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340313444",
@@ -329,7 +457,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215160710/4141415_1.jpg?v=639166958334400000",
-   "url": "https://mercado.carrefour.com.br/cafe-soluvel-nescafe-gold-liofilizado-intensidade-5-40g-4141415/p"
+   "url": "https://mercado.carrefour.com.br/cafe-soluvel-nescafe-gold-liofilizado-intensidade-5-40g-4141415/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2656",
@@ -339,7 +471,11 @@
    "preco_original": 34.88,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193817454/cafe-pilao-torrado-e-moido-tradicional-500g-1.jpg?v=638875786045970000",
-   "url": "https://mercado.carrefour.com.br/cafe-pilao-torrado-e-moido-tradicional-almofada-500g-7514654/p"
+   "url": "https://mercado.carrefour.com.br/cafe-pilao-torrado-e-moido-tradicional-almofada-500g-7514654/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4533",
@@ -349,7 +485,11 @@
    "preco_original": 34.86,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193817458/cafe-torrado-e-moido-a-vacuo-tradicional-pilao-500g-1.jpg?v=638875786578430000",
-   "url": "https://mercado.carrefour.com.br/cafe-torrado-e-moido-a-vacuo-tradicional-pilao-pacote-500g-7515758/p"
+   "url": "https://mercado.carrefour.com.br/cafe-torrado-e-moido-a-vacuo-tradicional-pilao-pacote-500g-7515758/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5064",
@@ -359,7 +499,11 @@
    "preco_original": 27.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/195416/7082894_1.jpg?v=638998398422370000",
-   "url": "https://mercado.carrefour.com.br/cafe-em-po-melitta-extra-forte-500g-7082894/p"
+   "url": "https://mercado.carrefour.com.br/cafe-em-po-melitta-extra-forte-500g-7082894/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2557",
@@ -369,7 +513,11 @@
    "preco_original": 15.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/194099/326232_1.jpg?v=637272432065930000",
-   "url": "https://mercado.carrefour.com.br/cafe-em-po-melitta-250g-326232/p"
+   "url": "https://mercado.carrefour.com.br/cafe-em-po-melitta-250g-326232/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2600",
@@ -379,7 +527,11 @@
    "preco_original": 29.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/180717221/cafe-em-po-3-coracoes-tradicional-500g-1.jpg?v=638681547659530000",
-   "url": "https://mercado.carrefour.com.br/cafe-em-po-tradicional-3-coracoes-500g-1047752/p"
+   "url": "https://mercado.carrefour.com.br/cafe-em-po-tradicional-3-coracoes-500g-1047752/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7534579",
@@ -389,7 +541,11 @@
    "preco_original": 34.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/186822736/cafe-em-po-a-vacuo-3-coracoes-500g-1.jpg?v=638774831015500000",
-   "url": "https://mercado.carrefour.com.br/cafe-em-po-a-vacuo-tradicional-3-coracoes-500g-6298117/p"
+   "url": "https://mercado.carrefour.com.br/cafe-em-po-a-vacuo-tradicional-3-coracoes-500g-6298117/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7751453",
@@ -399,7 +555,11 @@
    "preco_original": 28.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63405389/cafe-torrado-e-moido-3-coracoes-sul-de-minas-250g-1.jpg?v=637925579228500000",
-   "url": "https://mercado.carrefour.com.br/cafe-em-po-3-coracoes-gourmet-sul-de-minas-250g-6127088/p"
+   "url": "https://mercado.carrefour.com.br/cafe-em-po-3-coracoes-gourmet-sul-de-minas-250g-6127088/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "335082811",
@@ -409,7 +569,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193717774/7891000423707-C_psula_de_Caf_Dolce_Gusto_Kopenhagen_Lajotinha__10_c_psulas-C_psula_de_Caf_-Dolce_Gusto--1-.jpg?v=638872295045930000",
-   "url": "https://mercado.carrefour.com.br/mochaccino-em-capsula-kopenhagen-lajotinha-nescafe-dolce-gusto-caixa-170g-10-unidades-3908461/p"
+   "url": "https://mercado.carrefour.com.br/mochaccino-em-capsula-kopenhagen-lajotinha-nescafe-dolce-gusto-caixa-170g-10-unidades-3908461/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "338291826",
@@ -419,7 +583,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/207545738/3929175_1.png?v=639010759536400000",
-   "url": "https://mercado.carrefour.com.br/cafe-soluvel-nescafe-cremoso-150g-3929175/p"
+   "url": "https://mercado.carrefour.com.br/cafe-soluvel-nescafe-cremoso-150g-3929175/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "317260810",
@@ -429,7 +597,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/178729826/chocolate-crocante-25g-1.jpg?v=638669418359900000",
-   "url": "https://mercado.carrefour.com.br/chocolate-crocante-25g-6929893/p"
+   "url": "https://mercado.carrefour.com.br/chocolate-crocante-25g-6929893/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4544",
@@ -439,7 +611,11 @@
    "preco_original": 30.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63384954/cafe-em-po-melitta-sabor-da-fazenda-500g-1.jpg?v=637925389695970000",
-   "url": "https://mercado.carrefour.com.br/cafe-em-po-melitta-sabor-da-fazenda-500g-8092850/p"
+   "url": "https://mercado.carrefour.com.br/cafe-em-po-melitta-sabor-da-fazenda-500g-8092850/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340325233",
@@ -449,7 +625,11 @@
    "preco_original": 34.11,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215256278/4435273_1.jpg?v=639172276130370000",
-   "url": "https://mercado.carrefour.com.br/cafe-torrado-e-moido-coado-pilao-cafeteria-especialidades-pacote-500g-4435273/p"
+   "url": "https://mercado.carrefour.com.br/cafe-torrado-e-moido-coado-pilao-cafeteria-especialidades-pacote-500g-4435273/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7380",
@@ -459,7 +639,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/191437795/9979913_1.jpg.jpg?v=638822240843730000",
-   "url": "https://mercado.carrefour.com.br/leite-fermentado-desnatado-light-yakult-40-80g-6-unidades-9979913/p"
+   "url": "https://mercado.carrefour.com.br/leite-fermentado-desnatado-light-yakult-40-80g-6-unidades-9979913/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2050",
@@ -469,7 +653,11 @@
    "preco_original": 4.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/190619/147540_1.jpg?v=637272423482800000",
-   "url": "https://mercado.carrefour.com.br/leite-integral-uht-tipo-a-parmalat-1-litro-147540/p"
+   "url": "https://mercado.carrefour.com.br/leite-integral-uht-tipo-a-parmalat-1-litro-147540/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "15241",
@@ -479,7 +667,11 @@
    "preco_original": 6.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211621/9491198_1.jpg?v=637272514206400000",
-   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-uht-sem-lactose-goiasminas-italac-1-litro-9491198/p"
+   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-uht-sem-lactose-goiasminas-italac-1-litro-9491198/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6287794",
@@ -489,7 +681,11 @@
    "preco_original": 8.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63408363/leite-semidesnatado-ninho-vitaminado-zero-lactose-1-l-1.jpg?v=637925607769000000",
-   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-ninho-vitaminado-zero-lactose-1-l-6083897/p"
+   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-ninho-vitaminado-zero-lactose-1-l-6083897/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3404",
@@ -499,7 +695,11 @@
    "preco_original": 5.19,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/31778443/115517_1.jpg?v=637777907924300000",
-   "url": "https://mercado.carrefour.com.br/leite-uht-integral-itambe-caixa-com-tampa-1-l-115517/p"
+   "url": "https://mercado.carrefour.com.br/leite-uht-integral-itambe-caixa-com-tampa-1-l-115517/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7351966",
@@ -509,7 +709,11 @@
    "preco_original": 12.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/128481533/leite-sem-lactose-desnatado-mais-proteina-uht-molico-nestle-1-litro-1.jpg?v=638285044183000000",
-   "url": "https://mercado.carrefour.com.br/leite-sem-lactose-desnatado-mais-proteina-uht-molico-nestle-1-litro-6288260/p"
+   "url": "https://mercado.carrefour.com.br/leite-sem-lactose-desnatado-mais-proteina-uht-molico-nestle-1-litro-6288260/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5019",
@@ -519,7 +723,11 @@
    "preco_original": 12.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/195341/9083995_1.jpg?v=637272435012130000",
-   "url": "https://mercado.carrefour.com.br/leite-integral-uht-tipo-a-leitissimo-1-litro-9083995/p"
+   "url": "https://mercado.carrefour.com.br/leite-integral-uht-tipo-a-leitissimo-1-litro-9083995/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3688",
@@ -529,17 +737,11 @@
    "preco_original": 7.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/192336/9243321_1.jpg?v=637272428144970000",
-   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-piracanjuba-zero-lactose-1-litro-9243321/p"
-  },
-  {
-   "id": "6287798",
-   "nome": "Leite Integral Ninho Vitaminado Zero Lactose 1 L",
-   "marca": "Ninho",
-   "preco": 6.79,
-   "preco_original": 7.99,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63408366/leite-integral-ninho-vitaminado-zero-lactose-1-l-1.jpg?v=637925607854030000",
-   "url": "https://mercado.carrefour.com.br/leite-integral-ninho-vitaminado-zero-lactose-1-l-6083919/p"
+   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-piracanjuba-zero-lactose-1-litro-9243321/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6983922",
@@ -549,7 +751,25 @@
    "preco_original": 7.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63408365/leite-desnatado-molico-vitaminado-zero-lactose-1-l-1.jpg?v=637925607853700000",
-   "url": "https://mercado.carrefour.com.br/leite-desnatado-molico-vitaminado-zero-lactose-1-l-6084184/p"
+   "url": "https://mercado.carrefour.com.br/leite-desnatado-molico-vitaminado-zero-lactose-1-l-6084184/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "6287798",
+   "nome": "Leite Integral Ninho Vitaminado Zero Lactose 1 L",
+   "marca": "Ninho",
+   "preco": 6.79,
+   "preco_original": 7.99,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63408366/leite-integral-ninho-vitaminado-zero-lactose-1-l-1.jpg?v=637925607854030000",
+   "url": "https://mercado.carrefour.com.br/leite-integral-ninho-vitaminado-zero-lactose-1-l-6083919/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3362",
@@ -559,17 +779,11 @@
    "preco_original": 5.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/191941/8819530_1.jpg?v=638754187973470000",
-   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-uht-goiasminas-italac-1-litro-8819530/p"
-  },
-  {
-   "id": "3558",
-   "nome": "Leite Desnatado UHT Italac 1 Litro",
-   "marca": "Goiasminas",
-   "preco": 4.69,
-   "preco_original": 5.49,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/192173/8819513_1.jpg?v=638753018206800000",
-   "url": "https://mercado.carrefour.com.br/leite-desnatado-uht-italac-1-litro-8819513/p"
+   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-uht-goiasminas-italac-1-litro-8819530/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "14971",
@@ -579,7 +793,39 @@
    "preco_original": 5.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211134/8819505_1.jpg?v=638754187720970000",
-   "url": "https://mercado.carrefour.com.br/leite-integral-uht-italac-1-litro-8819505/p"
+   "url": "https://mercado.carrefour.com.br/leite-integral-uht-italac-1-litro-8819505/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "3558",
+   "nome": "Leite Desnatado UHT Italac 1 Litro",
+   "marca": "Goiasminas",
+   "preco": 4.69,
+   "preco_original": 5.49,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/192173/8819513_1.jpg?v=638753018206800000",
+   "url": "https://mercado.carrefour.com.br/leite-desnatado-uht-italac-1-litro-8819513/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "8251",
+   "nome": "Leite Integral Piracanjuba 1 Litro",
+   "marca": "Piracanjuba",
+   "preco": 4.79,
+   "preco_original": 5.59,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/200592/3371689_1.jpg?v=638895042823500000",
+   "url": "https://mercado.carrefour.com.br/leite-integral-piracanjuba-1-litro-3371689/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8263",
@@ -589,17 +835,11 @@
    "preco_original": 5.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/200615/7863756_1.jpg?v=637272446368930000",
-   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-piracanjuba-1-litro-7863756/p"
-  },
-  {
-   "id": "7930",
-   "nome": "Leite Desnatado Piracanjuba 1 Litro",
-   "marca": "Piracanjuba",
-   "preco": 4.79,
-   "preco_original": 5.59,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/200077/3371697_1.jpg?v=637272445332370000",
-   "url": "https://mercado.carrefour.com.br/leite-desnatado-piracanjuba-1-litro-3371697/p"
+   "url": "https://mercado.carrefour.com.br/leite-semidesnatado-piracanjuba-1-litro-7863756/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6505746",
@@ -609,7 +849,11 @@
    "preco_original": 8.69,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/141430275/6649114_1.jpg?v=638488916715630000",
-   "url": "https://mercado.carrefour.com.br/acucar-demerara-organico-carrefour-bio-1-kg-6649114/p"
+   "url": "https://mercado.carrefour.com.br/acucar-demerara-organico-carrefour-bio-1-kg-6649114/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "17754",
@@ -619,7 +863,11 @@
    "preco_original": 3.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/129957163/5699614_1.jpg?v=638302202181500000",
-   "url": "https://mercado.carrefour.com.br/acucar-refinado-carrefour-1kg-5699614/p"
+   "url": "https://mercado.carrefour.com.br/acucar-refinado-carrefour-1kg-5699614/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8706",
@@ -629,7 +877,11 @@
    "preco_original": 9.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/110764895/8915202_1.jpg?v=638182992627300000",
-   "url": "https://mercado.carrefour.com.br/acucar-natural-e-demerara-uniao-1kg-8915202/p"
+   "url": "https://mercado.carrefour.com.br/acucar-natural-e-demerara-uniao-1kg-8915202/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4770047",
@@ -639,7 +891,11 @@
    "preco_original": 3.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/142036410/acucar-cristal-carrefour-1-kg-1.jpg?v=638500173134770000",
-   "url": "https://mercado.carrefour.com.br/acucar-cristal-carrefour-1-kg-5699592/p"
+   "url": "https://mercado.carrefour.com.br/acucar-cristal-carrefour-1-kg-5699592/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6505749",
@@ -649,7 +905,11 @@
    "preco_original": 7.69,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/141430512/6649122_1.jpg?v=638488917955930000",
-   "url": "https://mercado.carrefour.com.br/acucar-cristal-organico-carrefour-bio-1-kg-6649122/p"
+   "url": "https://mercado.carrefour.com.br/acucar-cristal-organico-carrefour-bio-1-kg-6649122/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "323991201",
@@ -659,7 +919,11 @@
    "preco_original": 8.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/138527895/bebida-lactea-batida-com-acucar-e-mel-carrefour-classic-800ml-1.jpg?v=638453288145170000",
-   "url": "https://mercado.carrefour.com.br/bebida-lactea-batida-com-acucar-e-mel-carrefour-classic-800ml-3243184/p"
+   "url": "https://mercado.carrefour.com.br/bebida-lactea-batida-com-acucar-e-mel-carrefour-classic-800ml-3243184/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2405",
@@ -669,7 +933,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/205951095/197564_1.jpg?v=638977936725700000",
-   "url": "https://mercado.carrefour.com.br/acucar-refinado-uniao-1kg-197564/p"
+   "url": "https://mercado.carrefour.com.br/acucar-refinado-uniao-1kg-197564/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "15210",
@@ -679,7 +947,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/110671167/acucar-refinado-caravelas-1kg-1.jpg?v=638182056456470000",
-   "url": "https://mercado.carrefour.com.br/acucar-refinado-caravelas-1kg-351105/p"
+   "url": "https://mercado.carrefour.com.br/acucar-refinado-caravelas-1kg-351105/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "333430649",
@@ -689,7 +961,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/183763544/B3-4-149730_1.jpg.jpg?v=638745568968130000",
-   "url": "https://mercado.carrefour.com.br/kit-acucar-uniao-1kg-margarina-com-sal-qualy-500-g-feijao-carioca-kicaldo-1kg-macarrao-de-semola-com-ovos-espaguete-n8-500g-b3-4-149730/p"
+   "url": "https://mercado.carrefour.com.br/kit-acucar-uniao-1kg-margarina-com-sal-qualy-500-g-feijao-carioca-kicaldo-1kg-macarrao-de-semola-com-ovos-espaguete-n8-500g-b3-4-149730/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5330",
@@ -699,7 +975,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/110671123/acucar-demerara-organico-native-1kg-1.jpg?v=638182056321930000",
-   "url": "https://mercado.carrefour.com.br/acucar-demerara-organico-native-1kg-2176513/p"
+   "url": "https://mercado.carrefour.com.br/acucar-demerara-organico-native-1kg-2176513/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "15209",
@@ -709,7 +989,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/110671164/acucar-refinado-da-barra-1kg-1.jpg?v=638182056456170000",
-   "url": "https://mercado.carrefour.com.br/acucar-refinado-da-barra-1kg-347523/p"
+   "url": "https://mercado.carrefour.com.br/acucar-refinado-da-barra-1kg-347523/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2403",
@@ -719,7 +1003,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/205951097/172847_1.jpg?v=638977937228700000",
-   "url": "https://mercado.carrefour.com.br/acucar-cristal-uniao-5kg-172847/p"
+   "url": "https://mercado.carrefour.com.br/acucar-cristal-uniao-5kg-172847/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9922",
@@ -729,7 +1017,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/110671163/acucar-cristal-caravelas-pacote-5-kg-1.jpg?v=638182056455870000",
-   "url": "https://mercado.carrefour.com.br/acucar-cristal-caravelas-pacote-5-kg-980250/p"
+   "url": "https://mercado.carrefour.com.br/acucar-cristal-caravelas-pacote-5-kg-980250/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "318664461",
@@ -739,7 +1031,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/111096585/Acucar-Mascavo-Organico-Bio-Natural-Life-Kodilar-Pacote-250g.jpg?v=638187265616700000",
-   "url": "https://mercado.carrefour.com.br/acucar-mascavo-organico-bio-natural-life-kodilar-pacote-250g-6911919/p"
+   "url": "https://mercado.carrefour.com.br/acucar-mascavo-organico-bio-natural-life-kodilar-pacote-250g-6911919/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "335069622",
@@ -749,7 +1045,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193717781/acucar-refinado-uniao-1kg-2-unidades-1.jpg?v=638872297110370000",
-   "url": "https://mercado.carrefour.com.br/acucar-refinado-uniao-1kg-2-unidades-b2-2-197564/p"
+   "url": "https://mercado.carrefour.com.br/acucar-refinado-uniao-1kg-2-unidades-b2-2-197564/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3868249",
@@ -759,7 +1059,11 @@
    "preco_original": 3.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/101111065/macarrao-de-semola-com-ovos-espaguete-nº-8-500-g-1.jpg?v=638118862455030000",
-   "url": "https://mercado.carrefour.com.br/macarrao-de-semola-com-ovos-espaguete-n-8-500-g-9809805/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-de-semola-com-ovos-espaguete-n-8-500-g-9809805/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "317174831",
@@ -769,7 +1073,11 @@
    "preco_original": 3.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/91533494/massa-semola-crf-classic-espaguete-500g-1.jpg?v=638077408705900000",
-   "url": "https://mercado.carrefour.com.br/macarrao-espaguete-carrefour-classic-500g-6937438/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-espaguete-carrefour-classic-500g-6937438/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "1636",
@@ -779,7 +1087,11 @@
    "preco_original": 3.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/101111067/macarrao-de-semola-com-ovos-parafuso-500-g-1.jpg?v=638118862460030000",
-   "url": "https://mercado.carrefour.com.br/macarrao-de-semola-com-ovos-parafuso-500-g-9809813/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-de-semola-com-ovos-parafuso-500-g-9809813/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3868262",
@@ -789,7 +1101,11 @@
    "preco_original": 3.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/101111091/macarrao-de-semola-com-ovos-penne-500-g-1.jpg?v=638118862533930000",
-   "url": "https://mercado.carrefour.com.br/macarrao-de-semola-com-ovos-penne-500-g-9809821/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-de-semola-com-ovos-penne-500-g-9809821/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5170",
@@ -799,7 +1115,11 @@
    "preco_original": 4.19,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/10338328/macarrao-espaguete-renata-com-ovos-nº-8-500g-1.jpg?v=637394969893300000",
-   "url": "https://mercado.carrefour.com.br/macarrao-espaguete-renata-com-ovos-n-8-500g-377201/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-espaguete-renata-com-ovos-n-8-500g-377201/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5106",
@@ -809,7 +1129,11 @@
    "preco_original": 3.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/195484/4814177_1.jpg?v=638826573194070000",
-   "url": "https://mercado.carrefour.com.br/macarrao-instantaneo-nissin-sabor-galinha-caipira-85g-4814177/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-instantaneo-nissin-sabor-galinha-caipira-85g-4814177/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "317174828",
@@ -819,7 +1143,11 @@
    "preco_original": 3.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/91533490/massa-semola-crf-classic-penne-500g-1.jpg?v=638077408696700000",
-   "url": "https://mercado.carrefour.com.br/macarrao-penne-carrefour-classic-500g-6935125/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-penne-carrefour-classic-500g-6935125/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5074",
@@ -829,7 +1157,11 @@
    "preco_original": 6.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/166699413/macarrao-linguine-com-ovos-barilla-500g-1.jpg?v=638572535764500000",
-   "url": "https://mercado.carrefour.com.br/macarrao-linguine-com-ovos-barilla-500g-9288058/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-linguine-com-ovos-barilla-500g-9288058/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "11890",
@@ -839,7 +1171,11 @@
    "preco_original": 8.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/185707347/macarrao-tortelini-tricolori-carrefour-500g-1.jpg?v=638757473671800000",
-   "url": "https://mercado.carrefour.com.br/macarrao-tortelini-tricolori-carrefour-500g-7689195/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-tortelini-tricolori-carrefour-500g-7689195/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7876",
@@ -849,7 +1185,11 @@
    "preco_original": 11.19,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/185707345/macarrao-talharim-carrefour-com-ovos-nº-3-caseira-500g-1.jpg?v=638757473532800000",
-   "url": "https://mercado.carrefour.com.br/macarrao-talharim-carrefour-com-ovos-n-3-caseira-500g-7227620/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-talharim-carrefour-com-ovos-n-3-caseira-500g-7227620/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "19421",
@@ -859,7 +1199,11 @@
    "preco_original": 1.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/134513326/macarrao-instantaneo-carrefour-sabor-galinha-caipira-85g-1.jpg?v=638362742002130000",
-   "url": "https://mercado.carrefour.com.br/macarrao-instantaneo-carrefour-sabor-galinha-caipira-85g/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-instantaneo-carrefour-sabor-galinha-caipira-85g/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "327253847",
@@ -869,17 +1213,11 @@
    "preco_original": 10.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/167457697/mac-penne-rigate-grano-duro-crf-org-500g-1.jpg?v=638582238595100000",
-   "url": "https://mercado.carrefour.com.br/macarrao-penne-rigate-grano-duro-carrefour-original-500g-3379590/p"
-  },
-  {
-   "id": "327253848",
-   "nome": "Macarrão Spaghetti Grano Duro Carrefour Original 500g",
-   "marca": "Carrefour",
-   "preco": 5.29,
-   "preco_original": 6.19,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/167457698/mac-spaghetti-grano-duro-crf-original-500g-1.jpg?v=638582238615670000",
-   "url": "https://mercado.carrefour.com.br/macarrao-spaghetti-grano-duro-carrefour-original-500g-3379612/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-penne-rigate-grano-duro-carrefour-original-500g-3379590/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "609",
@@ -889,7 +1227,25 @@
    "preco_original": 10.69,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/185706343/macarrao-talharim-carrefour-nº-2-500g-1.jpg?v=638757426291200000",
-   "url": "https://mercado.carrefour.com.br/macarrao-talharim-carrefour-n-2-500g-240087/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-talharim-carrefour-n-2-500g-240087/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "327253848",
+   "nome": "Macarrão Spaghetti Grano Duro Carrefour Original 500g",
+   "marca": "Carrefour",
+   "preco": 5.29,
+   "preco_original": 6.19,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/167457698/mac-spaghetti-grano-duro-crf-original-500g-1.jpg?v=638582238615670000",
+   "url": "https://mercado.carrefour.com.br/macarrao-spaghetti-grano-duro-carrefour-original-500g-3379612/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7582512",
@@ -899,7 +1255,11 @@
    "preco_original": 8.69,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/185707261/macarrao-caseiro-gravata-carrefour-400-g-1.jpg?v=638757451850700000",
-   "url": "https://mercado.carrefour.com.br/macarrao-caseiro-gravata-carrefour-400-g-6209858/p"
+   "url": "https://mercado.carrefour.com.br/macarrao-caseiro-gravata-carrefour-400-g-6209858/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "318828890",
@@ -909,7 +1269,11 @@
    "preco_original": 7.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/111088313/oleo-soja-confiare-pet-900ml-1.jpg?v=638187247225400000",
-   "url": "https://mercado.carrefour.com.br/oleo-de-soja-confiare-900ml-3731243/p"
+   "url": "https://mercado.carrefour.com.br/oleo-de-soja-confiare-900ml-3731243/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5276",
@@ -919,7 +1283,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/131582015/oleo-de-soja-liza-900ml-1.jpg?v=638319501126800000",
-   "url": "https://mercado.carrefour.com.br/oleo-de-soja-liza-900ml-406830/p"
+   "url": "https://mercado.carrefour.com.br/oleo-de-soja-liza-900ml-406830/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "15236",
@@ -929,7 +1297,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211616/141836_1.jpg?v=637272514200130000",
-   "url": "https://mercado.carrefour.com.br/oleo-de-soja-soya-900ml-141836/p"
+   "url": "https://mercado.carrefour.com.br/oleo-de-soja-soya-900ml-141836/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "11545746",
@@ -939,7 +1311,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/29733353/6473563.jpg?v=637757381108500000",
-   "url": "https://mercado.carrefour.com.br/oleo-de-soja-vitaliv-garrafa-900-ml-6473563/p"
+   "url": "https://mercado.carrefour.com.br/oleo-de-soja-vitaliv-garrafa-900-ml-6473563/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "335069623",
@@ -949,7 +1325,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193729028/oleo-de-soja-vitaliv-garrafa-900-ml-2-unidades-1.jpg?v=638872401493200000",
-   "url": "https://mercado.carrefour.com.br/oleo-de-soja-vitaliv-garrafa-900-ml-2-unidades-b2-2-6473563/p"
+   "url": "https://mercado.carrefour.com.br/oleo-de-soja-vitaliv-garrafa-900-ml-2-unidades-b2-2-6473563/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8099",
@@ -959,7 +1339,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/9270729/oleo-composto-de-soja-e-oliva-ervas-finas-maria-garrafa-500ml-1.jpg?v=637368938977200000",
-   "url": "https://mercado.carrefour.com.br/oleo-composto-de-soja-e-oliva-ervas-finas-maria-garrafa-500ml-5025729/p"
+   "url": "https://mercado.carrefour.com.br/oleo-composto-de-soja-e-oliva-ervas-finas-maria-garrafa-500ml-5025729/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "12565",
@@ -969,7 +1353,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/30421767/5160340_1.jpg?v=637764980206030000",
-   "url": "https://mercado.carrefour.com.br/oleo-composto-de-soja-e-oliva-tradicional-olivia-500-ml-5160340/p"
+   "url": "https://mercado.carrefour.com.br/oleo-composto-de-soja-e-oliva-tradicional-olivia-500-ml-5160340/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "12563",
@@ -979,7 +1367,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/207266/5160332_1.jpg?v=637272504422330000",
-   "url": "https://mercado.carrefour.com.br/oleo-composto-de-soja-e-oliva-cebola-alho-olivia-garrafa-500ml-5160332/p"
+   "url": "https://mercado.carrefour.com.br/oleo-composto-de-soja-e-oliva-cebola-alho-olivia-garrafa-500ml-5160332/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "12557",
@@ -989,7 +1381,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/15891467/oleo-composto-de-soja-e-oliva-de-oregano-olivia-500ml-1.jpg?v=637541734606800000",
-   "url": "https://mercado.carrefour.com.br/-oleo-composto-de-soja-e-oliva-de-oregano-olivia-500ml-5160316/p"
+   "url": "https://mercado.carrefour.com.br/-oleo-composto-de-soja-e-oliva-de-oregano-olivia-500ml-5160316/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "11788367",
@@ -999,7 +1395,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/29581189/oleo-composto-de-soja-e-oliva-manteiga-maria-garrafa-500-ml-1.jpg?v=637753431306330000",
-   "url": "https://mercado.carrefour.com.br/oleo-composto-de-soja-e-oliva-manteia-maria-garrafa-500-ml-6479596/p"
+   "url": "https://mercado.carrefour.com.br/oleo-composto-de-soja-e-oliva-manteia-maria-garrafa-500-ml-6479596/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "18009",
@@ -1009,7 +1409,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/9270745/oleo-de-soja-e-oliva-tradicional-maria-200ml-1.jpg?v=637368939113700000",
-   "url": "https://mercado.carrefour.com.br/oleo-de-soja-e-oliva-tradicional-maria-200ml-7803818/p"
+   "url": "https://mercado.carrefour.com.br/oleo-de-soja-e-oliva-tradicional-maria-200ml-7803818/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "329976060",
@@ -1019,37 +1423,25 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/164079324/kit-oleo-de-soja-vitaliv-garrafa-900-ml-6-unidades-1.jpg?v=638549426422130000",
-   "url": "https://mercado.carrefour.com.br/kit-oleo-de-soja-vitaliv-garrafa-900-ml-6-unidades-b2-6-6473563/p"
+   "url": "https://mercado.carrefour.com.br/kit-oleo-de-soja-vitaliv-garrafa-900-ml-6-unidades-b2-6-6473563/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
-   "id": "14642",
-   "nome": "Óleo de Girassol Soya 900ml",
-   "marca": "Soya",
-   "preco": 12.59,
-   "preco_original": 14.79,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/210511/5460689_1.jpg?v=637272511636930000",
-   "url": "https://mercado.carrefour.com.br/oleo-de-girassol-soya-900ml-5460689/p"
-  },
-  {
-   "id": "15187",
-   "nome": "Oleo Milho Soya 900 ml",
-   "marca": "Soya",
-   "preco": 15.49,
+   "id": "333430289",
+   "nome": "Kit Azeite Terra de Camões Extra Virgem Frutado 500ml + Óleo de Soja Liza 900ml + Papel Toalha Branco Carrefour 2 Unds",
+   "marca": "Terras de Camões",
+   "preco": 37.37,
    "preco_original": null,
    "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211527/5458374_1.jpg?v=637272513556630000",
-   "url": "https://mercado.carrefour.com.br/oleo-milho-soya-900-ml-5458374/p"
-  },
-  {
-   "id": "15191",
-   "nome": "Óleo de Canola Tipo 1 Soya Garrafa 900ml",
-   "marca": "Soya",
-   "preco": 13.89,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211535/5458447_1.jpg?v=637272513571830000",
-   "url": "https://mercado.carrefour.com.br/oleo-de-canola-tipo-1-soya-garrafa-900ml-5458447/p"
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/183763540/B1-3-9239170-7076720_1.jpg.jpg?v=638745568513830000",
+   "url": "https://mercado.carrefour.com.br/kit-azeite-terra-de-camoes-extra-virgem-frutado-500ml-oleo-de-soja-liza-900ml-papel-toalha-branco-carrefour-2-unds-b1-3-9239170-7076720/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "11339",
@@ -1059,7 +1451,11 @@
    "preco_original": 5.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/205423/7868901_1.jpg?v=638870775249200000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-tradicional-dona-benta-1kg-7868901/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-tradicional-dona-benta-1kg-7868901/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "16595530",
@@ -1069,7 +1465,11 @@
    "preco_original": 3.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/50387607/farinha-trigo-carrefour-classic-pp-1kg-1.jpg?v=637874426710700000",
-   "url": "https://mercado.carrefour.com.br/farinha-trigo-carrefour-classic-pp-1kg-6597025/p"
+   "url": "https://mercado.carrefour.com.br/farinha-trigo-carrefour-classic-pp-1kg-6597025/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "13936",
@@ -1079,7 +1479,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/34042571/5258286_1.jpg?v=637792415749430000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-tipo-1-famiglia-venturelli-1-kg-5258286/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-tipo-1-famiglia-venturelli-1-kg-5258286/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2625",
@@ -1089,7 +1493,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/194328/542202_1.jpg?v=637272432370400000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-renata-premium-1kg-542202/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-renata-premium-1kg-542202/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7210920",
@@ -1099,7 +1507,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/50421017/farinha-trigo-esp-nita-1kg-1.jpg?v=637874546736200000",
-   "url": "https://mercado.carrefour.com.br/farinha-trigo-especial-nita-1-kg-2474255/p"
+   "url": "https://mercado.carrefour.com.br/farinha-trigo-especial-nita-1-kg-2474255/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "323968468",
@@ -1109,7 +1521,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/138498470/farinha-de-trigo-tipo-1-globo-1kg-1.jpg?v=638452578209300000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-tipo-1-globo-1kg-3411877/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-tipo-1-globo-1kg-3411877/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2604",
@@ -1119,7 +1535,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/110522794/trigo-para-kibe-yoki-500g-1.jpg?v=638181313590700000",
-   "url": "https://mercado.carrefour.com.br/trigo-para-quibe-yoki-500g-7786174/p"
+   "url": "https://mercado.carrefour.com.br/trigo-para-quibe-yoki-500g-7786174/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "322349241",
@@ -1129,7 +1549,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/134469960/farinha-de-trigo-integral-famiglia-venturelli-pacote-1kg-1.jpg?v=638357394143730000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-integral-famiglia-venturelli-1kg-7896534403102/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-integral-famiglia-venturelli-1kg-7896534403102/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "12121123",
@@ -1139,7 +1563,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/101795342/farinha-de-trigo-para-paes-dona-benta-1-kg-1.jpg?v=638120592276200000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-para-paes-dona-benta-1-kg-5897599/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-para-paes-dona-benta-1-kg-5897599/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "335077776",
@@ -1149,7 +1577,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193729071/farinha-de-trigo-tradicional-dona-benta-1kg-2-unidades-1.jpg?v=638872412225700000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-tradicional-dona-benta-1kg-2-unidades-b2-2-7868901/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-tradicional-dona-benta-1kg-2-unidades-b2-2-7868901/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7491030",
@@ -1159,7 +1591,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/101806660/farinha-de-trigo-para-pizza-dona-benta-especialidades-1-kg-1.jpg?v=638120616487930000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-para-pizza-dona-benta-especialidades-1-kg---5897564/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-para-pizza-dona-benta-especialidades-1-kg---5897564/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7206855",
@@ -1169,7 +1605,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/155958421/farinha-de-trigo-integral-fina-viver-bem-1-kg-1.jpg?v=638533672404300000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-integral-fina-viver-bem-1-kg-5863708/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-integral-fina-viver-bem-1-kg-5863708/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6422347",
@@ -1179,7 +1619,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/19567064/farinha-de-trigo-integral-renata-1kg-1.jpg?v=637605670047800000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-integral-renata-1-kg-5840244/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-integral-renata-1-kg-5840244/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "13454680",
@@ -1189,7 +1633,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/149555365/farinha-de-trigo-com-fermento-carrefour-classic-1-kg-1.jpg?v=638520836276130000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-com-fermento-carrefour-classic-1-kg-6509266/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-com-fermento-carrefour-classic-1-kg-6509266/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7582523",
@@ -1199,7 +1647,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/20794589/farinha-trigo-colavita-1kg-1.jpg?v=637628430751630000",
-   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-colavita-1-kg-5917891/p"
+   "url": "https://mercado.carrefour.com.br/farinha-de-trigo-colavita-1-kg-5917891/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "21916885",
@@ -1209,7 +1661,11 @@
    "preco_original": 25.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/61840595/6717390_1.jpg?v=637914123519800000",
-   "url": "https://mercado.carrefour.com.br/sabao-liquido-ares-green-5l-6717390/p"
+   "url": "https://mercado.carrefour.com.br/sabao-liquido-ares-green-5l-6717390/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7583340",
@@ -1219,117 +1675,11 @@
    "preco_original": 33.69,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218187567/5569591_1.jpg?v=639294978711670000",
-   "url": "https://mercado.carrefour.com.br/sabao-liquido-roupas-brancas-e-coloridas-uau-active-3l-5569591/p"
-  },
-  {
-   "id": "323586628",
-   "nome": "Sabão em Barra Carrefour Essential Glicerinado 180g 5 Unidades",
-   "marca": "Carrefour",
-   "preco": 8.19,
-   "preco_original": 10.19,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135848005/sabao-barra-crf-essential-neutro-5x180g-1.jpg?v=638384997522900000",
-   "url": "https://mercado.carrefour.com.br/sabao-em-barra-carrefour-essential-glicerinado-180g-5-unidades-3230104/p"
-  },
-  {
-   "id": "17690",
-   "nome": "Sabão Líquido Refil Omo Lavagem Perfeita 900ml",
-   "marca": "Omo",
-   "preco": 15.19,
-   "preco_original": 17.89,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215369082/5667054_2.jpg?v=639174697231870000",
-   "url": "https://mercado.carrefour.com.br/sabao-liquido-refil-omo-lavagem-perfeita-900ml-5667054/p"
-  },
-  {
-   "id": "17682",
-   "nome": "Sabão Líquido Refil OMO Puro Cuidado 900 ml",
-   "marca": "Omo",
-   "preco": 15.19,
-   "preco_original": 17.89,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/213517809/5666708_1.jpg?v=639096266244300000",
-   "url": "https://mercado.carrefour.com.br/sabao-liquido-refil-omo-puro-cuidado-900-ml-5666708/p"
-  },
-  {
-   "id": "13817",
-   "nome": "Sabão Líquido Tixan Ypê Primavera 3L Grátis 10% de Desconto",
-   "marca": "Tixan Ypê",
-   "preco": 28.85,
-   "preco_original": 33.94,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/213989256/5269717_1.jpg?v=639117634615130000",
-   "url": "https://mercado.carrefour.com.br/sabao-liquido-tixan-ype-primavera-3l-gratis-10-de-desconto-5269717/p"
-  },
-  {
-   "id": "15170550",
-   "nome": "Sabão em Barra Ypê Neutro 800g",
-   "marca": "Ypê",
-   "preco": 12.69,
-   "preco_original": 14.89,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193974697/sabao-em-barra-ype-neutro-800g-1.jpg?v=638882819222700000",
-   "url": "https://mercado.carrefour.com.br/sabao-em-barra-ype-neutro-800g-6571026/p"
-  },
-  {
-   "id": "7031923",
-   "nome": "Sabão Líquido Rosas & Sedução Uau Perfumes 3L",
-   "marca": "Uau",
-   "preco": 26.59,
-   "preco_original": 33.29,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218188232/6254977_1.jpg?v=639295028375870000",
-   "url": "https://mercado.carrefour.com.br/sabao-liquido-rosas-e-seducao-uau-perfumes-3l-6254977/p"
-  },
-  {
-   "id": "323586627",
-   "nome": "Sabão em Barra Carrefour Essential Perfumado 180g 5 Unidades",
-   "marca": "Carrefour",
-   "preco": 8.19,
-   "preco_original": 10.19,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135847925/sabao-barra-crf-essential-perf-5x180g-1.jpg?v=638384992587300000",
-   "url": "https://mercado.carrefour.com.br/sabao-em-barra-carrefour-essential-perfumado-180g-5-unidades-3230066/p"
-  },
-  {
-   "id": "323586624",
-   "nome": "Sabão em Barra Carrefour Essential Perfumado 180g",
-   "marca": "Carrefour",
-   "preco": 1.59,
-   "preco_original": 1.99,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135847922/sabao-barra-crf-essential-perf-180g-1.jpg?v=638384992585730000",
-   "url": "https://mercado.carrefour.com.br/sabao-em-barra-carrefour-essential-perfumado-180g-3230031/p"
-  },
-  {
-   "id": "323586625",
-   "nome": "Sabão em Barra Carrefour Essential Glicerinado 180g",
-   "marca": "Carrefour",
-   "preco": 1.59,
-   "preco_original": 1.99,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135848003/sabao-barra-crf-essential-neutro-180g-1.jpg?v=638384997318000000",
-   "url": "https://mercado.carrefour.com.br/sabao-em-barra-carrefour-essential-glicerinado-180g-3230090/p"
-  },
-  {
-   "id": "19649899",
-   "nome": "Sabão em Pó Brilhante Limpeza Total 2,2Kg Tamanho Família",
-   "marca": "Brilhante",
-   "preco": 24.89,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216651910/6672990_3.jpg?v=639232768126600000",
-   "url": "https://mercado.carrefour.com.br/sabao-em-po-brilhante-limpeza-total-22kg-tamanho-familia-6672990/p"
-  },
-  {
-   "id": "337273710",
-   "nome": "Sabão Líquido Coala Chá Branco 3L",
-   "marca": "Coala",
-   "preco": 37.19,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/204314345/3995437_1.jpg?v=638951151806500000",
-   "url": "https://mercado.carrefour.com.br/sabao-liquido-coala-cha-branco-3l-3995437/p"
+   "url": "https://mercado.carrefour.com.br/sabao-liquido-roupas-brancas-e-coloridas-uau-active-3l-5569591/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "753",
@@ -1339,7 +1689,165 @@
    "preco_original": 76.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/17334729/sabao-liquido-omo-lavagem-perfeita-5-l-1.jpg?v=637565116152470000",
-   "url": "https://mercado.carrefour.com.br/sabao-liquido-omo-lavagem-perfeita-5-l-9355596/p"
+   "url": "https://mercado.carrefour.com.br/sabao-liquido-omo-lavagem-perfeita-5-l-9355596/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "323586628",
+   "nome": "Sabão em Barra Carrefour Essential Glicerinado 180g 5 Unidades",
+   "marca": "Carrefour",
+   "preco": 8.19,
+   "preco_original": 10.19,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135848005/sabao-barra-crf-essential-neutro-5x180g-1.jpg?v=638384997522900000",
+   "url": "https://mercado.carrefour.com.br/sabao-em-barra-carrefour-essential-glicerinado-180g-5-unidades-3230104/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "17690",
+   "nome": "Sabão Líquido Refil Omo Lavagem Perfeita 900ml",
+   "marca": "Omo",
+   "preco": 15.19,
+   "preco_original": 17.89,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215369082/5667054_2.jpg?v=639174697231870000",
+   "url": "https://mercado.carrefour.com.br/sabao-liquido-refil-omo-lavagem-perfeita-900ml-5667054/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "17682",
+   "nome": "Sabão Líquido Refil OMO Puro Cuidado 900 ml",
+   "marca": "Omo",
+   "preco": 15.19,
+   "preco_original": 17.89,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/213517809/5666708_1.jpg?v=639096266244300000",
+   "url": "https://mercado.carrefour.com.br/sabao-liquido-refil-omo-puro-cuidado-900-ml-5666708/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "13817",
+   "nome": "Sabão Líquido Tixan Ypê Primavera 3L Grátis 10% de Desconto",
+   "marca": "Tixan Ypê",
+   "preco": 28.85,
+   "preco_original": 33.94,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/213989256/5269717_1.jpg?v=639117634615130000",
+   "url": "https://mercado.carrefour.com.br/sabao-liquido-tixan-ype-primavera-3l-gratis-10-de-desconto-5269717/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "15170550",
+   "nome": "Sabão em Barra Ypê Neutro 800g",
+   "marca": "Ypê",
+   "preco": 12.69,
+   "preco_original": 14.89,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193974697/sabao-em-barra-ype-neutro-800g-1.jpg?v=638882819222700000",
+   "url": "https://mercado.carrefour.com.br/sabao-em-barra-ype-neutro-800g-6571026/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "7031923",
+   "nome": "Sabão Líquido Rosas & Sedução Uau Perfumes 3L",
+   "marca": "Uau",
+   "preco": 26.59,
+   "preco_original": 33.29,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218188232/6254977_1.jpg?v=639295028375870000",
+   "url": "https://mercado.carrefour.com.br/sabao-liquido-rosas-e-seducao-uau-perfumes-3l-6254977/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "323586627",
+   "nome": "Sabão em Barra Carrefour Essential Perfumado 180g 5 Unidades",
+   "marca": "Carrefour",
+   "preco": 8.19,
+   "preco_original": 10.19,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135847925/sabao-barra-crf-essential-perf-5x180g-1.jpg?v=638384992587300000",
+   "url": "https://mercado.carrefour.com.br/sabao-em-barra-carrefour-essential-perfumado-180g-5-unidades-3230066/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "323586624",
+   "nome": "Sabão em Barra Carrefour Essential Perfumado 180g",
+   "marca": "Carrefour",
+   "preco": 1.59,
+   "preco_original": 1.99,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135847922/sabao-barra-crf-essential-perf-180g-1.jpg?v=638384992585730000",
+   "url": "https://mercado.carrefour.com.br/sabao-em-barra-carrefour-essential-perfumado-180g-3230031/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "323586625",
+   "nome": "Sabão em Barra Carrefour Essential Glicerinado 180g",
+   "marca": "Carrefour",
+   "preco": 1.59,
+   "preco_original": 1.99,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135848003/sabao-barra-crf-essential-neutro-180g-1.jpg?v=638384997318000000",
+   "url": "https://mercado.carrefour.com.br/sabao-em-barra-carrefour-essential-glicerinado-180g-3230090/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "19649899",
+   "nome": "Sabão em Pó Brilhante Limpeza Total 2,2Kg Tamanho Família",
+   "marca": "Brilhante",
+   "preco": 24.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216651910/6672990_3.jpg?v=639232768126600000",
+   "url": "https://mercado.carrefour.com.br/sabao-em-po-brilhante-limpeza-total-22kg-tamanho-familia-6672990/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "337273710",
+   "nome": "Sabão Líquido Coala Chá Branco 3L",
+   "marca": "Coala",
+   "preco": 37.19,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/204314345/3995437_1.jpg?v=638951151806500000",
+   "url": "https://mercado.carrefour.com.br/sabao-liquido-coala-cha-branco-3l-3995437/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "337274698",
@@ -1349,7 +1857,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/204314313/lava-roupas-liquido-coala-orq-negra-3l-1.jpg?v=638951146089400000",
-   "url": "https://mercado.carrefour.com.br/sabao-liquido-coala-orquidea-negra-3l-4001273/p"
+   "url": "https://mercado.carrefour.com.br/sabao-liquido-coala-orquidea-negra-3l-4001273/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "17529",
@@ -1359,7 +1871,11 @@
    "preco_original": 20.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/214234442/5661536_1.jpg?v=639129074498700000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-tripla-20m-carrefour-12-unidades-5661536/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-tripla-20m-carrefour-12-unidades-5661536/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "14484287",
@@ -1369,7 +1885,11 @@
    "preco_original": 33.64,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/46780101/6557791_1.jpg?v=637865752920430000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-carrefour-leve-24-pague-22-6557791/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-carrefour-leve-24-pague-22-6557791/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "14484284",
@@ -1379,7 +1899,11 @@
    "preco_original": 6.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/46192023/papel-higienico-folha-dupla-30-metros-carrefour-neutro-com-4-unidades-1.jpg?v=637860049971800000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-30-metros-carrefour-neutro-com-4-unidades-6557783/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-30-metros-carrefour-neutro-com-4-unidades-6557783/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "319893480",
@@ -1389,7 +1913,11 @@
    "preco_original": 33.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/123036716/papel-higienico-folha-dupla-neutro-neve-toque-da-seda-30-metros-leve-12-pague-11-unidades-1.jpg?v=638242682860400000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-neutro-neve-toque-da-seda-30-metros-leve-12-pague-11-unidades-3171264/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-neutro-neve-toque-da-seda-30-metros-leve-12-pague-11-unidades-3171264/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7033572",
@@ -1399,7 +1927,11 @@
    "preco_original": 28.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/33183522/pap-hig-fl-dp-mimmo-12un-pg11un-30m-compacto-1.jpg?v=637788887951430000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-mimmo-folha-dupla-com-12-rolos-oferta-especial-6255078/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-mimmo-folha-dupla-com-12-rolos-oferta-especial-6255078/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "319893487",
@@ -1409,7 +1941,11 @@
    "preco_original": 32.19,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/123036720/papel-higienico-folha-tripla-neutro-neve-supreme-20-metros-leve-12-pague-11-unidades-1.jpg?v=638242682865670000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-tripla-neutro-neve-supreme-20-metros-leve-12-pague-11-unidades-3171299/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-tripla-neutro-neve-supreme-20-metros-leve-12-pague-11-unidades-3171299/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "15221",
@@ -1419,7 +1955,11 @@
    "preco_original": 24.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/56482088/9500480_1.jpg?v=637895070005900000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-30-metros-personal-vip-leve-12-pague-11-9500480/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-30-metros-personal-vip-leve-12-pague-11-9500480/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4768771",
@@ -1429,7 +1969,11 @@
    "preco_original": 7.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/105534839/papel-higienico-folha-tripla-20-metros-carrefour-com-4-unidades-1.jpg?v=638140522665970000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-tripla-20-metros-carrefour-com-4-unidades-5661897/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-tripla-20-metros-carrefour-com-4-unidades-5661897/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2394",
@@ -1439,7 +1983,11 @@
    "preco_original": 33.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/56482196/8489602_1.jpg?v=637895070885170000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-30-metros-personal-leve-16-pague-15-8489602/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-30-metros-personal-leve-16-pague-15-8489602/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2385",
@@ -1449,7 +1997,11 @@
    "preco_original": 7.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/65087948/papel-higienico-folha-simples-30-metros-carrefour-8-unidades-1.jpg?v=637935024431670000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-simples-30-metros-carrefour-8-unidades-4709004/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-simples-30-metros-carrefour-8-unidades-4709004/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6919",
@@ -1459,7 +2011,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/17703960/papel-higienico-folha-dupla-30-metros-neve-toque-da-seda-leve-24-pague-21-rolos-1.jpg?v=637570288842570000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-neve-toque-de-seda-leve-24-pague-21-24-rolos-9828010/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-neve-toque-de-seda-leve-24-pague-21-24-rolos-9828010/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4407878",
@@ -1469,7 +2025,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/55483319/5764130_1.jpg?v=637891895004500000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-neutro-personal-vip-30m-pacote-leve-24-pague-22-unidadespapel-higienico-folha-dupla-neutro-personal-vip-30m-pacote-leve-24-pague-22-unidades-5764130/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-neutro-personal-vip-30m-pacote-leve-24-pague-22-unidadespapel-higienico-folha-dupla-neutro-personal-vip-30m-pacote-leve-24-pague-22-unidades-5764130/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "316004630",
@@ -1479,7 +2039,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/82498268/6930689_1.jpg?v=638016971699500000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-neutro-personal-vip-20m-leve-18-pague-16-unidades-6930689/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-dupla-neutro-personal-vip-20m-leve-18-pague-16-unidades-6930689/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7033579",
@@ -1489,7 +2053,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/33183523/pap-hig-fl-dp-mimmo-16un-pg15un-30m-neutro-1.jpg?v=637788888039500000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-mimmo-folha-dupla-com-16-rolos-oferta-especial-6255086/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-mimmo-folha-dupla-com-16-rolos-oferta-especial-6255086/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6347",
@@ -1499,7 +2067,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/197339/9494316_1.jpg?v=639295911974930000",
-   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-tripla-20-metros-neve-supreme-leve-16-pague-15-rolos-9494316/p"
+   "url": "https://mercado.carrefour.com.br/papel-higienico-folha-tripla-20-metros-neve-supreme-leve-16-pague-15-rolos-9494316/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4456",
@@ -1509,7 +2081,11 @@
    "preco_original": 5.19,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/167704162/wafer-de-chocolate-bauducco-140g-1.jpg?v=638587208625170000",
-   "url": "https://mercado.carrefour.com.br/wafer-de-chocolate-bauducco-140g-9141464/p"
+   "url": "https://mercado.carrefour.com.br/wafer-de-chocolate-bauducco-140g-9141464/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "322551401",
@@ -1519,7 +2095,11 @@
    "preco_original": 5.19,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135897218/bisc-cracker-folhata-adria-170g-1.jpg?v=638386149253430000",
-   "url": "https://mercado.carrefour.com.br/biscoito-cream-cracker-adria-folhata-170g-3148289/p"
+   "url": "https://mercado.carrefour.com.br/biscoito-cream-cracker-adria-folhata-170g-3148289/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "20224165",
@@ -1529,7 +2109,11 @@
    "preco_original": 8.89,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63163594/bisc-agua-sal-vitarella-350g-1.jpg?v=637921977162800000",
-   "url": "https://mercado.carrefour.com.br/biscoito-agua-e-sal-tradicional-vitarella-350g-6670075/p"
+   "url": "https://mercado.carrefour.com.br/biscoito-agua-e-sal-tradicional-vitarella-350g-6670075/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "333104343",
@@ -1539,7 +2123,11 @@
    "preco_original": 4.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/182322332/bisc-piraque-leite-maltado-132g-1.jpg?v=638719596638470000",
-   "url": "https://mercado.carrefour.com.br/biscoito-leite-maltado-original-piraque-132g-3223299/p"
+   "url": "https://mercado.carrefour.com.br/biscoito-leite-maltado-original-piraque-132g-3223299/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "159",
@@ -1549,7 +2137,11 @@
    "preco_original": 4.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216757079/9403507_1.jpg?v=639239409932700000",
-   "url": "https://mercado.carrefour.com.br/biscoito-recheado-oreo-original-90g-9403507/p"
+   "url": "https://mercado.carrefour.com.br/biscoito-recheado-oreo-original-90g-9403507/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "11538348",
@@ -1559,7 +2151,11 @@
    "preco_original": 6.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/133957893/biscoito-recheado-chocolicia-132g-1.jpg?v=638348932177170000",
-   "url": "https://mercado.carrefour.com.br/biscoito-recheado-chocolicia-132g-6473156/p"
+   "url": "https://mercado.carrefour.com.br/biscoito-recheado-chocolicia-132g-6473156/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "16647",
@@ -1569,7 +2165,11 @@
    "preco_original": 3.69,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/214333/5605920_1.jpg?v=637272518519700000",
-   "url": "https://mercado.carrefour.com.br/cookie-baunilha-com-gotas-de-chocolate-bauducco-60g-5605920/p"
+   "url": "https://mercado.carrefour.com.br/cookie-baunilha-com-gotas-de-chocolate-bauducco-60g-5605920/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "327254449",
@@ -1579,7 +2179,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193951334/chocolate-garotao-crocante-150g-1.jpg?v=638881840220570000",
-   "url": "https://mercado.carrefour.com.br/chocolate-em-tablete-garotao-crocante-150g-3420108/p"
+   "url": "https://mercado.carrefour.com.br/chocolate-em-tablete-garotao-crocante-150g-3420108/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7187",
@@ -1589,7 +2193,11 @@
    "preco_original": 34.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/198735/8636583_1.jpg?v=637272442750730000",
-   "url": "https://mercado.carrefour.com.br/biscoito-recheado-chocolate-gullon-250g-8636583/p"
+   "url": "https://mercado.carrefour.com.br/biscoito-recheado-chocolate-gullon-250g-8636583/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "17687",
@@ -1599,7 +2207,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/167657743/biscoito-recheado-de-chocolate-ao-leite-choco-biscuit-bauducco-80g-1.jpg?v=638586348927530000",
-   "url": "https://mercado.carrefour.com.br/biscoito-recheado-de-chocolate-ao-leite-choco-biscuit-bauducco-80g-5675219/p"
+   "url": "https://mercado.carrefour.com.br/biscoito-recheado-de-chocolate-ao-leite-choco-biscuit-bauducco-80g-5675219/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "15975",
@@ -1609,7 +2221,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216739612/5544866_1.jpg?v=639238874969130000",
-   "url": "https://mercado.carrefour.com.br/biscoito-recheado-oreo-original-embalagem-economica-multipack-270g-5544866/p"
+   "url": "https://mercado.carrefour.com.br/biscoito-recheado-oreo-original-embalagem-economica-multipack-270g-5544866/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "20224159",
@@ -1619,7 +2235,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63163599/biscoito-cream-cracker-amanteigado-tradicional-vitarella-350-g-1.jpg?v=637921977173600000",
-   "url": "https://mercado.carrefour.com.br/biscoito-cream-cracker-amanteigado-vitarella-350g-6670059/p"
+   "url": "https://mercado.carrefour.com.br/biscoito-cream-cracker-amanteigado-vitarella-350g-6670059/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2213",
@@ -1629,7 +2249,11 @@
    "preco_original": 10.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/181625137/margarina-cremosa-com-sal-qualy-500g-1.jpg?v=638699695335500000",
-   "url": "https://mercado.carrefour.com.br/margarina-cremosa-com-sal-qualy-500g-149730/p"
+   "url": "https://mercado.carrefour.com.br/margarina-cremosa-com-sal-qualy-500g-149730/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4770636",
@@ -1639,7 +2263,11 @@
    "preco_original": 16.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/173313045/manteiga-extra-com-sal-president-gastronomique-pote-200-g-1.jpg?v=638622794874300000",
-   "url": "https://mercado.carrefour.com.br/manteiga-extra-com-sal-president-gastronomique-pote-200-g-5710324/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-extra-com-sal-president-gastronomique-pote-200-g-5710324/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2084",
@@ -1649,7 +2277,11 @@
    "preco_original": 18.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/138226160/9525807.png?v=638446529112270000",
-   "url": "https://mercado.carrefour.com.br/margarina-cremosa-com-sal-qualy-1kg-9525807/p"
+   "url": "https://mercado.carrefour.com.br/margarina-cremosa-com-sal-qualy-1kg-9525807/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "322549594",
@@ -1659,7 +2291,11 @@
    "preco_original": 21.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135897411/manteiga-c-sal-italac-pri-qual-500g-1.jpg?v=638386151398430000",
-   "url": "https://mercado.carrefour.com.br/manteiga-de-primeira-qualidade-com-sal-italac-500g-3379990/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-de-primeira-qualidade-com-sal-italac-500g-3379990/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "315135375",
@@ -1669,7 +2305,11 @@
    "preco_original": 11.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/71248618/manteiga-tablete-danone-extra-c-sal-200g-1.jpg?v=637976334883530000",
-   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-danone-extra-200g-5406161/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-danone-extra-200g-5406161/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7961",
@@ -1679,7 +2319,11 @@
    "preco_original": 28.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/217037313/258733_1.jpg?v=639269702462830000",
-   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-itambe-pote-500g-258733/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-itambe-pote-500g-258733/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6233724",
@@ -1689,7 +2333,11 @@
    "preco_original": 20.91,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/91533305/manteiga-com-sal-carrefour-pote-500-g-1.jpg?v=638077400161300000",
-   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-carrefour-pote-500-g-5898862/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-carrefour-pote-500-g-5898862/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3511",
@@ -1699,7 +2347,11 @@
    "preco_original": 10.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/174578259/margarina-cremosa-sem-sal-qualy-500g-1.jpg?v=638640934437270000",
-   "url": "https://mercado.carrefour.com.br/margarina-cremosa-sem-sal-qualy-500g-149659/p"
+   "url": "https://mercado.carrefour.com.br/margarina-cremosa-sem-sal-qualy-500g-149659/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6233725",
@@ -1709,7 +2361,11 @@
    "preco_original": 11.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/91533307/manteiga-extra-com-sal-carrefour-pote-200-g-1.jpg?v=638077400163670000",
-   "url": "https://mercado.carrefour.com.br/manteiga-extra-com-sal-carrefour-tablete-200-g-5898889/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-extra-com-sal-carrefour-tablete-200-g-5898889/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6233691",
@@ -1719,7 +2375,11 @@
    "preco_original": 11.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/91533304/manteiga-extra-sem-sal-carrefour-tablete-200-g-1.jpg?v=638077400134200000",
-   "url": "https://mercado.carrefour.com.br/manteiga-extra-sem-sal-carrefour-tablete-200-g-5898854/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-extra-sem-sal-carrefour-tablete-200-g-5898854/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "14110",
@@ -1729,7 +2389,11 @@
    "preco_original": 32.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/209670/5294320_1.jpg?v=637272510198470000",
-   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-aviacao-500g-5294320/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-aviacao-500g-5294320/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "16311813",
@@ -1739,7 +2403,11 @@
    "preco_original": 16.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/50387554/pasta-de-amendoim-crunchy-carrefour-classic-500-g-1.jpg?v=637874426537000000",
-   "url": "https://mercado.carrefour.com.br/pasta-de-amendoim-crunchy-carrefour-classic-500-g-6590349/p"
+   "url": "https://mercado.carrefour.com.br/pasta-de-amendoim-crunchy-carrefour-classic-500-g-6590349/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2108",
@@ -1749,7 +2417,11 @@
    "preco_original": 11.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/217037316/293911_1.jpg?v=639269703656830000",
-   "url": "https://mercado.carrefour.com.br/manteiga-extra-sem-sal-itambe-tablete-200g-293911/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-extra-sem-sal-itambe-tablete-200g-293911/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "16312067",
@@ -1759,7 +2431,11 @@
    "preco_original": 15.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/50387571/pasta-de-amendoim-integral-carrefour-classic-500-g-1.jpg?v=637874426606930000",
-   "url": "https://mercado.carrefour.com.br/pasta-de-amendoim-integral-carrefour-classic-500-g-6590926/p"
+   "url": "https://mercado.carrefour.com.br/pasta-de-amendoim-integral-carrefour-classic-500-g-6590926/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2155",
@@ -1769,7 +2445,11 @@
    "preco_original": 14.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/190431/3280578_1.jpg?v=637272423073200000",
-   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-aviacao-200g-3280578/p"
+   "url": "https://mercado.carrefour.com.br/manteiga-com-sal-aviacao-200g-3280578/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "18539",
@@ -1779,7 +2459,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/129026520/refrigerante-limao-siciliano-fys-lata-350ml-1.jpg?v=638289262547500000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-limao-siciliano-fys-lata-350ml-5776147/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-limao-siciliano-fys-lata-350ml-5776147/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "18533",
@@ -1789,7 +2473,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/188395258/5776040_1.jpg.jpg?v=638792155270770000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-da-amazonia-fys-lata-350ml-5776040/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-da-amazonia-fys-lata-350ml-5776040/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "14002167",
@@ -1799,7 +2487,11 @@
    "preco_original": 2.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/31186472/6524850_1.jpg?v=637775311385300000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-zero-acucar-guarana-antarctica-garrafa-200-ml-6524850/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-zero-acucar-guarana-antarctica-garrafa-200-ml-6524850/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "317996061",
@@ -1809,7 +2501,11 @@
    "preco_original": 8.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/108255887/Refrigerante-Pepsi-Black-Sabor-Cola-sem-Acucares-Garrafa-15L.jpg?v=638158811890000000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-pepsi-black-sabor-cola-sem-acucares-garrafa-15l-6947972/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-pepsi-black-sabor-cola-sem-acucares-garrafa-15l-6947972/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4159",
@@ -1819,7 +2515,11 @@
    "preco_original": 10.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/168227553/refrigerante-guarana-antarctica-sem-acucar-garrafa-2l-1.jpg?v=638588341295400000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-antarctica-sem-acucar-garrafa-2l-156205/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-antarctica-sem-acucar-garrafa-2l-156205/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8230",
@@ -1829,7 +2529,11 @@
    "preco_original": 2.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/19771815/coca-cola-sem-acucar-220-ml-1.jpg?v=637610904494770000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-cocacola-sem-acucar-220ml-5018552/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-cocacola-sem-acucar-220ml-5018552/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "13553",
@@ -1839,7 +2543,11 @@
    "preco_original": 2.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/118271099/refrigerante-coca-cola-sem-acucar-pet-200-ml-1.jpg?v=638217384999130000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-cocacola-sem-acucar-pet-200-ml-5235790/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-cocacola-sem-acucar-pet-200-ml-5235790/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "721",
@@ -1849,7 +2557,11 @@
    "preco_original": 10.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/106437032/refrigerante-guarana-antarctica-garrafa-2l-1.jpg?v=638144885863600000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-antarctica-garrafa-2l-156396/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-antarctica-garrafa-2l-156396/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "259",
@@ -1859,7 +2571,11 @@
    "preco_original": 10.19,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/19771846/coca-cola-sem-acucar-15-litros-1.jpg?v=637610904787270000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-cocacola-sem-acucar-15l-7841620/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-cocacola-sem-acucar-15l-7841620/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7570",
@@ -1869,7 +2585,11 @@
    "preco_original": 9.19,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/171081981/667477bf3148090012d28bb6_1--1-.jpg?v=638606503096400000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-pepsi-black-garrafa-2l-9767339/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-pepsi-black-garrafa-2l-9767339/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "12686",
@@ -1879,7 +2599,11 @@
    "preco_original": 7.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/106450300/refrigerante-guarana-antarctica-sem-acucar-garrafa-15l-1.jpg?v=638144910744830000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-antarctica-sem-acucar-garrafa-15l-7525079/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-antarctica-sem-acucar-garrafa-15l-7525079/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8049",
@@ -1889,7 +2613,11 @@
    "preco_original": 2.09,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/118271118/refrigerante-coca-cola-original-pet-200-ml-1.jpg?v=638217385072270000",
-   "url": "https://mercado.carrefour.com.br/coca-cola-200ml-9882375/p"
+   "url": "https://mercado.carrefour.com.br/coca-cola-200ml-9882375/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "724",
@@ -1899,7 +2627,11 @@
    "preco_original": 3.89,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/168227566/refrigerante-guarana-antarctica-sem-acucar-lata-350ml-1.jpg?v=638588341312800000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-antarctica-sem-acucar-lata-350ml-2067811/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-guarana-antarctica-sem-acucar-lata-350ml-2067811/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "441",
@@ -1909,7 +2641,11 @@
    "preco_original": 4.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/58555661/refrigerante-h2oh-limoneto-garrafa-500ml-1.jpg?v=637898769727800000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-h2oh-limoneto-garrafa-500ml-9408495/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-h2oh-limoneto-garrafa-500ml-9408495/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3113",
@@ -1919,7 +2655,11 @@
    "preco_original": 13.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/18900716/sprite-limao-2-litros-sem-acucar-1.jpg?v=637590176317600000",
-   "url": "https://mercado.carrefour.com.br/refrigerante-sprite-sem-acucar-2l-157414/p"
+   "url": "https://mercado.carrefour.com.br/refrigerante-sprite-sem-acucar-2l-157414/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "16972",
@@ -1929,7 +2669,11 @@
    "preco_original": 3.29,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/134513315/sal-refinado-carrefour-1kg-1.jpg?v=638362741923400000",
-   "url": "https://mercado.carrefour.com.br/sal-refinado-carrefour-1kg-5619033/p"
+   "url": "https://mercado.carrefour.com.br/sal-refinado-carrefour-1kg-5619033/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5687",
@@ -1939,7 +2683,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/196282/7250312_1.jpg?v=637272437362000000",
-   "url": "https://mercado.carrefour.com.br/sal-iodado-branco-light-lebre-500g-7250312/p"
+   "url": "https://mercado.carrefour.com.br/sal-iodado-branco-light-lebre-500g-7250312/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "12276",
@@ -1949,7 +2697,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215989373/2556820_1.jpg?v=639201633930330000",
-   "url": "https://mercado.carrefour.com.br/sal-marinho-branco-jasmine-atlantis-1kg-2556820/p"
+   "url": "https://mercado.carrefour.com.br/sal-marinho-branco-jasmine-atlantis-1kg-2556820/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "16971",
@@ -1959,7 +2711,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/134513312/sal-grosso-carrefour-1kg-1.jpg?v=638362741851700000",
-   "url": "https://mercado.carrefour.com.br/sal-grosso-carrefour-1kg-5619025/p"
+   "url": "https://mercado.carrefour.com.br/sal-grosso-carrefour-1kg-5619025/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5681",
@@ -1969,7 +2725,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/196279/4607376_1.jpg?v=637272437356200000",
-   "url": "https://mercado.carrefour.com.br/sal-grosso-iodado-branco-lebre-1kg-4607376/p"
+   "url": "https://mercado.carrefour.com.br/sal-grosso-iodado-branco-lebre-1kg-4607376/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "327253242",
@@ -1979,7 +2739,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/185908786/sal-parrilla-churrasco-br-spices-pt-500g-1.jpg?v=638761876028400000",
-   "url": "https://mercado.carrefour.com.br/sal-marinho-iodado-de-parrilla-argentino-original-br-spices-churrasco-500g-3298760/p"
+   "url": "https://mercado.carrefour.com.br/sal-marinho-iodado-de-parrilla-argentino-original-br-spices-churrasco-500g-3298760/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "17523",
@@ -1989,7 +2753,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215664/5657989_1.jpg?v=637272521362830000",
-   "url": "https://mercado.carrefour.com.br/sal-do-himalaia-lebre-500g-5657989/p"
+   "url": "https://mercado.carrefour.com.br/sal-do-himalaia-lebre-500g-5657989/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "333389047",
@@ -1999,7 +2767,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/185908851/sal-rosa-himala-fino-br-spices-vd-100g-1.jpg?v=638761883733870000",
-   "url": "https://mercado.carrefour.com.br/sal-rosa-do-himalaia-fino-iodado-paquistanes-com-tampa-dosadora-br-spices-salt-selection-100g-3559610/p"
+   "url": "https://mercado.carrefour.com.br/sal-rosa-do-himalaia-fino-iodado-paquistanes-com-tampa-dosadora-br-spices-salt-selection-100g-3559610/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6992538",
@@ -2009,7 +2781,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/40243987/2174545_1.jpg?v=637825710584430000",
-   "url": "https://mercado.carrefour.com.br/sal-grosso-grill-globo-1-kg-2174545/p"
+   "url": "https://mercado.carrefour.com.br/sal-grosso-grill-globo-1-kg-2174545/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "15285",
@@ -2019,7 +2795,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211725/203840_1.jpg?v=637272514300900000",
-   "url": "https://mercado.carrefour.com.br/sal-refinado-branco-tradicional-aji-sal-250g-203840/p"
+   "url": "https://mercado.carrefour.com.br/sal-refinado-branco-tradicional-aji-sal-250g-203840/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "318902334",
@@ -2029,7 +2809,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/112279224/sal-marinho-grosso-churrasco-lebre-500g-1.jpg?v=638192308072000000",
-   "url": "https://mercado.carrefour.com.br/sal-marinho-grosso-iodado-para-churrasco-lebre-500g-3097315/p"
+   "url": "https://mercado.carrefour.com.br/sal-marinho-grosso-iodado-para-churrasco-lebre-500g-3097315/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "318486398",
@@ -2039,7 +2823,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/108255182/kit-sal-parrila-br-spices-churr-3un-980g-1.jpg?v=638158793195100000",
-   "url": "https://mercado.carrefour.com.br/kit-sal-de-parrilla-uruguaio-com-salsa-criolla-mais-sal-para-churrasco-mais-sal-com-chimichurri-br-spices-3069745/p"
+   "url": "https://mercado.carrefour.com.br/kit-sal-de-parrilla-uruguaio-com-salsa-criolla-mais-sal-para-churrasco-mais-sal-com-chimichurri-br-spices-3069745/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7582991",
@@ -2049,7 +2837,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/20711319/5827655_1.jpg?v=637624913205730000",
-   "url": "https://mercado.carrefour.com.br/sal-grosso-do-himalaia-lebre-gourmet-500-g-5827655/p"
+   "url": "https://mercado.carrefour.com.br/sal-grosso-do-himalaia-lebre-gourmet-500-g-5827655/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "333864688",
@@ -2059,7 +2851,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/186697931/3481085_1.jpg.jpg?v=638772293727300000",
-   "url": "https://mercado.carrefour.com.br/sal-marinho-de-parrilla-com-tempero-vinagrete-a-base-de-especiarias-br-spices-churrasco-101kg-3481085/p"
+   "url": "https://mercado.carrefour.com.br/sal-marinho-de-parrilla-com-tempero-vinagrete-a-base-de-especiarias-br-spices-churrasco-101kg-3481085/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "327253245",
@@ -2069,17 +2865,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/185908791/sal-parrilla-churras-br-spices-pt-1100kg-1.jpg?v=638761876067230000",
-   "url": "https://mercado.carrefour.com.br/sal-marinho-iodado-de-parrilla-argentino-original-br-spices-churrasco-11kg-3298795/p"
-  },
-  {
-   "id": "17926",
-   "nome": "Detergente Líquido Carrefour Clear 500ml",
-   "marca": "Carrefour",
-   "preco": 2.19,
-   "preco_original": 2.79,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/214234425/5714230_1.jpg?v=639129067432500000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-carrefour-clear-500ml-5714230/p"
+   "url": "https://mercado.carrefour.com.br/sal-marinho-iodado-de-parrilla-argentino-original-br-spices-churrasco-11kg-3298795/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3052",
@@ -2089,7 +2879,25 @@
    "preco_original": 2.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215689464/718726_1.jpg?v=639184157745270000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-cristal-limpol-squeeze-500ml-718726/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-cristal-limpol-squeeze-500ml-718726/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "17926",
+   "nome": "Detergente Líquido Carrefour Clear 500ml",
+   "marca": "Carrefour",
+   "preco": 2.19,
+   "preco_original": 2.79,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/214234425/5714230_1.jpg?v=639129067432500000",
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-carrefour-clear-500ml-5714230/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "10714862",
@@ -2099,17 +2907,11 @@
    "preco_original": 29.2,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/202690545/detergente-liquido-clear-ype-5-l-1.jpg?v=638937270963100000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-clear-ype-5-l-7838239/p"
-  },
-  {
-   "id": "3203",
-   "nome": "Detergente Líquido com Glicerina Neutro Limpol Squeeze 500ml",
-   "marca": "Limpol",
-   "preco": 2.29,
-   "preco_original": 2.69,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215689462/181269_1.jpg?v=639184155742330000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-neutro-limpol-squeeze-500ml-181269/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-clear-ype-5-l-7838239/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5778",
@@ -2119,7 +2921,25 @@
    "preco_original": 2.69,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215689457/180980_1.jpg?v=639184154095930000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-coco-limpol-squeeze-500ml-180980/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-coco-limpol-squeeze-500ml-180980/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "3203",
+   "nome": "Detergente Líquido com Glicerina Neutro Limpol Squeeze 500ml",
+   "marca": "Limpol",
+   "preco": 2.29,
+   "preco_original": 2.69,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215689462/181269_1.jpg?v=639184155742330000",
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-neutro-limpol-squeeze-500ml-181269/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7352371",
@@ -2129,7 +2949,11 @@
    "preco_original": 15.39,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/13314082/5931096_1.jpg?v=637485742682330000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-limpol-neutro-6-unidades-500-ml-cada-oferta-especial-5931096/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-limpol-neutro-6-unidades-500-ml-cada-oferta-especial-5931096/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "15532",
@@ -2139,7 +2963,11 @@
    "preco_original": 2.69,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215689459/181099_1.jpg?v=639184154844230000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-limao-limpol-squeeze-500ml-181099/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-limao-limpol-squeeze-500ml-181099/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "22665485",
@@ -2149,7 +2977,11 @@
    "preco_original": 24.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/68537596/deterg-liq-limpol-neutro-gl-5l-1.jpg?v=637948062156200000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-neutro-limpol-galao-5-l-6629920/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-neutro-limpol-galao-5-l-6629920/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "17921",
@@ -2159,7 +2991,11 @@
    "preco_original": 2.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/214234427/5714214_1.jpg?v=639129070517470000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-carrefour-coco-500ml-5714214/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-carrefour-coco-500ml-5714214/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4771008",
@@ -2169,7 +3005,11 @@
    "preco_original": 2.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/214234423/5714206_1.jpg?v=639129066778700000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-carrefour-limao-500ml-5714206/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-carrefour-limao-500ml-5714206/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "16831",
@@ -2179,7 +3019,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/5998706/B2-6-283819_1.jpg?v=637332683603470000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-ype-clear-500ml-6-unidades-b2-6-283819/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-ype-clear-500ml-6-unidades-b2-6-283819/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6952",
@@ -2189,7 +3033,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215689461/181170_1.jpg?v=639184155270100000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-maca-limpol-squeeze-500ml-181170/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-com-glicerina-maca-limpol-squeeze-500ml-181170/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7210966",
@@ -2199,7 +3047,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193902005/limpador-box-uau-200-ml-1.jpg?v=638878437155270000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-limpabox-uau-blindex-200ml-7873360/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-limpabox-uau-blindex-200ml-7873360/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340570735",
@@ -2209,7 +3061,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216423367/4425944_1.jpg?v=639221323588730000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-bulnez-clear-500ml-4425944/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-bulnez-clear-500ml-4425944/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340570734",
@@ -2219,7 +3075,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216423370/4428277_1.jpg?v=639221325483870000",
-   "url": "https://mercado.carrefour.com.br/detergente-liquido-bulnez-coco-500ml-4428277/p"
+   "url": "https://mercado.carrefour.com.br/detergente-liquido-bulnez-coco-500ml-4428277/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "17176300",
@@ -2229,7 +3089,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/55791910/molho-de-tomate-tradicional-tarantella-300g-1.jpg?v=637892513894200000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-tarantella-sache-300-g-6610781/p"
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-tarantella-sache-300-g-6610781/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "17218166",
@@ -2239,7 +3103,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/54107921/molho-de-tomate-com-manjericao-tarantella-300g-1.jpg?v=637889172642430000",
-   "url": "https://mercado.carrefour.com.br/molho-tomate-tarantella-manje-seco-300-g-6614639/p"
+   "url": "https://mercado.carrefour.com.br/molho-tomate-tarantella-manje-seco-300-g-6614639/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "17218151",
@@ -2249,47 +3117,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63361708/molho-de-tomate-bolonhesa-tarantella-300-g-1.jpg?v=637923695988400000",
-   "url": "https://mercado.carrefour.com.br/molho-tomate-tarantella-bolonhesa-300-g-6614590/p"
-  },
-  {
-   "id": "318832139",
-   "nome": "Extrato de Tomate Só Tomate Elefante Pote 300g",
-   "marca": "Elefante",
-   "preco": 7.99,
-   "preco_original": 9.99,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/111888675/Extrato-de-Tomate-So-Tomate-Elefante-Pote-300g.jpg?v=638189148573200000",
-   "url": "https://mercado.carrefour.com.br/extrato-de-tomate-so-tomate-elefante-pote-300g-3014835/p"
-  },
-  {
-   "id": "2426",
-   "nome": "Extrato de Tomate Tradicional Elefante 130g",
-   "marca": "Elefante",
-   "preco": 4.79,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193641/8913560_1.jpg?v=637272430751000000",
-   "url": "https://mercado.carrefour.com.br/extrato-de-tomate-tradicional-elefante-130g-8913560/p"
-  },
-  {
-   "id": "327254125",
-   "nome": "Extrato de Tomate Elefante Sachê 300g Embalagem Econômica",
-   "marca": "Elefante",
-   "preco": 9.19,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/196596138/extrato-de-tomate-elefante-sache-300g-embalagem-economica-1.jpg?v=638908828116000000",
-   "url": "https://mercado.carrefour.com.br/extrato-de-tomate-elefante-sache-300g-embalagem-economica-3407020/p"
-  },
-  {
-   "id": "14002297",
-   "nome": "Molho de Tomate Predilecta sem Adição de Açúcar Tradicional Sachê 300 g",
-   "marca": "Predilecta",
-   "preco": 1.69,
-   "preco_original": 1.99,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/31058087/6525695_1.jpg?v=637774653719100000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-predilecta-sem-adicao-de-acucar-tradicional-sache-300-g-6525695/p"
+   "url": "https://mercado.carrefour.com.br/molho-tomate-tarantella-bolonhesa-300-g-6614590/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "14166938",
@@ -2299,7 +3131,25 @@
    "preco_original": 1.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/138433172/molho-de-tomate-tradicional-carrefour-300-g-1.jpg?v=638451606751800000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-carrefour-300-g-6549705/p"
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-carrefour-300-g-6549705/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "14002297",
+   "nome": "Molho de Tomate Predilecta sem Adição de Açúcar Tradicional Sachê 300 g",
+   "marca": "Predilecta",
+   "preco": 1.69,
+   "preco_original": 1.99,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/31058087/6525695_1.jpg?v=637774653719100000",
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-predilecta-sem-adicao-de-acucar-tradicional-sache-300-g-6525695/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "22562850",
@@ -2309,7 +3159,11 @@
    "preco_original": 3.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/131582013/molho-de-tomate-tradicional-pomarola-sache-300g-1.jpg?v=638319501126000000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-pomarola-sache-300g-4028287/p"
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-pomarola-sache-300g-4028287/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2382",
@@ -2319,7 +3173,11 @@
    "preco_original": 2.49,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193592/7082525_1.jpg?v=638936271983300000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-fugini-300g-7082525/p"
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-fugini-300g-7082525/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4793625",
@@ -2329,7 +3187,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215404918/8676550_1.jpg?v=639177477502270000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-heinz-240-g-8676550/p"
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-heinz-240-g-8676550/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "338465134",
@@ -2339,7 +3201,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/208557016/3520005_1.png?v=639044463545030000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-pomodoro-tradicional-cica-sache-300g-3520005/p"
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-pomodoro-tradicional-cica-sache-300g-3520005/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4768226",
@@ -2349,7 +3215,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/24989537/5645298_1.jpg?v=637710417114330000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-encorpado-com-ervas-aromaticas-sacciali-sache-300-g-5645298/p"
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-encorpado-com-ervas-aromaticas-sacciali-sache-300-g-5645298/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4768228",
@@ -2359,7 +3229,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/21727683/5645310_1.jpg?v=637636130759030000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-sacciali-tradicional-300-g-5645310/p"
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-sacciali-tradicional-300-g-5645310/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "318831979",
@@ -2369,7 +3243,53 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/111834231/Molho-de-Tomate-Tradicional-Pomarola-Sache-460g.jpg?v=638189068276470000",
-   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-pomarola-sache-460g-3009793/p"
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-pomarola-sache-460g-3009793/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "10474",
+   "nome": "Extrato de Tomate Stella D'oro Extratod’Oro Sachê 140 g",
+   "marca": "Stella D'oro",
+   "preco": 1.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/39585578/5081521_1.jpg?v=637823966971470000",
+   "url": "https://mercado.carrefour.com.br/extrato-de-tomate-stella-doro-extratodoro-sache-140-g-5081521/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "20223973",
+   "nome": "Molho de Tomate Tradicional Salsaretti 300g",
+   "marca": "Salsaretti",
+   "preco": 2.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/54108642/molho-de-tomate-tradicional-salsaretti-300g-1.jpg?v=637889188261200000",
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-tradicional-salsaretti-300g-6664385/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "2411",
+   "nome": "Molho de Tomate Napoletana Cirio 420g",
+   "marca": "Cirio",
+   "preco": 19.29,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193613/9628720_1.jpg?v=637272430575030000",
+   "url": "https://mercado.carrefour.com.br/molho-de-tomate-napoletana-cirio-420g-9628720/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "14307267",
@@ -2379,7 +3299,11 @@
    "preco_original": 22.07,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218272692/6554717_2.jpg?v=639301072568130000",
-   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-original-toddy-pote-750g-6554717/p"
+   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-original-toddy-pote-750g-6554717/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9875",
@@ -2389,7 +3313,11 @@
    "preco_original": 8.25,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218277855/618209_2.jpg?v=639301680843300000",
-   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-original-toddy-pote-200g-618209/p"
+   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-original-toddy-pote-200g-618209/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "19649893",
@@ -2399,7 +3327,11 @@
    "preco_original": 11.98,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218272699/6668828_2.jpg?v=639301073188670000",
-   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-original-toddy-370g-6668828/p"
+   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-original-toddy-370g-6668828/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "19649892",
@@ -2409,7 +3341,11 @@
    "preco_original": 14.83,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218272706/6668836_2.jpg?v=639301073762770000",
-   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-original-toddy-480g-economica-6668836/p"
+   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-original-toddy-480g-economica-6668836/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5596",
@@ -2419,17 +3355,11 @@
    "preco_original": 20.02,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218277846/7786220_2.jpg?v=639301680164370000",
-   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-light-toddy-380g-7786220/p"
-  },
-  {
-   "id": "42729",
-   "nome": "Pack Bebida Láctea Instantânea Toddynho 200ml - 12 Unidades",
-   "marca": "Toddy",
-   "preco": 38.28,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/6000036/B2-12-149314_1.jpg?v=637332698454370000",
-   "url": "https://mercado.carrefour.com.br/pack-bebida-lactea-instantanea-toddynho-200ml-12-unidades-b2-12-149314/p"
+   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-light-toddy-380g-7786220/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9216916",
@@ -2439,17 +3369,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/193954685/achocolatado-em-po-nescau-550g-1.jpg?v=638882009465530000",
-   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-nescau-550g-6409717/p"
-  },
-  {
-   "id": "318260144",
-   "nome": "Café Solúvel Nescafé Gold Espresso Intensidade 6 Lata 100g",
-   "marca": "Nescafé",
-   "preco": 35.58,
-   "preco_original": null,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218308556/3054632_1.jpg?v=639304329035400000",
-   "url": "https://mercado.carrefour.com.br/cafe-soluvel-nescafe-gold-espresso-intensidade-6-lata-100g-3054632/p"
+   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-nescau-550g-6409717/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "331838879",
@@ -2459,7 +3383,25 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/192182839/7891000412855-Achocolatado_em_P_Nescau_Lata_350g-Achocolatado-Nescau--1-.jpg.jpg?v=638829116547570000",
-   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-nescau-350g-3533506/p"
+   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-nescau-350g-3533506/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "318260144",
+   "nome": "Café Solúvel Nescafé Gold Espresso Intensidade 6 Lata 100g",
+   "marca": "Nescafé",
+   "preco": 35.58,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/218308556/3054632_1.jpg?v=639304329035400000",
+   "url": "https://mercado.carrefour.com.br/cafe-soluvel-nescafe-gold-espresso-intensidade-6-lata-100g-3054632/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "337687385",
@@ -2469,7 +3411,25 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/213224834/3965910_1.jpg?v=639083277961630000",
-   "url": "https://mercado.carrefour.com.br/alimento-achocolatado-em-po-instantaneo-nescau-900g-3965910/p"
+   "url": "https://mercado.carrefour.com.br/alimento-achocolatado-em-po-instantaneo-nescau-900g-3965910/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "339743066",
+   "nome": "Achocolatado em Pó Nescau Protein 330G",
+   "marca": "Nestlé",
+   "preco": 39.92,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/212946716/7891000441312 -1-.jpg?v=639064166010200000",
+   "url": "https://mercado.carrefour.com.br/achocolatado-em-po-nescau-protein-330g-4141717/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7583005",
@@ -2479,17 +3439,11 @@
    "preco_original": 15.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/207960276/6301126 - OVOS PADRAO.png?v=639021235028170000",
-   "url": "https://mercado.carrefour.com.br/ovo-branco-pvc-extra-classe-asa-carrefour-bandeja-com-20-unidades-6301126/p"
-  },
-  {
-   "id": "8968144",
-   "nome": "Ovo Vermelho Grande Mantiqueira Happy Eggs com 20 Unidades",
-   "marca": "Mantiqueira",
-   "preco": 16.69,
-   "preco_original": 20.89,
-   "disponivel": true,
-   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63533046/ovo-vermelho-grande-mantiqueira-happy-eggs-com-20-unidades-1.jpg?v=637927062357530000",
-   "url": "https://mercado.carrefour.com.br/ovo-vermelho-grande-mantiqueira-happy-eggs-com-20-unidades-6403603/p"
+   "url": "https://mercado.carrefour.com.br/ovo-branco-pvc-extra-classe-asa-carrefour-bandeja-com-20-unidades-6301126/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9819",
@@ -2499,7 +3453,25 @@
    "preco_original": 14.69,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/201026166/ovos-vermelhos-carrefour-mercado-20-unidades--cartela-pvc--1.jpg?v=638926046430370000",
-   "url": "https://mercado.carrefour.com.br/ovos-vermelhos-carrefour-20-unidades-8453624/p"
+   "url": "https://mercado.carrefour.com.br/ovos-vermelhos-carrefour-20-unidades-8453624/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "8968144",
+   "nome": "Ovo Vermelho Grande Mantiqueira Happy Eggs com 20 Unidades",
+   "marca": "Mantiqueira",
+   "preco": 16.69,
+   "preco_original": 20.89,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63533046/ovo-vermelho-grande-mantiqueira-happy-eggs-com-20-unidades-1.jpg?v=637927062357530000",
+   "url": "https://mercado.carrefour.com.br/ovo-vermelho-grande-mantiqueira-happy-eggs-com-20-unidades-6403603/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9297143",
@@ -2509,7 +3481,11 @@
    "preco_original": 15.99,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/41575418/ovo-branco-gde-ac-planalto-ovos-c-20-1.jpg?v=637834068947130000",
-   "url": "https://mercado.carrefour.com.br/ovo-branco-grande-ac-planalto-ovos-bandeja-com-20-6206310/p"
+   "url": "https://mercado.carrefour.com.br/ovo-branco-grande-ac-planalto-ovos-bandeja-com-20-6206310/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8967993",
@@ -2519,7 +3495,11 @@
    "preco_original": 19.79,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/63533045/ovo-branco-grande-mantiqueira-happy-eggs-com-20-unidades-1.jpg?v=637927062357230000",
-   "url": "https://mercado.carrefour.com.br/ovo-branco-grande-mantiqueira-happy-eggs-com-20-unidades-6403565/p"
+   "url": "https://mercado.carrefour.com.br/ovo-branco-grande-mantiqueira-happy-eggs-com-20-unidades-6403565/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "23251482",
@@ -2529,7 +3509,11 @@
    "preco_original": 12.59,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/70129084/ovo-country-ito-c10-1.jpg?v=637965341141200000",
-   "url": "https://mercado.carrefour.com.br/ovos-caipira-ito-country-com-10-unidades-6172156/p"
+   "url": "https://mercado.carrefour.com.br/ovos-caipira-ito-country-com-10-unidades-6172156/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340442842",
@@ -2539,7 +3523,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216699559/3571033_1.jpg?v=639235403627400000",
-   "url": "https://mercado.carrefour.com.br/ovos-brancos-jumbo-graciana-estojo-com-10-unidades-3571033/p"
+   "url": "https://mercado.carrefour.com.br/ovos-brancos-jumbo-graciana-estojo-com-10-unidades-3571033/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "327255295",
@@ -2549,7 +3537,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/201008544/ovo-caipira-garantia-de-origem-20-unidades-1.jpg?v=638925979145270000",
-   "url": "https://mercado.carrefour.com.br/ovo-caipira-garantia-de-origem-20-unidades-4028040/p"
+   "url": "https://mercado.carrefour.com.br/ovo-caipira-garantia-de-origem-20-unidades-4028040/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "327254557",
@@ -2559,7 +3551,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206831675/6629407.png?v=638993468040000000",
-   "url": "https://mercado.carrefour.com.br/ovo-grande-vermelho-caipira-omega-3-com-20-unidades-6629407/p"
+   "url": "https://mercado.carrefour.com.br/ovo-grande-vermelho-caipira-omega-3-com-20-unidades-6629407/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340644716",
@@ -2569,7 +3565,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216699556/4284097_1.jpg?v=639235401308270000",
-   "url": "https://mercado.carrefour.com.br/ovos-brancos-extra-graciana-estojo-com-10-unidades-4284097/p"
+   "url": "https://mercado.carrefour.com.br/ovos-brancos-extra-graciana-estojo-com-10-unidades-4284097/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "332576633",
@@ -2579,7 +3579,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206946900/OVOS-BRANCOS.png?v=639021240170070000",
-   "url": "https://mercado.carrefour.com.br/ovo-branco-grande-shinoda-com-20-unidades-3515915/p"
+   "url": "https://mercado.carrefour.com.br/ovo-branco-grande-shinoda-com-20-unidades-3515915/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "340644717",
@@ -2589,7 +3593,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/216699557/4287843_1.jpg?v=639235402152070000",
-   "url": "https://mercado.carrefour.com.br/ovos-vermelhos-caipira-grandes-graciana-estojo-com-10-unidades-4287843/p"
+   "url": "https://mercado.carrefour.com.br/ovos-vermelhos-caipira-grandes-graciana-estojo-com-10-unidades-4287843/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9297127",
@@ -2599,7 +3607,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/42847901/ovo-vermelho-ac-planalto-ovos-com-20-unidades-1.jpg?v=637844156501800000",
-   "url": "https://mercado.carrefour.com.br/ovo-vermelho-ac-planalto-ovos-com-20-unidades-6206174/p"
+   "url": "https://mercado.carrefour.com.br/ovo-vermelho-ac-planalto-ovos-com-20-unidades-6206174/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "338113821",
@@ -2609,7 +3621,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206831544/3546942.jpg?v=638993456566900000",
-   "url": "https://mercado.carrefour.com.br/ovo-codorna-katayama-com-30-unidades-3546942/p"
+   "url": "https://mercado.carrefour.com.br/ovo-codorna-katayama-com-30-unidades-3546942/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7022766",
@@ -2619,7 +3635,571 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/131868478/ovo-vermelho-organico-carrefour-bio-com-10-unidades-1.jpg?v=638320298329070000",
-   "url": "https://mercado.carrefour.com.br/ovos-tipo-grande-vermelho-categoria-a-organico-carrefour-10-unidades-6177336/p"
+   "url": "https://mercado.carrefour.com.br/ovos-tipo-grande-vermelho-categoria-a-organico-carrefour-10-unidades-6177336/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "4739582",
+   "nome": "Banana Nanica Carrefour Aprox. 600g",
+   "marca": "Carrefour",
+   "preco": 3.77,
+   "preco_original": 4.73,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/208566221/211370_1.jpg?v=639045921095830000",
+   "url": "https://mercado.carrefour.com.br/banana-nanica-carrefour-kg-211370/p",
+   "quantidade": 0.599,
+   "unidade_medida": "kg",
+   "preco_unitario": 6.29,
+   "peso_variavel": true
+  },
+  {
+   "id": "4739577",
+   "nome": "Banana Prata Carrefour  600g",
+   "marca": "Carrefour",
+   "preco": 5.21,
+   "preco_original": 6.53,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/208566222/211427_1.jpg?v=639045921341000000",
+   "url": "https://mercado.carrefour.com.br/banana-prata-carrefour-600g-211427/p",
+   "quantidade": 0.6,
+   "unidade_medida": "kg",
+   "preco_unitario": 8.69,
+   "peso_variavel": true
+  },
+  {
+   "id": "8349383",
+   "nome": "Banana Terra Mercado Carrefour Aprox 600 g",
+   "marca": "Carrefour",
+   "preco": 6.59,
+   "preco_original": 7.79,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/69718356/banana-terra-mercado-carrefour-aprox-600-g-1.jpg?v=637961702200930000",
+   "url": "https://mercado.carrefour.com.br/banana-terra-mercado-carrefour-aprox-600-g-267791/p",
+   "quantidade": 0.6,
+   "unidade_medida": "kg",
+   "preco_unitario": 10.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "6588",
+   "nome": "Banana Prata Fischer Turma da Mônica 750g",
+   "marca": "Halls",
+   "preco": 8.69,
+   "preco_original": 10.89,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/197759/9773711_1.jpg?v=637272440389700000",
+   "url": "https://mercado.carrefour.com.br/banana-prata-fischer-turma-da-monica-750g-9773711/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "323508470",
+   "nome": "Banana Passa Benafrutti 200g",
+   "marca": "Benafrutti",
+   "preco": 15.19,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/135227584/banana-passa-benafrutti-200g-1.jpg?v=638373908532300000",
+   "url": "https://mercado.carrefour.com.br/banana-passa-benafrutti-200g-3227227/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "7694579",
+   "nome": "Pack Picolé Açaí Cobertura Chocolate Branco com Flocos de Banana Perfetto Purple Power Caixa 385 g 7 Unidades",
+   "marca": "Perfetto",
+   "preco": 32.58,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/25028468/6305741_1.jpg?v=637711085681500000",
+   "url": "https://mercado.carrefour.com.br/pack-picole-acai-cobertura-chocolate-branco-com-flocos-de-banana-perfetto-purple-power-caixa-385-g-7-unidades-6305741/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "322551992",
+   "nome": "Sorbet Açaí com Guaraná e Banana Maresia Pote 1l",
+   "marca": "Maresia",
+   "preco": 27.68,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/129296960/acai-maresia-banana-1l-1.jpg?v=638291885898130000",
+   "url": "https://mercado.carrefour.com.br/sorbet-acai-com-guarana-e-banana-maresia-pote-1l-3105954/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "318881408",
+   "nome": "Açaí com Polpa de Banana e Guaraná Frooty Pote 1,5L",
+   "marca": "Frooty",
+   "preco": 50.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/112085549/Acai-com-Polpa-de-Banana-e-Guarana-Frooty-Pote-15L.jpg?v=638191003420370000",
+   "url": "https://mercado.carrefour.com.br/acai-com-polpa-de-banana-e-guarana-frooty-pote-15l-3087514/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "15148",
+   "nome": "Mariola de Banana Guimarães 300g",
+   "marca": "Guimarães",
+   "preco": 14.19,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211473/8850836_1.jpg?v=637272513496570000",
+   "url": "https://mercado.carrefour.com.br/mariola-de-banana-guimaraes-300g-8850836/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "7032627",
+   "nome": "Sorbet Açaí e Banana Frooty 700 ml",
+   "marca": "Frooty",
+   "preco": 31.18,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/61575079/cr-acai-frooty-700ml-pt-banana-1.jpg?v=637913456675470000",
+   "url": "https://mercado.carrefour.com.br/sorbet-acai-e-banana-frooty-700-ml-6259499/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "318385789",
+   "nome": "Queijo Mussarela Fatiado Mandaká com 150 g",
+   "marca": "Mandaká",
+   "preco": 8.69,
+   "preco_original": 10.89,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/108266143/Queijo-Mussarela-Fatiado-Mandaka-com-150-g.jpg?v=638158919117200000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-fatiado-mandaka-com-150-g-6709206/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "6792",
+   "nome": "Queijo Mussarela Fatiado Président 150g",
+   "marca": "Président",
+   "preco": 10.59,
+   "preco_original": 13.19,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/173322095/queijo-mucarela-fatiado-president-150g-1.jpg?v=638622844313300000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-fatiado-president-150g-8613966/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "10707539",
+   "nome": "Queijo Mussarela Fatiado President 300g",
+   "marca": "Presidente",
+   "preco": 17.99,
+   "preco_original": 22.49,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/173316335/queijo-mussarela-fatiado-president-300g-1.jpg?v=638622812092000000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-fatiado-president-300g-6446310/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "4720659",
+   "nome": "Queijo Mussarela Light Verde Campo Aproximadamente 200 g",
+   "marca": "Verde Campo",
+   "preco": 20.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/189503330/171034_1.jpg.jpg?v=638793728391330000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-light-verde-campo-aproximadamente-200-g-171034/p",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": 104.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "4719605",
+   "nome": "Queijo Mussarela Importado Fatiado Aprox. 200g",
+   "marca": "Carrefour",
+   "preco": 12.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/22867100/149225_1.jpg?v=637648246301900000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-importado-fatiado-aprox-200g-149225/p",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": 64.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "4721321",
+   "nome": "Queijo Mussarela Carrefour Peça Aproximadamente 3,5 kg",
+   "marca": "Carrefour",
+   "preco": 157.11,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/36004675/qjo-mussarella-import-peca-kg-1.jpg?v=637807185772030000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-carrefour-peca-aproximadamente-3-5-kg-184020/p",
+   "quantidade": 3.5,
+   "unidade_medida": "kg",
+   "preco_unitario": 44.89,
+   "peso_variavel": true
+  },
+  {
+   "id": "4719607",
+   "nome": "Queijo Mussarela Importado Pedaço Carrefour Aprox. 400g",
+   "marca": "Carrefour",
+   "preco": 19.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/36003949/queijo-mussarela-importado-ped-kg-1.jpg?v=637807180968830000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-importado-pedaco-carrefour-aprox-400g-149241/p",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": 49.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "9477199",
+   "nome": "Queijo Mussarela Vegano de Castanha de Caju Vida Veg 300g",
+   "marca": "Vida Veg",
+   "preco": 36.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/179182397/queijo-mussarela-vegano-de-castanha-de-caju-vida-veg-300g-1.jpg?v=638672045461970000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-vegano-de-castanha-de-caju-vida-veg-300g-585083w-5850835/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "340451766",
+   "nome": "Queijo Mussarela Fatiado Président 500g Embalagem Supereconômica",
+   "marca": "Président",
+   "preco": 34.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215792150/4348664_1.jpg?v=639190205049930000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-fatiado-president-500g-embalagem-supereconomica-4348664/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "340451769",
+   "nome": "Queijo Mussarela Fatiado Zero Lactose para Dietas com Restrição de Lactose Président 260g",
+   "marca": "Président",
+   "preco": 26.59,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215792153/4397150_1.jpg?v=639190206411100000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-fatiado-zero-lactose-para-dietas-com-restricao-de-lactose-president-260g-4397150/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "6423",
+   "nome": "Queijo Mussarela Tirolez Aprox. 380g",
+   "marca": "Tirolez",
+   "preco": 41.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/215788406/34444_1.jpg?v=639189553859000000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-tirolez-aprox-380g-34444/p",
+   "quantidade": 0.38,
+   "unidade_medida": "kg",
+   "preco_unitario": 109.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "7867464",
+   "nome": "Queijo Mussarela Fatiada Mandaká 400 g",
+   "marca": "Mandaká",
+   "preco": 26.89,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/45461113/queijo-mussarela-fatiado-mandaka-400g-1.jpg?v=637853966636100000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-fatiada-mandaka-400-g-6344160/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "14145241",
+   "nome": "Queijo Mussarela Vegano de Castanha de Caju Fatiado Vida Veg 150g",
+   "marca": "Vidaveg",
+   "preco": 21.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/189990938/6541186_1.jpg.jpg?v=638798908091630000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-vegano-de-castanha-de-caju-fatiado-vida-veg-150g-6541186/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "340069726",
+   "nome": "Queijo Mussarela Fat Interfolh Crf Classic 400g",
+   "marca": "Carrefour Classic",
+   "preco": 29.39,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/214184669/3647781_1.jpg?v=639125650322600000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-fat-interfolh-crf-classic-400g-3647781/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "15489",
+   "nome": "Queijo Mussarela de Búfala Bolotinha Bom Destino 160g",
+   "marca": "Bom Destino",
+   "preco": 26.19,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/14283559/queijo-mussarela-de-bufala-bolotinha-bom-destino-160g-1.jpg?v=637503912234100000",
+   "url": "https://mercado.carrefour.com.br/queijo-mussarela-de-bufala-bolotinha-bom-destino-160g-9696580/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "4757861",
+   "nome": "Carne Moída Swift 500g",
+   "marca": "Swift",
+   "preco": 23.69,
+   "preco_original": 27.9,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206545397/5286042_1.jpg?v=638984627947830000",
+   "url": "https://mercado.carrefour.com.br/carne-moida-swift-500g-5286042/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "4757779",
+   "nome": "Carne Moída de Patinho Swift 500g",
+   "marca": "Swift",
+   "preco": 25.39,
+   "preco_original": 29.9,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206545383/5282284_1.jpg?v=638984627864600000",
+   "url": "https://mercado.carrefour.com.br/carne-moida-de-patinho-swift-500g-5282284/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "4757797",
+   "nome": "Carne Moída Swift Light 500g",
+   "marca": "Swift",
+   "preco": 26.59,
+   "preco_original": 31.3,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206545390/5282462_1.jpg?v=638984627903570000",
+   "url": "https://mercado.carrefour.com.br/carne-moida-swift-light-500g-5282462/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "19027",
+   "nome": "Carne Moída Resfriada de Dianteiro Do Chef 500g",
+   "marca": "do Chef",
+   "preco": 23.09,
+   "preco_original": 27.19,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/205247/191086_1.jpg?v=639162590059800000",
+   "url": "https://mercado.carrefour.com.br/carne-moida-resfriada-de-dianteiro-do-chef-500g-5813140/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "8149",
+   "nome": "Carne Moída Congelada Friboi 500g",
+   "marca": "Friboi",
+   "preco": 20.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/200417/9421769_1.jpg?v=639159132778300000",
+   "url": "https://mercado.carrefour.com.br/carne-moida-congelada-friboi-500g-9421769/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "4757778",
+   "nome": "Carne Moída de Paleta Swift 500g",
+   "marca": "Swift",
+   "preco": 25.69,
+   "preco_original": 30.2,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206545382/5282268_1.jpg?v=638984627858930000",
+   "url": "https://mercado.carrefour.com.br/carne-moida-de-paleta-swift-500g-5282268/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "6235",
+   "nome": "Costela Suína Congelada Perdigão Na Brasa Aproximadamente 900g",
+   "marca": "Perdigão",
+   "preco": 22.49,
+   "preco_original": 26.45,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/56485936/22187_1.jpg?v=637895142612970000",
+   "url": "https://mercado.carrefour.com.br/costela-suina-congelada-perdigao-na-brasa-aproximadamente-900g-22187/p",
+   "quantidade": 0.9,
+   "unidade_medida": "kg",
+   "preco_unitario": 24.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "7000701",
+   "nome": "Bisteca Suína Congelada Fatiada Aprox. 1Kg",
+   "marca": "Carrefour",
+   "preco": 16.09,
+   "preco_original": 18.89,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/201609936/159956.jpg?v=638935653986400000",
+   "url": "https://mercado.carrefour.com.br/bisteca-suina-congelada-fatiada-aprox-1kg-159956/p",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 16.09,
+   "peso_variavel": true
+  },
+  {
+   "id": "4789957",
+   "nome": "Chester Congelado Perdigão Aproximadamente 3,6 Kg",
+   "marca": "Perdigão",
+   "preco": 118.72,
+   "preco_original": 129.52,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/181399193/chester-congelado-perdigao-aproximadamente-36-kg-1.jpg?v=638694603707600000",
+   "url": "https://mercado.carrefour.com.br/chester-congelado-perdigao-aproximadamente-36-kg-80233/p",
+   "quantidade": 3.6,
+   "unidade_medida": "kg",
+   "preco_unitario": 32.98,
+   "peso_variavel": true
+  },
+  {
+   "id": "7352154",
+   "nome": "Cubos De Costela Swift 500g",
+   "marca": "Swift",
+   "preco": 21.99,
+   "preco_original": 25.9,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206545456/5722209_1.jpg?v=638984628299400000",
+   "url": "https://mercado.carrefour.com.br/cubos-de-costela-swift-500g-5722209/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "7352156",
+   "nome": "Cubos De Músculo Swift 500g",
+   "marca": "Swift",
+   "preco": 21.19,
+   "preco_original": 24.9,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206545446/5712947_1.jpg?v=638984628241670000",
+   "url": "https://mercado.carrefour.com.br/cubos-de-musculo-swift-500g-5712947/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "15168",
+   "nome": "Costela Barbecue Seara Gourmet 1kg",
+   "marca": "Seara",
+   "preco": 62.49,
+   "preco_original": 73.49,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/194067614/costela-barbecue-seara-gourmet-1kg-1.jpg?v=638887998004100000",
+   "url": "https://mercado.carrefour.com.br/costela-barbecue-seara-gourmet-1kg-8703078/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "7029107",
+   "nome": "Almôndega Swift 500g",
+   "marca": "Swift",
+   "preco": 16.89,
+   "preco_original": 19.9,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/206545479/5790530_1.jpg?v=638984628442830000",
+   "url": "https://mercado.carrefour.com.br/almondega-swift-500g-5790530/p",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "7836759",
+   "nome": "Contra Filé Bovino Porcionado Herdford Aproximadamente 1500g",
+   "marca": "Carrefour",
+   "preco": 149.98,
+   "preco_original": 187.48,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/68521363/contra-file-porcionado-hereford-kg-1.jpg?v=637948001374400000",
+   "url": "https://mercado.carrefour.com.br/contra-file-bovino-porcionado-herdford-aproximadamente-1500g-262331/p",
+   "quantidade": 1.5,
+   "unidade_medida": "kg",
+   "preco_unitario": 99.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "17400211",
+   "nome": "Copa Suína Fatiada Carrefour Aproximadamente 600 g",
+   "marca": "Carrefour",
+   "preco": 11.51,
+   "preco_original": 14.39,
+   "disponivel": true,
+   "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/37664873/copa-lombo-fatiado-kg-1.jpg?v=637814107067670000",
+   "url": "https://mercado.carrefour.com.br/copa-suina-fatiada-carrefour-aproximadamente-600-g-14400/p",
+   "quantidade": 0.6,
+   "unidade_medida": "kg",
+   "preco_unitario": 19.19,
+   "peso_variavel": true
   }
  ]
 }

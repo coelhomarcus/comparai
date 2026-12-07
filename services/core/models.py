@@ -19,7 +19,17 @@ class Produto(BaseModel):
     )
     disponivel: bool = True
     imagem: str | None = None
-    url: str | None = None
+    url: str | None = Field(default=None, description="Página do produto no site do supermercado")
+    quantidade: float | None = Field(
+        default=None, description="Quanto o preço compra, em kg ou L, quando a API informa (ex.: 0.5)"
+    )
+    unidade_medida: Literal["kg", "L"] | None = Field(default=None, description="Unidade de `quantidade`")
+    preco_unitario: float | None = Field(
+        default=None, description="Preço por kg ou L informado pela API (produtos vendidos a granel)"
+    )
+    peso_variavel: bool = Field(
+        default=False, description="Vendido por peso: o valor final depende do que for pesado"
+    )
 
 
 Origem = Literal["ao_vivo", "cache", "snapshot"]

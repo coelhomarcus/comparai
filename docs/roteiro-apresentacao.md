@@ -2,23 +2,29 @@
 
 Cobre todos os itens obrigatórios da seção 12 do enunciado. Tempo estimado: 10–12 min.
 
+O sistema tem duas interfaces: o **site do cliente** (o que o comprador vê) e o **painel de controle** (onde ligamos as falhas e acompanhamos timeout, retry e circuit breaker). Na apresentação as duas ficam lado a lado: as ações de busca acontecem no site do cliente, e as falhas são ligadas e observadas no painel.
+
 ## Antes de começar
 
 1. Terminal 1: `.venv/bin/python start.py` (sem internet na sala: `start.py --fonte snapshot`).
-2. Navegador em **http://127.0.0.1:8080**, tela inteira.
+2. Duas janelas do navegador lado a lado:
+   - esquerda: **site do cliente** em http://127.0.0.1:8080;
+   - direita: **painel de controle** em http://127.0.0.1:8081.
 3. Terminal 2 aberto na raiz do projeto, para mostrar processos e logs.
-4. Fazer uma busca de aquecimento (`arroz`) para os serviços guardarem a resposta da API real.
+4. No painel, clicar em **Normalizar tudo** e em **Limpar** no registro de chamadas.
+5. Fazer uma busca de aquecimento (`arroz`) no site do cliente, para os serviços guardarem a resposta da API real.
 
-## 1. Interface e arquitetura (itens 5, 6 e 7)
+## 1. Interfaces e arquitetura (itens 5, 6 e 7)
 
-- Mostrar a interface: busca, as quatro caixas, o registro de chamadas.
-- Terminal 2 — provar que são processos independentes, cada um na sua porta:
+- Site do cliente: busca, faixa com os quatro supermercados (filtro), melhor oferta e vitrine de produtos. Não há nenhum controle de falha aqui: o cliente só pesquisa e compara.
+- Painel: as quatro caixas (uma por serviço), "Última busca", "Parâmetros em uso" e o registro de chamadas.
+- Terminal 2: provar que são processos independentes, cada um na sua porta:
 
   ```bash
-  lsof -nP -iTCP:5001-5004 -iTCP:8000 -iTCP:8080 -sTCP:LISTEN
+  lsof -nP -iTCP:5001-5004 -iTCP:8000 -iTCP:8080-8081 -sTCP:LISTEN
   ```
 
-- Abrir **http://127.0.0.1:8000/docs** (contrato REST do backend) e **http://127.0.0.1:5002/docs** (contrato de um serviço).
+- Abrir **http://127.0.0.1:8000/docs**: a API do cliente (`/api/busca`, `/api/mercados`) separada da administrativa (`/api/admin/...`). Abrir também **http://127.0.0.1:5002/docs** (contrato de um serviço).
 - Chamar um serviço direto para mostrar a resposta JSON:
 
   ```bash
@@ -27,51 +33,52 @@ Cobre todos os itens obrigatórios da seção 12 do enunciado. Tempo estimado: 1
 
 ## 2. Consulta com todos os serviços (item 8)
 
-- Buscar `arroz 5kg`. Mostrar: 4 caixas verdes, barras de tempo, melhor oferta, preço por kg.
-- Trocar para **Menor preço por kg/L**.
-- No registro: uma tentativa por mercado, todas com sucesso; a busca levou o tempo do mais lento (consulta paralela).
+- Cliente: buscar `arroz 5kg`. Mostrar a melhor oferta, a lista por preço e o preço por kg; trocar para **Menor preço por kg/L**.
+- Painel: as 4 luzes verdes; em "Última busca", as barras de tempo de cada serviço. No registro, uma tentativa por mercado, todas com sucesso: a busca levou o tempo do mais lento (consulta paralela).
 
 ## 3. Latência artificial (item 9)
 
-- Carrefour → **Simular falha** → Atraso **2 s** (soltar o controle). Buscar `café 500g`.
-  A busca leva ~2 s: o tempo do mais lento. Os outros continuam rápidos (barras).
-- Subir o atraso para **7 s**. Buscar de novo: a busca termina em **5 s** (traço do limite) e o Carrefour aparece como "não respondeu a tempo"; os outros três aparecem normalmente.
-- Voltar o Carrefour para **Normal**.
+- Painel: no Carrefour, arrastar o **Atraso** para **2 s**. Cliente: buscar `café 500g`.
+  A busca leva ~2 s, o tempo do mais lento. No painel, a barra do Carrefour é a mais longa; os outros continuam rápidos.
+- Painel: subir o atraso para **7 s**. Cliente: buscar de novo. A busca termina em **5 s** e o cliente vê o aviso "Mostrando preços de 3 de 4 supermercados", com o motivo "O Carrefour demorou demais para responder". No painel, a barra do Carrefour para no traço do timeout e o registro mostra "timeout".
+- Painel: Carrefour → **Normal**.
 
 ## 4. Interrupção de um serviço e resultados parciais (itens 10 e 11)
 
-- Terminal 1: não dá para matar só um processo pelo `start.py`; use o Terminal 2:
+- Terminal 2: encerrar o processo do Pão de Açúcar (o `start.py` não mata um só):
 
   ```bash
   pkill -f "services.paodeacucar"
   ```
 
-  (ou, se os serviços foram abertos em terminais separados, Ctrl+C no do Pão de Açúcar).
-- A caixa do Pão de Açúcar fica cinza: "Processo fora do ar".
-- Buscar `leite`: aviso amarelo "Resultado parcial: 3 de 4 mercados responderam — Pão de Açúcar fora do ar depois de 3 tentativas". No registro: tentativa 1, nova tentativa, tentativa 2, nova tentativa, tentativa 3.
-- Buscar `arroz` (já pesquisado antes): o Pão de Açúcar aparece com o selo "preço salvo" — o backend usou o último resultado bom.
+- Painel: a caixa do Pão de Açúcar fica cinza, "Processo fora do ar".
+- Cliente: buscar `leite`. Na faixa de supermercados, o Pão de Açúcar mostra "não respondeu" e o aviso diz "Mostrando preços de 3 de 4 supermercados", com o motivo "O Pão de Açúcar está fora do ar". Os produtos dos outros três continuam na lista.
+- Painel, registro: tentativa 1, nova tentativa, tentativa 2, nova tentativa, tentativa 3 (conexão recusada).
+- Cliente: buscar `arroz` (já pesquisado antes). O Pão de Açúcar aparece com o selo "preço salvo": o backend usou o último resultado bom (fallback).
 
 ## 5. Circuit breaker (item 12)
 
-- Continuar buscando `leite` mais duas vezes. Na 3ª falha seguida, a luz do Pão de Açúcar fica **vermelha piscando**: "Bloqueado pelo disjuntor — novo teste em 15 s".
-- Buscar de novo: o Pão de Açúcar aparece como "bloqueado" com 0 ms. No registro: "chamada bloqueada (circuito aberto)" — o backend nem tentou a rede.
-- Esperar o contador. Buscar: o circuito vai para **meio-aberto**, a chamada de teste falha (o processo ainda está fora) e o circuito **reabre** (registro: "circuito meio-aberto → aberto: chamada de teste falhou").
+- Cliente: buscar `leite` mais duas vezes. Painel: na 3ª falha seguida a luz do Pão de Açúcar fica **vermelha piscando**, "Circuito aberto: chamadas bloqueadas", com o "teste de recuperação em 15 s".
+- Cliente: buscar de novo. A resposta chega na hora; no painel, "Bloqueadas" sobe para 1 e o registro mostra "chamada bloqueada (circuito aberto)": o backend nem tentou a rede.
+- Esperar o contador do painel zerar. Cliente: buscar. O circuito vai para **meio-aberto**, a chamada de teste falha (o processo ainda está fora) e o circuito **reabre** (registro: "circuito meio-aberto → aberto").
 
-Alternativa sem matar processo: Mateus → **Fora do ar** e buscar 3 vezes.
+Alternativa sem matar processo: no painel, Mateus → **Fora do ar**, e buscar 3 vezes no cliente.
 
 ## 6. Recuperação (item 13)
 
-- Subir o serviço de novo, em outro terminal:
+- Terminal 2: subir o serviço de novo:
 
   ```bash
   .venv/bin/python -m services.paodeacucar
   ```
 
-- A caixa volta para "Respondendo", mas o circuito ainda está aberto. Quando o contador zerar, buscar: a chamada de teste passa, o circuito **fecha** (registro: "meio-aberto → fechado: chamada de teste respondeu") e os 4 mercados voltam — sem reiniciar o backend.
-- Mostrar também a recuperação automática: Mateus → marcar **Voltar ao normal após 20 s** → **Fora do ar**. A caixa mostra "volta em N s"; depois disso ele responde sozinho.
+- Painel: a caixa sai do cinza, mas o circuito continua aberto. Quando o contador zerar, buscar no cliente: a chamada de teste passa, o circuito **fecha** (registro: "meio-aberto → fechado") e o cliente volta a ver os 4 mercados, sem reiniciar o backend.
+- Recuperação automática: no painel, Mateus → marcar **Voltar ao normal após 20 s** → **Fora do ar**. A caixa mostra "volta em N s"; depois disso o Mateus responde sozinho.
+- No fim, **Normalizar tudo**.
 
 ## 7. Registro de falhas e experimentos
 
+- Painel: filtrar o registro por um serviço; mostrar as métricas da caixa (sucesso %, tempo médio, p95, novas tentativas, bloqueadas).
 - Terminal 2:
 
   ```bash

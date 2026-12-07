@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24.5 22">
+  <!-- acento do "í" do logotipo: uma etiqueta de preço; usado como máscara no CSS -->
+  <path fill="#000" fill-rule="evenodd" transform="translate(0 20.5) rotate(-36)"
+        d="M0 0 L7 -7 H22 a3 3 0 0 1 3 3 V4 a3 3 0 0 1 -3 3 H7 Z M7.6 0 a2.5 2.5 0 1 0 0.01 0 Z"/>
+</svg>

@@ -50,13 +50,23 @@ class AtacadaoAdapter(MarketAdapter):
             return None
         lista = self._preco(varejo.get("listPrice"))
         imagens = node.get("image") or []
+        extra: dict = {}
+        if node.get("measurementUnit") == "kg":
+            # Vendido por peso: o preço da API é por kg e unitMultiplier é o peso
+            # aproximado de uma unidade (ex.: banana, 1 un ≈ 0,15 kg). O site mostra
+            # "R$ 6,98/kg" e "R$ 1,05 – 1un / Aprox. 150g".
+            peso = float(node.get("unitMultiplier") or 1)
+            extra = {"quantidade": peso, "unidade_medida": "kg", "preco_unitario": preco, "peso_variavel": True}
+            preco = round(preco * peso, 2)
+            lista = round(lista * peso, 2) if lista else None
         return Produto(
             id=str(node.get("id") or node.get("sku")),
             nome=node["name"],
             marca=(node.get("brand") or {}).get("brandName"),
             preco=preco,
             preco_original=lista if lista and lista > preco else None,
-            disponivel=True,
+            disponivel=True,  # a busca só devolve produtos com oferta ativa
             imagem=imagens[0]["url"] if imagens else None,
             url=f"https://www.atacadao.com.br/{node['slug']}/p" if node.get("slug") else None,
+            **extra,
         )

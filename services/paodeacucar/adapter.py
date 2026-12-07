@@ -53,4 +53,6 @@ class PaoDeAcucarAdapter(MarketAdapter):
             disponivel=bool(item.get("stock", True)),
             imagem=imagem,
             url=item.get("urlDetails"),
+            # "Peso variável" no site: o preço é do pacote aproximado do nome (ex.: 800g).
+            peso_variavel=bool(item.get("variableWeight")),
         )

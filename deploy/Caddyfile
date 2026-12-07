@@ -1,0 +1,37 @@
+# Proxy do Comparaí: um domínio só para o usuário, com HTTPS automático.
+# Com DOMINIO=comparai.seudominio.com o Caddy pede o certificado sozinho;
+# com DOMINIO=:80 (teste local) atende em HTTP sem certificado.
+
+{$DOMINIO} {
+	encode gzip
+
+	# Painel de controle e API administrativa: só com usuário e senha
+	# (/api/admin direto continua disponível para curl, também com senha).
+	@restrito path /painel /painel/* /api/admin /api/admin/*
+	basic_auth @restrito {
+		{$PAINEL_USUARIO} {$PAINEL_SENHA_HASH}
+	}
+
+	redir /painel /painel/
+
+	# O painel chama o backend por /painel/api/..., dentro da área com senha: assim o
+	# navegador já manda a senha junto (o mesmo backend, sem o prefixo /painel).
+	handle /painel/api/* {
+		uri strip_prefix /painel
+		reverse_proxy comparai-backend:8000
+	}
+
+	handle_path /painel/* {
+		reverse_proxy comparai-painel:8081
+	}
+
+	@backend path /api/* /docs /docs/* /openapi.json
+	handle @backend {
+		reverse_proxy comparai-backend:8000
+	}
+
+	# Todo o resto é o site do cliente (inclusive /comum/, usado pelas duas interfaces).
+	handle {
+		reverse_proxy comparai-cliente:8080
+	}
+}

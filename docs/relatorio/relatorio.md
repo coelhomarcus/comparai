@@ -1,4 +1,4 @@
-# Market Sync: aplicação Web distribuída com integração de serviços e tolerância a falhas
+# Comparaí: aplicação Web distribuída com integração de serviços e tolerância a falhas
 
 **Universidade Federal do Sul e Sudeste do Pará – UNIFESSPA**
 Faculdade de Sistemas de Informação – Sistemas Distribuídos – Trabalho 2 (2026)
@@ -21,13 +21,13 @@ Os detalhes de projeto estão em documentos separados, referenciados ao longo do
 ## 2. Arquitetura
 
 ```
- Frontend (:8080)  ──REST/JSON──▶  Backend (:8000)  ──REST/JSON──▶  Serviço Atacadão (:5001)     ──HTTPS──▶ atacadao.com.br (GraphQL)
+ Cliente (:8080)   ──REST/JSON──▶  Backend (:8000)  ──REST/JSON──▶  Serviço Atacadão (:5001)     ──HTTPS──▶ atacadao.com.br (GraphQL)
  HTML + JS                         FastAPI assíncrono               Serviço Carrefour (:5002)    ──HTTPS──▶ mercado.carrefour.com.br (turbo-stream)
-                                   timeout, retry,                  Serviço Mateus (:5003)       ──HTTPS──▶ app.mateusmais.com.br (busca de catálogo)
-                                   circuit breaker, fallback        Serviço Pão de Açúcar (:5004)──HTTPS──▶ api.vendas.gpa.digital (REST)
+ Painel (:8081)    ──REST/JSON──▶  timeout, retry,                  Serviço Mateus (:5003)       ──HTTPS──▶ app.mateusmais.com.br (busca de catálogo)
+ HTML + JS         (/api/admin)    circuit breaker, fallback        Serviço Pão de Açúcar (:5004)──HTTPS──▶ api.vendas.gpa.digital (REST)
 ```
 
-São **seis processos independentes**: o frontend (servidor estático), o backend e um processo por supermercado. Cada serviço:
+São **sete processos independentes**: o site do cliente e o painel de controle (servidores estáticos), o backend e um processo por supermercado. O site do cliente usa apenas a API pública (`/api/busca`, `/api/mercados`); o painel, usado para testar e demonstrar, usa a API administrativa (`/api/admin/...`) para simular falhas e acompanhar circuitos e o registro de chamadas. Cada serviço:
 
 - expõe a mesma interface REST (`GET /api/produtos?nome=arroz`), no formato sugerido pelo enunciado (`servico`, `produtos`, `preco`, `status`);
 - traduz a busca para o formato da API real do seu supermercado (GraphQL, turbo-stream do Remix, consulta de índice, REST) por meio de um *adapter*;
@@ -58,7 +58,7 @@ Detalhes e diagramas: [tolerancia-a-falhas.md](../tolerancia-a-falhas.md).
 ## 5. Metodologia dos experimentos
 
 - **Ambiente:** Apple M1 (8 núcleos, 8 GB), macOS 26.6, Python 3.12.16; todos os processos na mesma máquina, comunicando por `127.0.0.1`.
-- **Execução:** `python -m experiments` sobe os 4 serviços e o backend como processos separados, aplica as falhas pela própria API REST (`PUT /api/servicos/{id}/falhas`), encerra e reinicia processos quando o experimento pede, e grava os dados brutos em CSV (`docs/relatorio/dados/`). As tabelas e os gráficos abaixo são gerados a partir desses CSV.
+- **Execução:** `python -m experiments` sobe os 4 serviços e o backend como processos separados, aplica as falhas pela própria API REST (`PUT /api/admin/servicos/{id}/falhas`), encerra e reinicia processos quando o experimento pede, e grava os dados brutos em CSV (`docs/relatorio/dados/`). As tabelas e os gráficos abaixo são gerados a partir desses CSV.
 - **Dados:** os serviços consultaram as APIs reais (modo `auto`). Para não sobrecarregar os sites reais e para isolar o efeito estudado, os experimentos 2 a 6 aquecem o cache dos serviços antes de medir: a única latência variável passa a ser a artificial. O experimento 1 mede as duas situações.
 - **Termos buscados:** arroz, feijão, café, leite, açúcar, macarrão, óleo de soja, biscoito, manteiga, sal.
 - Durante a execução o backend registrou 7.090 tentativas de chamada em `logs/eventos.jsonl`.
@@ -122,7 +122,7 @@ Oito buscas em cada fase: normal; processo do Pão de Açúcar encerrado; proces
 
 ![Experimento 3: produtos devolvidos por busca](figuras/fig-exp3-indisponivel.png)
 
-**Análise.** Em todas as 24 buscas com o Pão de Açúcar fora do ar, **os outros três serviços responderam normalmente** (72/72 chamadas com sucesso) e o usuário recebeu ~30 produtos em vez de ~39 — resultado parcial, com o aviso de qual mercado falhou e por quê. As duas formas de indisponibilidade foram identificadas corretamente: conexão recusada (processo encerrado) e HTTP 503 (processo no ar, mas sem atender) resultam em `indisponivel` após 3 tentativas. Cada uma dessas buscas levou ~650 ms (663 ms e 630 ms em média), que é o custo das duas esperas do retry (0,2 s + 0,4 s). A partir da 4ª busca o circuito abriu e as buscas voltaram a levar ~5 ms, porque o backend deixou de chamar o serviço. Com o fallback ligado, o backend completou a resposta com o último resultado bom do Pão de Açúcar: as 8 buscas tiveram ~39 produtos, como no funcionamento normal, marcados no frontend como "preço salvo". Todas as falhas ficaram no registro: 9 tentativas com erro (3 buscas × 3 tentativas) e 5 chamadas bloqueadas pelo circuito por fase.
+**Análise.** Em todas as 24 buscas com o Pão de Açúcar fora do ar, **os outros três serviços responderam normalmente** (72/72 chamadas com sucesso) e o usuário recebeu ~30 produtos em vez de ~39 — resultado parcial, com o aviso de qual mercado falhou e por quê. As duas formas de indisponibilidade foram identificadas corretamente: conexão recusada (processo encerrado) e HTTP 503 (processo no ar, mas sem atender) resultam em `indisponivel` após 3 tentativas. Cada uma dessas buscas levou ~650 ms (663 ms e 630 ms em média), que é o custo das duas esperas do retry (0,2 s + 0,4 s). A partir da 4ª busca o circuito abriu e as buscas voltaram a levar ~5 ms, porque o backend deixou de chamar o serviço. Com o fallback ligado, o backend completou a resposta com o último resultado bom do Pão de Açúcar: as 8 buscas tiveram ~39 produtos, como no funcionamento normal, marcados no site do cliente como "preço salvo". Todas as falhas ficaram no registro: 9 tentativas com erro (3 buscas × 3 tentativas) e 5 chamadas bloqueadas pelo circuito por fase.
 
 ### Experimento 4 – Falhas recorrentes e Circuit Breaker
 
@@ -207,7 +207,7 @@ Uma busca por segundo durante 45 s. O processo do Atacadão foi encerrado em t =
 - **Retry** resolve falhas passageiras (um serviço reiniciando, uma conexão derrubada), mas tem custo: ~0,6 s por busca enquanto o serviço está realmente fora (experimento 3). Por isso ele é restrito a erros transitórios, nunca repete timeouts, tem limite de 3 tentativas e de prazo total, e usa jitter para não sincronizar vários clientes.
 - **Circuit breaker** complementa o retry: quando a falha deixa de ser passageira, ele para de gastar tempo do usuário e requisições do serviço doente (de 60 para 10 requisições no experimento 4) e testa a recuperação sozinho (experimentos 4 e 6). O preço é uma janela em que o serviço já voltou mas ainda não é consultado (até 15 s).
 - **Resultado parcial e fallback** garantem que a falha de um serviço reduz a qualidade da resposta, e não a disponibilidade da aplicação: em todos os experimentos o usuário recebeu os produtos dos serviços que responderam, e com o fallback chegou a receber o resultado completo (com preços salvos, sinalizados).
-- **Registro de eventos** foi o que tornou os experimentos analisáveis: cada tentativa, espera, transição de circuito e fallback ficou registrada com horário, tempo e motivo, e o painel do frontend mostra a mesma informação ao vivo durante a demonstração.
+- **Registro de eventos** foi o que tornou os experimentos analisáveis: cada tentativa, espera, transição de circuito e fallback ficou registrada com horário, tempo e motivo, e o painel de controle mostra a mesma informação ao vivo durante a demonstração.
 
 ## 8. Conclusões
 

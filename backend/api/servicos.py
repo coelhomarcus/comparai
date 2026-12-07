@@ -1,4 +1,5 @@
-"""Situação dos serviços, circuit breakers e controle das falhas simuladas."""
+"""API administrativa (painel de controle): situação dos serviços, circuit
+breakers e controle das falhas simuladas. O site do cliente não usa estas rotas."""
 
 from __future__ import annotations
 
@@ -8,7 +9,7 @@ from typing import Any
 import httpx
 from fastapi import APIRouter, Body, HTTPException, Request
 
-router = APIRouter(prefix="/api/servicos", tags=["serviços"])
+router = APIRouter(prefix="/api/admin/servicos", tags=["painel: serviços"])
 
 TIMEOUT_ADMIN = httpx.Timeout(1.0)
 
@@ -45,6 +46,24 @@ async def _situacao(cliente, http: httpx.AsyncClient) -> dict[str, Any]:
 async def listar(request: Request) -> list[dict[str, Any]]:
     http = request.app.state.http
     return await asyncio.gather(*(_situacao(c, http) for c in request.app.state.clientes.values()))
+
+
+@router.post("/normalizar")
+async def normalizar_todos(request: Request) -> dict:
+    """Remove as falhas simuladas de todos os serviços e fecha todos os circuitos."""
+    http = request.app.state.http
+
+    async def um(cliente) -> tuple[str, str]:
+        cliente.breaker.resetar()
+        try:
+            await http.delete(f"{cliente.url}/admin/falhas", timeout=TIMEOUT_ADMIN)
+            return cliente.info.id, "normal"
+        except httpx.HTTPError:
+            return cliente.info.id, "fora_do_ar"
+
+    resultado = dict(await asyncio.gather(*(um(c) for c in request.app.state.clientes.values())))
+    request.app.state.eventos.registrar("simulacao", None, acao="NORMALIZAR", config=resultado)
+    return resultado
 
 
 @router.get("/{servico_id}")

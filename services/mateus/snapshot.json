@@ -9,7 +9,11 @@
    "preco_original": 5.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7893500020301.png?tr=w-200&v=20261120112426",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/2b909ed0-2bcf-474c-8a79-9db50a355bb1",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ea93a2c8-f65c-46a7-a6cd-68f199ee3a9f",
@@ -19,7 +23,11 @@
    "preco_original": 6.15,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896038321056.png?tr=w-200&v=20261125133425",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ea93a2c8-f65c-46a7-a6cd-68f199ee3a9f",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9720756f-c924-4d14-a92d-04e5b5017ec3",
@@ -29,7 +37,11 @@
    "preco_original": 6.15,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896038306053.png?tr=w-200&v=20261030204748",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/9720756f-c924-4d14-a92d-04e5b5017ec3",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "90335752-703f-4a25-a98f-5d3d0a3d505b",
@@ -39,7 +51,11 @@
    "preco_original": 7.59,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7893500020110.png?tr=w-200&v=20261113111404",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/90335752-703f-4a25-a98f-5d3d0a3d505b",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "642307cd-c922-4f38-bcb0-3e13c07b1c81",
@@ -49,7 +65,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896006711155.png?tr=w-200&v=20261127040056",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/642307cd-c922-4f38-bcb0-3e13c07b1c81",
+   "quantidade": 5.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "685caadd-b324-496f-87f8-d1a89e9f4e25",
@@ -59,7 +79,11 @@
    "preco_original": 5.75,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896006711117.png?tr=w-200&v=20261130155912",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/685caadd-b324-496f-87f8-d1a89e9f4e25",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9d3a62a3-1151-41ee-b5e6-3e00dd0c13c2",
@@ -69,7 +93,11 @@
    "preco_original": 24.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899676510981.png?tr=w-200&v=20261127192059",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/9d3a62a3-1151-41ee-b5e6-3e00dd0c13c2",
+   "quantidade": 5.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8a0eb7ef-13c0-41a6-a856-b2c7cf94f81a",
@@ -79,7 +107,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7893500018469.png?tr=w-200&v=20260917180017",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8a0eb7ef-13c0-41a6-a856-b2c7cf94f81a",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c99cf9ce-bb81-486c-9b34-99b311ff72ea",
@@ -89,7 +121,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896038321032.png?tr=w-200&v=20261127040159",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c99cf9ce-bb81-486c-9b34-99b311ff72ea",
+   "quantidade": 5.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b6e79ec7-2513-4b13-ba57-c7a60209db57",
@@ -99,7 +135,11 @@
    "preco_original": 26.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896009865657.png?tr=w-200&v=20261128134924",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b6e79ec7-2513-4b13-ba57-c7a60209db57",
+   "quantidade": 5.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "80bef877-9d1a-44ba-931c-7dd481adbda9",
@@ -109,7 +149,11 @@
    "preco_original": 29.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7893500020318.png?tr=w-200&v=20261111174244",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/80bef877-9d1a-44ba-931c-7dd481adbda9",
+   "quantidade": 5.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ccafef37-6a4c-4b32-aa9a-a638c6b521a3",
@@ -119,7 +163,11 @@
    "preco_original": 5.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7893500027089.png?tr=w-200&v=20261112112130",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ccafef37-6a4c-4b32-aa9a-a638c6b521a3",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "17ea2a48-eb00-464a-822e-b1b6391b8195",
@@ -129,7 +177,11 @@
    "preco_original": 6.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896038308057.png?tr=w-200&v=20261116040323",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/17ea2a48-eb00-464a-822e-b1b6391b8195",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0769808d-d6ad-4b32-84da-8312dc79b88f",
@@ -139,7 +191,11 @@
    "preco_original": 6.39,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7893500038931.png?tr=w-200&v=20261111174249",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0769808d-d6ad-4b32-84da-8312dc79b88f",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "bec3b8be-880b-4b63-b356-90ea88a680bb",
@@ -149,7 +205,11 @@
    "preco_original": 9.95,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7893500025375.png?tr=w-200&v=20240918195721",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/bec3b8be-880b-4b63-b356-90ea88a680bb",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "062aabee-8d65-4cdd-a553-8a639746edbc",
@@ -159,7 +219,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896116900029.png?tr=w-200&v=20261203190608",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/062aabee-8d65-4cdd-a553-8a639746edbc",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2d3e8d49-9695-4de7-8eb4-dc5c8423b343",
@@ -169,7 +233,11 @@
    "preco_original": 8.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897136400728.png?tr=w-200&v=20261202121721",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/2d3e8d49-9695-4de7-8eb4-dc5c8423b343",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e6774573-cb1a-45f3-b45d-b7d082670e09",
@@ -179,7 +247,11 @@
    "preco_original": 7.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898189300034.png?tr=w-200&v=20261115040326",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e6774573-cb1a-45f3-b45d-b7d082670e09",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "31ff07ed-de0f-4756-a965-a2bc3cf9c53e",
@@ -189,7 +261,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897475300017.png?tr=w-200&v=20261114135956",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/31ff07ed-de0f-4756-a965-a2bc3cf9c53e",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3ab75201-f8d7-4409-bd27-1e8a71a93388",
@@ -199,7 +275,11 @@
    "preco_original": 7.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899676511063.png?tr=w-200&v=20261111174309",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3ab75201-f8d7-4409-bd27-1e8a71a93388",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b49215b0-f482-4568-8f63-27cd87e48f00",
@@ -209,7 +289,11 @@
    "preco_original": 9.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899676511971.png?tr=w-200&v=20261204231802",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b49215b0-f482-4568-8f63-27cd87e48f00",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "a9b16853-b0b7-4697-a487-13e1b1921006",
@@ -219,7 +303,11 @@
    "preco_original": 9.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898922012019.png?tr=w-200&v=20261203190609",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a9b16853-b0b7-4697-a487-13e1b1921006",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "11e9f437-d99f-4645-9588-be2ebe7c4611",
@@ -229,7 +317,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897736700044.png?tr=w-200&v=20261031135629",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/11e9f437-d99f-4645-9588-be2ebe7c4611",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "773737fb-f469-4e58-a3f5-c5724a92c699",
@@ -239,7 +331,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896116900050.png?tr=w-200&v=20261203190608",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/773737fb-f469-4e58-a3f5-c5724a92c699",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c41cde5f-afc0-4803-97f5-1f37a7900e5a",
@@ -249,7 +345,11 @@
    "preco_original": 10.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899676512008.png?tr=w-200&v=20261202121721",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c41cde5f-afc0-4803-97f5-1f37a7900e5a",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "16f5b541-7008-4fea-b585-de2cbb4b8ddb",
@@ -259,7 +359,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897736700082.png?tr=w-200&v=20261021040603",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/16f5b541-7008-4fea-b585-de2cbb4b8ddb",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "841bbded-4df3-4a94-87dd-f00ce4d0b3a1",
@@ -269,7 +373,11 @@
    "preco_original": 7.65,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899676511995.png?tr=w-200&v=20261203190609",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/841bbded-4df3-4a94-87dd-f00ce4d0b3a1",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e0ba1628-e6ab-4c31-9472-8fcfa0da035e",
@@ -279,7 +387,11 @@
    "preco_original": 10.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898922012316.png?tr=w-200&v=20261202121721",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e0ba1628-e6ab-4c31-9472-8fcfa0da035e",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "53f2bfe3-a841-4889-b769-05b61db0c565",
@@ -289,7 +401,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898282240060.png?tr=w-200&v=20240918195739",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/53f2bfe3-a841-4889-b769-05b61db0c565",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "54ce9d95-05d6-481e-8117-599975ba8876",
@@ -299,7 +415,11 @@
    "preco_original": 7.95,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898922012026.png?tr=w-200&v=20261203190609",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/54ce9d95-05d6-481e-8117-599975ba8876",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b4ee6011-731d-4c92-a06a-ea677182b411",
@@ -309,7 +429,11 @@
    "preco_original": 12.15,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891910030453.png?tr=w-200&v=20261207144711",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b4ee6011-731d-4c92-a06a-ea677182b411",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ca50df18-bcb3-4140-9a84-6c187c816ccb",
@@ -319,7 +443,11 @@
    "preco_original": 15.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896089012637.png?tr=w-200&v=20261207113645",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ca50df18-bcb3-4140-9a84-6c187c816ccb",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3108f7a4-6110-44c2-8769-19dd44fb664c",
@@ -329,7 +457,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896253400734.png?tr=w-200&v=20261203222806",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3108f7a4-6110-44c2-8769-19dd44fb664c",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "229f53b3-9df5-4eb5-9602-60ea4fcac75f",
@@ -339,7 +471,11 @@
    "preco_original": 12.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896224817189.png?tr=w-200&v=20261207115750",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/229f53b3-9df5-4eb5-9602-60ea4fcac75f",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "235f46f2-fdda-449d-be57-bbfe9a21d37b",
@@ -349,7 +485,11 @@
    "preco_original": 16.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896224814126.png?tr=w-200&v=20261203211120",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/235f46f2-fdda-449d-be57-bbfe9a21d37b",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8f845db9-1bc7-4bf7-885e-749c7df7c826",
@@ -359,7 +499,11 @@
    "preco_original": 14.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898286200374.png?tr=w-200&v=20261207133106",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8f845db9-1bc7-4bf7-885e-749c7df7c826",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "46882b13-ab94-432f-bff0-ee2dbd671243",
@@ -369,7 +513,11 @@
    "preco_original": 14.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898286200510.png?tr=w-200&v=20261207113645",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/46882b13-ab94-432f-bff0-ee2dbd671243",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "801899d4-cef0-4f75-a264-cf066b55d16a",
@@ -379,7 +527,11 @@
    "preco_original": 16.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896224813082.png?tr=w-200&v=20261203211120",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/801899d4-cef0-4f75-a264-cf066b55d16a",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4978c211-187b-4ee9-9f8c-9f03069e5d1d",
@@ -389,7 +541,11 @@
    "preco_original": 12.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896035733319.png?tr=w-200&v=20261201133751",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/4978c211-187b-4ee9-9f8c-9f03069e5d1d",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "891f1b5b-2dad-4b1e-aec2-1e0f656c8403",
@@ -399,7 +555,11 @@
    "preco_original": 15.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898286200060.png?tr=w-200&v=20261207144302",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/891f1b5b-2dad-4b1e-aec2-1e0f656c8403",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f9e38b83-a0a6-4a8c-8725-39c1a088c215",
@@ -409,7 +569,11 @@
    "preco_original": 12.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896045109067.png?tr=w-200&v=20261203211120",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f9e38b83-a0a6-4a8c-8725-39c1a088c215",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "81da882b-4c50-4cca-a4f1-f0eff54a4b19",
@@ -419,7 +583,11 @@
    "preco_original": 12.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896045109074.png?tr=w-200&v=20261202121109",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/81da882b-4c50-4cca-a4f1-f0eff54a4b19",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b745d952-4465-4030-ab0f-166ce25e62ed",
@@ -429,7 +597,11 @@
    "preco_original": 12.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896224807098.png?tr=w-200&v=20261201220002",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b745d952-4465-4030-ab0f-166ce25e62ed",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8314d545-0956-40f9-acff-2b4693a02e6e",
@@ -439,7 +611,11 @@
    "preco_original": 15.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896089016291.png?tr=w-200&v=20261201131702",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8314d545-0956-40f9-acff-2b4693a02e6e",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7a0353ec-457b-462c-a3b4-05543f0cd38e",
@@ -449,7 +625,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896089006018.png?tr=w-200&v=20261207113646",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/7a0353ec-457b-462c-a3b4-05543f0cd38e",
+   "quantidade": 0.25,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8b818893-d1f3-4250-b38d-65fdb756bb22",
@@ -459,7 +639,11 @@
    "preco_original": 8.65,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898215152330.png?tr=w-200&v=20261207115750",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8b818893-d1f3-4250-b38d-65fdb756bb22",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c6a5deff-15ca-4dfa-8e5d-3b68b0278720",
@@ -469,7 +653,11 @@
    "preco_original": 7.75,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898929966056.png?tr=w-200&v=20261205110513",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c6a5deff-15ca-4dfa-8e5d-3b68b0278720",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6dd36bbb-aa4d-44f1-b7cd-c51b14971579",
@@ -479,7 +667,11 @@
    "preco_original": 7.35,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898387120380.png?tr=w-200&v=20261201182000",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/6dd36bbb-aa4d-44f1-b7cd-c51b14971579",
+   "quantidade": 1.0,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e60c6205-df74-4a2e-9ee4-6f740bfe81c4",
@@ -489,7 +681,11 @@
    "preco_original": 6.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896256603750.png?tr=w-200&v=20261204231800",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e60c6205-df74-4a2e-9ee4-6f740bfe81c4",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ffa82eea-935c-4dfc-89ce-18d4cca509a6",
@@ -499,7 +695,11 @@
    "preco_original": 7.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896259410133.11.png?tr=w-200&v=20261207115750",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ffa82eea-935c-4dfc-89ce-18d4cca509a6",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "d18128f2-102e-4a2d-aa0c-e031a320df3e",
@@ -509,7 +709,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/2496932.png?tr=w-200&v=20261202233458",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d18128f2-102e-4a2d-aa0c-e031a320df3e",
+   "quantidade": 0.395,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "a30330ed-f42c-4f38-ab1c-eed3eac4f06c",
@@ -519,7 +723,11 @@
    "preco_original": 9.35,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896004400075.png?tr=w-200&v=20261204231756",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a30330ed-f42c-4f38-ab1c-eed3eac4f06c",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b51b0304-e5dc-4fcf-a35f-2c726b029360",
@@ -529,7 +737,11 @@
    "preco_original": 7.95,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7793940568008.png?tr=w-200&v=20261128134923",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b51b0304-e5dc-4fcf-a35f-2c726b029360",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "1e810ed1-a376-4c0c-a61d-09943dafc287",
@@ -539,7 +751,11 @@
    "preco_original": 1.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898677310002.png?tr=w-200&v=20261207142826",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/1e810ed1-a376-4c0c-a61d-09943dafc287",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b658ccc3-d89e-481e-9793-a3acccf0a385",
@@ -549,7 +765,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898403782387.png?tr=w-200&v=20261201144539",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b658ccc3-d89e-481e-9793-a3acccf0a385",
+   "quantidade": 1.0,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "fb106f70-bc26-4ad7-8b9e-0ec8f9b50f34",
@@ -559,7 +779,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898969803267.png?tr=w-200&v=20261207115752",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/fb106f70-bc26-4ad7-8b9e-0ec8f9b50f34",
+   "quantidade": 0.395,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "afd17b76-e229-4182-a5c3-fa391f17b299",
@@ -569,7 +793,11 @@
    "preco_original": 9.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891000065440.png?tr=w-200&v=20261207115751",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/afd17b76-e229-4182-a5c3-fa391f17b299",
+   "quantidade": 0.395,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "01af9166-8705-4a5c-b86c-62fc51095f5a",
@@ -579,7 +807,11 @@
    "preco_original": 25.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891000325858_01.png?tr=w-200&v=20261207115751",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/01af9166-8705-4a5c-b86c-62fc51095f5a",
+   "quantidade": 0.38,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "932853e4-a5a4-4a4f-943d-439029672eed",
@@ -589,7 +821,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896259420002.1.png?tr=w-200&v=20261130141117",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/932853e4-a5a4-4a4f-943d-439029672eed",
+   "quantidade": 0.395,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "a238af72-461e-439b-bcae-8a053782109b",
@@ -599,7 +835,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898929966803.png?tr=w-200&v=20261202205733",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a238af72-461e-439b-bcae-8a053782109b",
+   "quantidade": 0.395,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "a1c2ce1d-1d3e-4c73-a8b7-cb8acaf9b34f",
@@ -609,7 +849,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899676510950.png?tr=w-200&v=20261204231801",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a1c2ce1d-1d3e-4c73-a8b7-cb8acaf9b34f",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6f22d95d-4a1e-4367-a3ee-61c2423285a8",
@@ -619,7 +863,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000392138.png?tr=w-200&v=20261123184534",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/6f22d95d-4a1e-4367-a3ee-61c2423285a8",
+   "quantidade": 2.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "78aacc16-253c-4d7e-9c08-fedf924b5c89",
@@ -629,7 +877,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898994678014.png?tr=w-200&v=20261127192059",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/78aacc16-253c-4d7e-9c08-fedf924b5c89",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "56d5c192-ffba-4a34-929c-9bac767be816",
@@ -639,7 +891,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898051680011.png?tr=w-200&v=20261204150845",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/56d5c192-ffba-4a34-929c-9bac767be816",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "727d160b-5388-47ce-aabc-1ac3448ac1ae",
@@ -649,7 +905,11 @@
    "preco_original": 5.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891910030101.png?tr=w-200&v=20261207142826",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/727d160b-5388-47ce-aabc-1ac3448ac1ae",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "874900e1-a4da-4d0a-8f54-3e49623bcb41",
@@ -659,7 +919,11 @@
    "preco_original": 6.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891910000197.png?tr=w-200&v=20261204231756",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/874900e1-a4da-4d0a-8f54-3e49623bcb41",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ce90441e-e977-452b-af1a-bd91e810e42d",
@@ -669,7 +933,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898903601218.png?tr=w-200&v=20261111174306",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ce90441e-e977-452b-af1a-bd91e810e42d",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "a6fe5ee4-7082-4d10-b59c-ea68693d5bde",
@@ -679,7 +947,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898903601300.png?tr=w-200&v=20261203135523",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a6fe5ee4-7082-4d10-b59c-ea68693d5bde",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "832be9c5-1f35-4b17-990b-7fc3908992c5",
@@ -689,7 +961,11 @@
    "preco_original": 16.45,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896181700265.png?tr=w-200&v=20261202205731",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/832be9c5-1f35-4b17-990b-7fc3908992c5",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "187b9794-fca8-4ee0-8429-3ec0c721f99d",
@@ -699,7 +975,11 @@
    "preco_original": 8.39,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896181700234.png?tr=w-200&v=20261202205730",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/187b9794-fca8-4ee0-8429-3ec0c721f99d",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "447959ec-f91e-466d-8f5c-bd171955890e",
@@ -709,7 +989,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891910007110.png?tr=w-200&v=20261119104106",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/447959ec-f91e-466d-8f5c-bd171955890e",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "feb1d260-4279-41b8-9b2b-6aec19cd5491",
@@ -719,7 +1003,11 @@
    "preco_original": 23.75,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891910030293.png?tr=w-200&v=20261130174921",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/feb1d260-4279-41b8-9b2b-6aec19cd5491",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ced68767-3e4c-4fbd-9d3d-80da93f7b6ef",
@@ -729,7 +1017,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896292001404.png?tr=w-200&v=20261021040539",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ced68767-3e4c-4fbd-9d3d-80da93f7b6ef",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "84769a34-16d8-43bf-8cc0-bc14e90a1c12",
@@ -739,7 +1031,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899676510974.png?tr=w-200&v=20261106190819",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/84769a34-16d8-43bf-8cc0-bc14e90a1c12",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "90a8dc11-29cb-4d9c-9a26-9570b3b8e513",
@@ -749,7 +1045,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/00618341365353.png?tr=w-200&v=20250515014539",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/90a8dc11-29cb-4d9c-9a26-9570b3b8e513",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "10f259b2-71ea-40c0-8c2c-af6abfde4a8d",
@@ -759,7 +1059,11 @@
    "preco_original": 2.55,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896005210284.png?tr=w-200&v=20261204193241",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/10f259b2-71ea-40c0-8c2c-af6abfde4a8d",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e82c9339-6c1f-447e-a076-5e136c8eeb1c",
@@ -769,7 +1073,11 @@
    "preco_original": 2.25,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896417295091.png?tr=w-200&v=20261130191647",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e82c9339-6c1f-447e-a076-5e136c8eeb1c",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "32d89857-3642-4bc4-b4a7-f7f219499227",
@@ -779,7 +1087,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898617581769.png?tr=w-200&v=20261204214604",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/32d89857-3642-4bc4-b4a7-f7f219499227",
+   "quantidade": 0.074,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "cef7d8d2-3916-407b-8da0-e95f6bc6f968",
@@ -789,7 +1101,11 @@
    "preco_original": 2.35,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899676514903.png?tr=w-200&v=20261202204826",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/cef7d8d2-3916-407b-8da0-e95f6bc6f968",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "1e1c82ee-da7b-4566-8b6b-e8cb04fdf5e3",
@@ -799,7 +1115,11 @@
    "preco_original": 3.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896264670942.png?tr=w-200&v=20261201121650",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/1e1c82ee-da7b-4566-8b6b-e8cb04fdf5e3",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c8d840b7-4e47-4860-a82b-eaf4e2cb3c5c",
@@ -809,7 +1129,11 @@
    "preco_original": 2.85,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896022208202.png?tr=w-200&v=20261207142826",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c8d840b7-4e47-4860-a82b-eaf4e2cb3c5c",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0d4a0508-d759-4b75-8f9d-b8481247cb07",
@@ -819,7 +1143,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898617581745.png?tr=w-200&v=20261204204918",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0d4a0508-d759-4b75-8f9d-b8481247cb07",
+   "quantidade": 0.074,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0d937f54-037b-4e4e-8e14-9197d08ab53e",
@@ -829,7 +1157,11 @@
    "preco_original": 4.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896022200756.png?tr=w-200&v=20261204231757",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0d937f54-037b-4e4e-8e14-9197d08ab53e",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "cb79013e-948a-49d0-a2ba-c1e6aa6009e1",
@@ -839,7 +1171,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898617581752.png?tr=w-200&v=20261204214604",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/cb79013e-948a-49d0-a2ba-c1e6aa6009e1",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "1e58fa40-cd5c-4d1c-b724-a9751acc0730",
@@ -849,7 +1185,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896022208035.png?tr=w-200&v=20261204185401",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/1e58fa40-cd5c-4d1c-b724-a9751acc0730",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "bfcba0ff-8900-4cb9-96af-d6537968416e",
@@ -859,7 +1199,11 @@
    "preco_original": 5.95,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891152802122.png?tr=w-200&v=20261204231803",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/bfcba0ff-8900-4cb9-96af-d6537968416e",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "fa75cfa3-953c-4f1b-9480-e245cffd698a",
@@ -869,7 +1213,11 @@
    "preco_original": 4.09,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896005213131.png?tr=w-200&v=20261201190101",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/fa75cfa3-953c-4f1b-9480-e245cffd698a",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9f0c8bac-2c94-4b55-94c4-ea32199a246b",
@@ -879,7 +1227,11 @@
    "preco_original": 1.29,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899676514750.png?tr=w-200&v=20261118202550",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/9f0c8bac-2c94-4b55-94c4-ea32199a246b",
+   "quantidade": 0.074,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "d97e576b-7029-48e5-847a-f852883fdf91",
@@ -889,7 +1241,11 @@
    "preco_original": 3.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896005213018.png?tr=w-200&v=20261204202824",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d97e576b-7029-48e5-847a-f852883fdf91",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "49aad89d-bbc3-42de-8b68-03fdf2172838",
@@ -899,7 +1255,11 @@
    "preco_original": 4.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896005276464.png?tr=w-200&v=20261204231801",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/49aad89d-bbc3-42de-8b68-03fdf2172838",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "116c882d-bf4b-4bcd-b3fb-1ee349dcf419",
@@ -909,7 +1269,11 @@
    "preco_original": 9.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892300030060.png?tr=w-200&v=20261201181949",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/116c882d-bf4b-4bcd-b3fb-1ee349dcf419",
+   "quantidade": 0.9,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3a709fcd-00de-45d3-a01d-8efdbaaa953d",
@@ -919,7 +1283,11 @@
    "preco_original": 9.45,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898247780075.png?tr=w-200&v=20261204203951",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3a709fcd-00de-45d3-a01d-8efdbaaa953d",
+   "quantidade": 0.9,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "27204275-d22f-4187-9185-0a30b2c77b9e",
@@ -929,7 +1297,11 @@
    "preco_original": 9.45,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898247780297.png?tr=w-200&v=20261204231802",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/27204275-d22f-4187-9185-0a30b2c77b9e",
+   "quantidade": 0.9,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f7f19090-aaef-4b64-b916-2ed53f184c86",
@@ -939,7 +1311,11 @@
    "preco_original": 9.25,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896279600538.10.png?tr=w-200&v=20261204231802",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f7f19090-aaef-4b64-b916-2ed53f184c86",
+   "quantidade": 0.9,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "61a25d6d-d273-41b8-a4aa-a32eab18c517",
@@ -949,7 +1325,11 @@
    "preco_original": 9.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896223709423.png?tr=w-200&v=20261203222807",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/61a25d6d-d273-41b8-a4aa-a32eab18c517",
+   "quantidade": 0.9,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6198f12d-8922-42cf-909a-79851297184b",
@@ -959,7 +1339,11 @@
    "preco_original": 9.55,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891107101621.png?tr=w-200&v=20261207143847",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/6198f12d-8922-42cf-909a-79851297184b",
+   "quantidade": 0.9,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6e245911-c813-4011-b346-8ed9bc09bbb7",
@@ -969,7 +1353,11 @@
    "preco_original": 5.29,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898677052568.png?tr=w-200&v=20261204231804",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/6e245911-c813-4011-b346-8ed9bc09bbb7",
+   "quantidade": 0.125,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ba1e9be3-1c86-4bbf-9f47-ec163fb43454",
@@ -979,7 +1367,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898914796316.png?tr=w-200&v=20261207135936",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ba1e9be3-1c86-4bbf-9f47-ec163fb43454",
+   "quantidade": 0.9,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e4a6e124-e9f9-4374-bda1-f36aca208100",
@@ -989,7 +1381,11 @@
    "preco_original": 5.95,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896009301049.png?tr=w-200&v=20261202204826",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e4a6e124-e9f9-4374-bda1-f36aca208100",
+   "quantidade": 0.125,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "1ba8a478-1250-4c8c-a87f-564b835f004e",
@@ -999,7 +1395,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896114901738.png?tr=w-200&v=20261202204826",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/1ba8a478-1250-4c8c-a87f-564b835f004e",
+   "quantidade": 0.125,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "739e12bc-f2fa-4bb0-8b53-5a244714c50f",
@@ -1009,7 +1409,11 @@
    "preco_original": 6.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891167023017.png?tr=w-200&v=20261205140254",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/739e12bc-f2fa-4bb0-8b53-5a244714c50f",
+   "quantidade": 0.125,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "65d6d350-b96d-4eb4-aa2f-dcdc708ed419",
@@ -1019,7 +1423,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891167021013.png?tr=w-200&v=20261205140254",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/65d6d350-b96d-4eb4-aa2f-dcdc708ed419",
+   "quantidade": 0.125,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "10633500-e2da-4a26-b6de-86d5dee25cdd",
@@ -1029,7 +1437,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892300030565.png?tr=w-200&v=20261207142953",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/10633500-e2da-4a26-b6de-86d5dee25cdd",
+   "quantidade": 0.9,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "a1b90328-c9ba-4289-8351-290238e4d5a5",
@@ -1039,7 +1451,11 @@
    "preco_original": 13.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892300030015.png?tr=w-200&v=20261207115750",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a1b90328-c9ba-4289-8351-290238e4d5a5",
+   "quantidade": 0.9,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "787fee89-1de3-4895-89f7-3a623dd9c057",
@@ -1049,7 +1465,11 @@
    "preco_original": 5.39,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896117100350.png?tr=w-200&v=20261201133745",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/787fee89-1de3-4895-89f7-3a623dd9c057",
+   "quantidade": 0.125,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ecf4bd60-0e34-4142-bd40-45084abae1d7",
@@ -1059,7 +1479,11 @@
    "preco_original": 4.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892020200194.png?tr=w-200&v=20261204231756",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ecf4bd60-0e34-4142-bd40-45084abae1d7",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "13ad7524-8180-4201-8c4d-af4aa67cfb62",
@@ -1069,7 +1493,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896005202074.png?tr=w-200&v=20261204203951",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/13ad7524-8180-4201-8c4d-af4aa67cfb62",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2bb71c1e-b8cd-4940-b32d-681666f9b4ca",
@@ -1079,7 +1507,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896005232705.png?tr=w-200&v=20261204203951",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/2bb71c1e-b8cd-4940-b32d-681666f9b4ca",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8272d158-f5f7-4445-b918-b1a4f5bbd544",
@@ -1089,7 +1521,11 @@
    "preco_original": 4.65,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892020000992.png?tr=w-200&v=20261111174305",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8272d158-f5f7-4445-b918-b1a4f5bbd544",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "95647d20-ba9f-49f0-8a15-c03b27b44580",
@@ -1099,7 +1535,11 @@
    "preco_original": 5.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896090082063.png?tr=w-200&v=20261204231800",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/95647d20-ba9f-49f0-8a15-c03b27b44580",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "223c8aff-4802-42a4-a8f8-8b0a3db5f9c8",
@@ -1109,7 +1549,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896090082087.png?tr=w-200&v=20261130000557",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/223c8aff-4802-42a4-a8f8-8b0a3db5f9c8",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "52aa2e6b-2042-4048-ac7b-d92689f36ee0",
@@ -1119,7 +1563,11 @@
    "preco_original": 5.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892020200231.png?tr=w-200&v=20261203222804",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/52aa2e6b-2042-4048-ac7b-d92689f36ee0",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ceebd3ca-321b-4131-9010-dcbf3e67d3d1",
@@ -1129,7 +1577,11 @@
    "preco_original": 4.95,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896279600668.png?tr=w-200&v=20261111174330",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ceebd3ca-321b-4131-9010-dcbf3e67d3d1",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0121c962-24b0-46fa-9c34-7df79a1d7e99",
@@ -1139,7 +1591,11 @@
    "preco_original": 3.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891080007682.png?tr=w-200&v=20261128140313",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0121c962-24b0-46fa-9c34-7df79a1d7e99",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "06279bdb-91b8-44f4-975a-99cf52ee571e",
@@ -1149,7 +1605,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898132847135.png?tr=w-200&v=20261204141039",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/06279bdb-91b8-44f4-975a-99cf52ee571e",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8188bc6b-c37c-4c3d-969d-78b3748b12a4",
@@ -1159,7 +1619,11 @@
    "preco_original": 3.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898031174660.png?tr=w-200&v=20261201190102",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8188bc6b-c37c-4c3d-969d-78b3748b12a4",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0a2adf22-f7c8-4513-9d3f-d9e3e5b15819",
@@ -1169,7 +1633,11 @@
    "preco_original": 5.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098909799.png?tr=w-200&v=20261205194521",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0a2adf22-f7c8-4513-9d3f-d9e3e5b15819",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "22d3572a-9c4a-492b-9454-3eabe2c64596",
@@ -1179,7 +1647,11 @@
    "preco_original": 7.75,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891150086470.png?tr=w-200&v=20261203195411",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/22d3572a-9c4a-492b-9454-3eabe2c64596",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "cfc9492d-3fe6-46eb-89bc-8d6e5303654a",
@@ -1189,7 +1661,11 @@
    "preco_original": 3.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898031174653.png?tr=w-200&v=20261202125649",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/cfc9492d-3fe6-46eb-89bc-8d6e5303654a",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5711bdca-4291-4355-828e-43624a905fb0",
@@ -1199,7 +1675,11 @@
    "preco_original": 7.75,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891150086586.png?tr=w-200&v=20261203195411",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/5711bdca-4291-4355-828e-43624a905fb0",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "20e06e00-960c-42f6-881e-1fdd7d7d439c",
@@ -1209,7 +1689,11 @@
    "preco_original": 6.39,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098909720.png?tr=w-200&v=20261205194521",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/20e06e00-960c-42f6-881e-1fdd7d7d439c",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c3fedf54-a888-4433-97b4-deeacbc12e96",
@@ -1219,7 +1703,11 @@
    "preco_original": 3.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898031174707.png?tr=w-200&v=20261202125649",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c3fedf54-a888-4433-97b4-deeacbc12e96",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8f030e9c-5ce8-40ae-bdfe-575686111ff3",
@@ -1229,7 +1717,11 @@
    "preco_original": 6.39,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098909737.png?tr=w-200&v=20261205194521",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8f030e9c-5ce8-40ae-bdfe-575686111ff3",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2e077f45-a8f0-4b0c-a45a-cbd2d08e5ec2",
@@ -1239,7 +1731,11 @@
    "preco_original": 3.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898031174684.png?tr=w-200&v=20261201182005",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/2e077f45-a8f0-4b0c-a45a-cbd2d08e5ec2",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b90bde12-cc8a-4c28-8caa-c3bf8cb75995",
@@ -1249,7 +1745,11 @@
    "preco_original": 5.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098909782.png?tr=w-200&v=20261205194521",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b90bde12-cc8a-4c28-8caa-c3bf8cb75995",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ad43e80b-2d14-4a2a-9277-3a3395796cbe",
@@ -1259,7 +1759,11 @@
    "preco_original": 12.75,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098909812.png?tr=w-200&v=20261205200105",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ad43e80b-2d14-4a2a-9277-3a3395796cbe",
+   "quantidade": 0.8,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6c4269eb-e6e4-4e91-ab85-caf87b11cfa3",
@@ -1269,7 +1773,11 @@
    "preco_original": 12.75,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098909805.png?tr=w-200&v=20261205194521",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/6c4269eb-e6e4-4e91-ab85-caf87b11cfa3",
+   "quantidade": 0.8,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3dde197e-4095-4dbe-b8f5-e60c2a99e915",
@@ -1279,7 +1787,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0618341951525.png?tr=w-200&v=20261204215600",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3dde197e-4095-4dbe-b8f5-e60c2a99e915",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "879642ff-acca-42c2-ad73-5ee15cbe6cdb",
@@ -1289,7 +1801,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896013108467.png?tr=w-200&v=20261201182007",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/879642ff-acca-42c2-ad73-5ee15cbe6cdb",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "319252f2-6ad7-49c7-b82c-a0d5cd2015a8",
@@ -1299,7 +1815,11 @@
    "preco_original": 14.15,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896110010731.1.png?tr=w-200&v=20261205125240",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/319252f2-6ad7-49c7-b82c-a0d5cd2015a8",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "35d63011-349e-400b-b188-4c72a9e5f9e6",
@@ -1309,7 +1829,11 @@
    "preco_original": 11.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891172523632.png?tr=w-200&v=20261205142229",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/35d63011-349e-400b-b188-4c72a9e5f9e6",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c374844a-3eff-4de8-88f2-17bd4ebab5e6",
@@ -1319,7 +1843,11 @@
    "preco_original": 10.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898962794401.png?tr=w-200&v=20261127040015",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c374844a-3eff-4de8-88f2-17bd4ebab5e6",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "d6552885-f8ff-4368-b3ab-029cdb16302e",
@@ -1329,7 +1857,11 @@
    "preco_original": 17.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/papel_hig_velud_c_12_30m_180c83e8-418a-4c33-8d75-54367810ffa0-071826.png?tr=w-200&v=20261207135045",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d6552885-f8ff-4368-b3ab-029cdb16302e",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2f900af0-b301-45e4-b2bc-509acc77d623",
@@ -1339,7 +1871,11 @@
    "preco_original": 7.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898962794050.png?tr=w-200&v=20261201112832",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/2f900af0-b301-45e4-b2bc-509acc77d623",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c0dc25d5-4b1c-4ff3-9ff8-cfd3fc894b6c",
@@ -1349,7 +1885,11 @@
    "preco_original": 4.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896006412656.png?tr=w-200&v=20261205111228",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c0dc25d5-4b1c-4ff3-9ff8-cfd3fc894b6c",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "13cef197-d4c8-4168-a551-74ac914ea8dd",
@@ -1359,7 +1899,11 @@
    "preco_original": 4.29,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898962794012.png?tr=w-200&v=20261201112832",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/13cef197-d4c8-4168-a551-74ac914ea8dd",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "25297600-3a38-43b3-add3-ff8533f960e0",
@@ -1369,7 +1913,11 @@
    "preco_original": 19.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898962794067.png?tr=w-200&v=20261207140236",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/25297600-3a38-43b3-add3-ff8533f960e0",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "21194007-4997-4f49-b5fa-31b9c6e4cfcd",
@@ -1379,7 +1927,11 @@
    "preco_original": 24.59,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891172523410.png?tr=w-200&v=20261201112833",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/21194007-4997-4f49-b5fa-31b9c6e4cfcd",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c61dd33d-7ba4-41ed-92aa-6341d7431653",
@@ -1389,7 +1941,11 @@
    "preco_original": 19.29,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896110008653.png?tr=w-200&v=20261201135328",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c61dd33d-7ba4-41ed-92aa-6341d7431653",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "aa2bc788-697b-4138-b4b7-bc310b12d722",
@@ -1399,7 +1955,11 @@
    "preco_original": 20.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898962794166.png?tr=w-200&v=20261201112832",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/aa2bc788-697b-4138-b4b7-bc310b12d722",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "45320c83-e6fa-4ef1-83fd-a5beab6869ca",
@@ -1409,7 +1969,11 @@
    "preco_original": 13.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896006420347.png?tr=w-200&v=20261203210458",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/45320c83-e6fa-4ef1-83fd-a5beab6869ca",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "594d257e-3fe0-4954-9473-988d0855b03a",
@@ -1419,7 +1983,11 @@
    "preco_original": 6.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898969564175.1.png?tr=w-200&v=20261207135045",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/594d257e-3fe0-4954-9473-988d0855b03a",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3123f2bb-7fe5-4334-8ecd-e19eb20276f2",
@@ -1429,7 +1997,11 @@
    "preco_original": 7.35,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898962794142.png?tr=w-200&v=20261201112832",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3123f2bb-7fe5-4334-8ecd-e19eb20276f2",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "523061d7-8539-4d80-bf0a-9d3db9b967c0",
@@ -1439,7 +2011,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896914011583.png?tr=w-200&v=20260706143308",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/523061d7-8539-4d80-bf0a-9d3db9b967c0",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "048ef2d9-8206-41db-8a4d-21ff4bc2e43d",
@@ -1449,7 +2025,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896022207014.png?tr=w-200&v=20261130000558",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/048ef2d9-8206-41db-8a4d-21ff4bc2e43d",
+   "quantidade": 0.36,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f7112b5c-b3cb-465a-b987-f78d1efa4bbf",
@@ -1459,7 +2039,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896004010793.png?tr=w-200&v=20261204211520",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f7112b5c-b3cb-465a-b987-f78d1efa4bbf",
+   "quantidade": 0.101,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c6921e33-5477-47bd-8bc3-091c82f3193a",
@@ -1469,7 +2053,11 @@
    "preco_original": 6.55,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7622300990701.png?tr=w-200&v=20261205174110",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c6921e33-5477-47bd-8bc3-091c82f3193a",
+   "quantidade": 0.144,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "fe7186a3-73d2-408b-b87e-f5171da23cd0",
@@ -1479,7 +2067,11 @@
    "preco_original": 3.35,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896253402301.png?tr=w-200&v=20261202204826",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/fe7186a3-73d2-408b-b87e-f5171da23cd0",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "46d56055-c58d-4627-8eda-6101c2574887",
@@ -1489,7 +2081,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896253401892.png?tr=w-200&v=20261205111441",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/46d56055-c58d-4627-8eda-6101c2574887",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3435bea3-f814-407a-85ea-1a983d6daada",
@@ -1499,7 +2095,11 @@
    "preco_original": 3.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891152801842.png?tr=w-200&v=20261205172115",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3435bea3-f814-407a-85ea-1a983d6daada",
+   "quantidade": 0.125,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6d50ebfa-1501-4c74-b6ac-f13469f9950a",
@@ -1509,7 +2109,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896253401663.png?tr=w-200&v=20261205111441",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/6d50ebfa-1501-4c74-b6ac-f13469f9950a",
+   "quantidade": 0.275,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6f805cc2-2d77-4e62-bb00-8d066bb69ebc",
@@ -1519,7 +2123,11 @@
    "preco_original": 5.85,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896024760289.png?tr=w-200&v=20261201144819",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/6f805cc2-2d77-4e62-bb00-8d066bb69ebc",
+   "quantidade": 0.08,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "97c9901d-b9f5-46c5-882f-b6eb94c022a8",
@@ -1529,7 +2137,11 @@
    "preco_original": 6.35,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898657832395.png?tr=w-200&v=20261202134308",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/97c9901d-b9f5-46c5-882f-b6eb94c022a8",
+   "quantidade": 0.3015,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4624d479-2b7d-4e55-96cd-ffe558402452",
@@ -1539,7 +2151,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896004010809.png?tr=w-200&v=20261204211520",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/4624d479-2b7d-4e55-96cd-ffe558402452",
+   "quantidade": 0.101,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "80578015-dcec-45ec-87ed-689dda87b6d0",
@@ -1549,7 +2165,11 @@
    "preco_original": 2.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891962071732.png?tr=w-200&v=20261201134117",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/80578015-dcec-45ec-87ed-689dda87b6d0",
+   "quantidade": 0.07,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c5e92f8c-aaad-452c-8079-1a51e07688eb",
@@ -1559,7 +2179,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891152801446.png?tr=w-200&v=20261205172115",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c5e92f8c-aaad-452c-8079-1a51e07688eb",
+   "quantidade": 0.35,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f298bf6c-38b0-415d-b285-65baf3e08c1f",
@@ -1569,7 +2193,11 @@
    "preco_original": 1.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/00618341787483-01.png?tr=w-200&v=20261110040456",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f298bf6c-38b0-415d-b285-65baf3e08c1f",
+   "quantidade": 0.05,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b9946500-c1bc-4824-9002-d7d61148e9dc",
@@ -1579,7 +2207,11 @@
    "preco_original": 3.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891152801781.png?tr=w-200&v=20261205172115",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b9946500-c1bc-4824-9002-d7d61148e9dc",
+   "quantidade": 0.125,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "30913e01-a3dc-419f-8423-e35260bb3570",
@@ -1589,7 +2221,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896004010816.png?tr=w-200&v=20261204211520",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/30913e01-a3dc-419f-8423-e35260bb3570",
+   "quantidade": 0.101,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "d53e4b31-d509-4f40-8318-cdc33508da16",
@@ -1599,7 +2235,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898133620560.png?tr=w-200&v=20261204221246",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d53e4b31-d509-4f40-8318-cdc33508da16",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8560d9b1-28d6-4ea5-b931-3728ad4a96e3",
@@ -1609,7 +2249,11 @@
    "preco_original": 33.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897110300044.png?tr=w-200&v=20261123111644",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8560d9b1-28d6-4ea5-b931-3728ad4a96e3",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ae7d3bae-b119-478f-bd48-286a6a21e146",
@@ -1619,7 +2263,11 @@
    "preco_original": 16.59,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898133620553-11.png?tr=w-200&v=20261204221245",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ae7d3bae-b119-478f-bd48-286a6a21e146",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e99e961b-b3d2-42dd-8488-06b279fcda92",
@@ -1629,7 +2277,11 @@
    "preco_original": 27.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896260700230.png?tr=w-200&v=20261204231757",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e99e961b-b3d2-42dd-8488-06b279fcda92",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "bd18db8a-839b-44b6-93bd-1b9b05425ecb",
@@ -1639,7 +2291,11 @@
    "preco_original": 29.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896256604610.png?tr=w-200&v=20261201195014",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/bd18db8a-839b-44b6-93bd-1b9b05425ecb",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "39330a2e-6b34-408d-ba4d-82f8acf52a8d",
@@ -1649,7 +2305,11 @@
    "preco_original": 32.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898080640543.png?tr=w-200&v=20261202205728",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/39330a2e-6b34-408d-ba4d-82f8acf52a8d",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5599943d-3fb0-4837-a5a6-aad09b02ea31",
@@ -1659,7 +2319,11 @@
    "preco_original": 46.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897110300037.png?tr=w-200&v=20261123111644",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/5599943d-3fb0-4837-a5a6-aad09b02ea31",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "42a4327a-4cfc-4525-b3e8-bed5c3fd19ff",
@@ -1669,7 +2333,11 @@
    "preco_original": 27.65,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897569614075.png?tr=w-200&v=20261201195014",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/42a4327a-4cfc-4525-b3e8-bed5c3fd19ff",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "dbb4f802-4376-4580-b156-a35234fdd003",
@@ -1679,7 +2347,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898215151319.png?tr=w-200&v=20261201195013",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/dbb4f802-4376-4580-b156-a35234fdd003",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4aa789dc-a3fb-4111-9748-b85decd735fd",
@@ -1689,7 +2361,11 @@
    "preco_original": 22.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897110300105.png?tr=w-200&v=20261123111644",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/4aa789dc-a3fb-4111-9748-b85decd735fd",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b8e595bb-55a1-48f5-9084-cd5d397374db",
@@ -1699,7 +2375,11 @@
    "preco_original": 14.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896260700216.png?tr=w-200&v=20261201145923",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b8e595bb-55a1-48f5-9084-cd5d397374db",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "1b55c7d3-c153-4112-9132-3782fb708dad",
@@ -1709,7 +2389,11 @@
    "preco_original": 25.85,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898961432595.png?tr=w-200&v=20261201195016",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/1b55c7d3-c153-4112-9132-3782fb708dad",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "fd345f73-a034-4e40-83c0-30399bea4eac",
@@ -1719,7 +2403,11 @@
    "preco_original": 18.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897110300082.png?tr=w-200&v=20261123111644",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/fd345f73-a034-4e40-83c0-30399bea4eac",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5c18866b-9149-4ff0-ad08-4693aee03999",
@@ -1729,7 +2417,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896260781635.png?tr=w-200&v=20261116143022",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/5c18866b-9149-4ff0-ad08-4693aee03999",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0e82d4f4-c655-4e86-9dae-302ac6c0ee50",
@@ -1739,7 +2431,11 @@
    "preco_original": 16.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891097001338.png?tr=w-200&v=20261102131502",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0e82d4f4-c655-4e86-9dae-302ac6c0ee50",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0b3e7a5d-51c1-445b-bac0-13741d698bf7",
@@ -1749,7 +2445,11 @@
    "preco_original": 3.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891991000826.png?tr=w-200&v=20261201181951",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0b3e7a5d-51c1-445b-bac0-13741d698bf7",
+   "quantidade": 0.35,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "db4c48de-6e9d-4267-a8d6-1e80609bc5e4",
@@ -1759,7 +2459,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891991002561.png?tr=w-200&v=20261207133704",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/db4c48de-6e9d-4267-a8d6-1e80609bc5e4",
+   "quantidade": 1.0,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5d6b6e71-edca-4823-ac22-dc826ce9ad16",
@@ -1769,7 +2473,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891149440801.png?tr=w-200&v=20261201181951",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/5d6b6e71-edca-4823-ac22-dc826ce9ad16",
+   "quantidade": 2.0,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "90dc307e-5873-41bf-a6cf-0dbeb660264f",
@@ -1779,7 +2487,11 @@
    "preco_original": 9.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891991001342.png?tr=w-200&v=20261204231756",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/90dc307e-5873-41bf-a6cf-0dbeb660264f",
+   "quantidade": 2.0,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0ecb2707-60df-490c-b23a-8177d8ebdd46",
@@ -1789,7 +2501,11 @@
    "preco_original": 8.29,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7894900027044.png?tr=w-200&v=20261116040310",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0ecb2707-60df-490c-b23a-8177d8ebdd46",
+   "quantidade": 1.0,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e6520267-6768-4def-8b50-a097cdad8627",
@@ -1799,7 +2515,11 @@
    "preco_original": 1.65,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898105002486.png?tr=w-200&v=20261207140510",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e6520267-6768-4def-8b50-a097cdad8627",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f1fc9ee4-f293-4bc5-96b0-8fe35b3a7e0e",
@@ -1809,7 +2529,11 @@
    "preco_original": 1.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891149108282.png?tr=w-200&v=20261201180750",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f1fc9ee4-f293-4bc5-96b0-8fe35b3a7e0e",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "5e790690-6d98-4c90-925b-ae14b81e2b4a",
@@ -1819,7 +2543,11 @@
    "preco_original": 4.25,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7894900700015.png?tr=w-200&v=20261201133743",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/5e790690-6d98-4c90-925b-ae14b81e2b4a",
+   "quantidade": 0.35,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "79296104-e43c-4b57-b6c5-d31a0ef07e29",
@@ -1829,7 +2557,11 @@
    "preco_original": 4.59,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892840812850.png?tr=w-200&v=20261201181956",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/79296104-e43c-4b57-b6c5-d31a0ef07e29",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0eb36308-5a53-43ad-8751-243d50195d1d",
@@ -1839,7 +2571,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/guran%C3%A1.png?tr=w-200&v=20261201180750",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0eb36308-5a53-43ad-8751-243d50195d1d",
+   "quantidade": 0.269,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "1ec642cd-a738-4895-ade0-ba34b4ad29ee",
@@ -1849,7 +2585,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891149441204.png?tr=w-200&v=20261201180749",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/1ec642cd-a738-4895-ade0-ba34b4ad29ee",
+   "quantidade": 1.0,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "46469ea0-9b19-488a-92a5-ce18236f1aa1",
@@ -1859,7 +2599,11 @@
    "preco_original": 1.85,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898105002448.png?tr=w-200&v=20261121150950",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/46469ea0-9b19-488a-92a5-ce18236f1aa1",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "59961386-ce9d-4de6-bd23-b279b624f5e2",
@@ -1869,7 +2613,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897240900077.png?tr=w-200&v=20261202112558",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/59961386-ce9d-4de6-bd23-b279b624f5e2",
+   "quantidade": 0.35,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "72b45722-6bb7-45e2-b174-931ea50ca362",
@@ -1879,7 +2627,11 @@
    "preco_original": 4.29,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7894900010015.png?tr=w-200&v=20261127040028",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/72b45722-6bb7-45e2-b174-931ea50ca362",
+   "quantidade": 0.35,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f0c00143-a808-4d79-b153-ddcf814cc01b",
@@ -1889,7 +2641,11 @@
    "preco_original": 1.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891991016124.png?tr=w-200&v=20261201180750",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f0c00143-a808-4d79-b153-ddcf814cc01b",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e61014fe-ffac-4b5e-a291-319174de9838",
@@ -1899,7 +2655,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898971281039.png?tr=w-200&v=20261201220002",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e61014fe-ffac-4b5e-a291-319174de9838",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0e491b6e-837a-44b5-9381-6448b6f67577",
@@ -1909,7 +2669,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898002360030.png?tr=w-200&v=20261201220002",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0e491b6e-837a-44b5-9381-6448b6f67577",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3bf1b4b2-235f-41ef-b24c-a1f714827b23",
@@ -1919,7 +2683,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896110194363.png?tr=w-200&v=20261201220002",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3bf1b4b2-235f-41ef-b24c-a1f714827b23",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "d732e5bb-a9d0-4f67-acef-1b1fc1adfd85",
@@ -1929,7 +2697,11 @@
    "preco_original": 2.95,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896110100043.png?tr=w-200&v=20261201181952",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d732e5bb-a9d0-4f67-acef-1b1fc1adfd85",
+   "quantidade": 1.0,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "1ce22888-9274-4822-a710-19382a3b1eb0",
@@ -1939,7 +2711,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896110100814.png?tr=w-200&v=20261207131720",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/1ce22888-9274-4822-a710-19382a3b1eb0",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f8c81248-19a0-4d5f-9678-2d1e9cf721f3",
@@ -1949,7 +2725,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896110100012.png?tr=w-200&v=20261130205744",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f8c81248-19a0-4d5f-9678-2d1e9cf721f3",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "1731d40c-115c-4287-bf5e-bb795cd071a6",
@@ -1959,7 +2739,11 @@
    "preco_original": 20.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898635643524.png?tr=w-200&v=20261201121651",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/1731d40c-115c-4287-bf5e-bb795cd071a6",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "45f95ea7-2385-47b2-addf-e3c3b573ca4a",
@@ -1969,7 +2753,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898635643548.png?tr=w-200&v=20261127204527",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/45f95ea7-2385-47b2-addf-e3c3b573ca4a",
+   "quantidade": 0.37,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "d5d4b9e2-67bb-4a21-bdad-e41132e4e992",
@@ -1979,7 +2767,11 @@
    "preco_original": 20.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898635644286.png?tr=w-200&v=20261127204527",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d5d4b9e2-67bb-4a21-bdad-e41132e4e992",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "18c04405-def0-420f-8dc6-137ee2170ac0",
@@ -1989,7 +2781,11 @@
    "preco_original": 15.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898305940540.png?tr=w-200&v=20261130141117",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/18c04405-def0-420f-8dc6-137ee2170ac0",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "91b78361-9e3d-41c2-9b09-450f19635e4c",
@@ -1999,7 +2795,11 @@
    "preco_original": 20.69,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898635643500.png?tr=w-200&v=20261201121651",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/91b78361-9e3d-41c2-9b09-450f19635e4c",
+   "quantidade": 0.37,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f3c49451-a7a1-4507-998d-1d8bcd891ece",
@@ -2009,7 +2809,11 @@
    "preco_original": 15.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898305940588.png?tr=w-200&v=20261112213347",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f3c49451-a7a1-4507-998d-1d8bcd891ece",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "a125ebb7-24c3-4f48-a28b-f58b8a14f3c3",
@@ -2019,7 +2823,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896110195162.png?tr=w-200&v=20261201133747",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a125ebb7-24c3-4f48-a28b-f58b8a14f3c3",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "4ecb47a4-4a91-489b-a60c-9c96b0f468b7",
@@ -2029,7 +2837,11 @@
    "preco_original": 11.39,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896110194264.png?tr=w-200&v=20261130205744",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/4ecb47a4-4a91-489b-a60c-9c96b0f468b7",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "d96357de-6573-4425-a803-1210e54cce46",
@@ -2039,7 +2851,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898635644781.png?tr=w-200&v=20261116040244",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d96357de-6573-4425-a803-1210e54cce46",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0b9ea526-46ab-4956-bb37-d5a32adc1ee7",
@@ -2049,7 +2865,11 @@
    "preco_original": 2.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098900208.png?tr=w-200&v=20261207132900",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0b9ea526-46ab-4956-bb37-d5a32adc1ee7",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7cba06a2-d9f5-4b05-879b-8c27a4d54539",
@@ -2059,7 +2879,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896221600760.png?tr=w-200&v=20261207143210",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/7cba06a2-d9f5-4b05-879b-8c27a4d54539",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "81fb6c76-b0a4-4d76-bdae-5286281101de",
@@ -2069,7 +2893,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896221600777.png?tr=w-200&v=20261203141933",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/81fb6c76-b0a4-4d76-bdae-5286281101de",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "d81903d6-7f88-464f-b3e0-d5db979fadf3",
@@ -2079,7 +2907,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896221600784.png?tr=w-200&v=20261112194445",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d81903d6-7f88-464f-b3e0-d5db979fadf3",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "49f5d0f3-7f71-44d0-bf81-21bb216ab4aa",
@@ -2089,7 +2921,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896221600791.png?tr=w-200&v=20261207143210",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/49f5d0f3-7f71-44d0-bf81-21bb216ab4aa",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "897cedd8-deee-420e-9289-b4de0e63e93b",
@@ -2099,7 +2935,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897664130302.png?tr=w-200&v=20261127204517",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/897cedd8-deee-420e-9289-b4de0e63e93b",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "084d95f3-40c5-4093-a839-09fa29d11b3c",
@@ -2109,7 +2949,11 @@
    "preco_original": 2.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098900239.png?tr=w-200&v=20261207143847",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/084d95f3-40c5-4093-a839-09fa29d11b3c",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "96770452-ca93-437e-b785-f1a1ad6fd184",
@@ -2119,7 +2963,11 @@
    "preco_original": 2.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098900215_01.png?tr=w-200&v=20261207132900",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/96770452-ca93-437e-b785-f1a1ad6fd184",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "194f1e03-d7bb-4007-a34f-a15216b277c6",
@@ -2129,7 +2977,11 @@
    "preco_original": 2.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098900222_01.png?tr=w-200&v=20261207132900",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/194f1e03-d7bb-4007-a34f-a15216b277c6",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "a8264dcd-9724-4cc8-9ed3-37c1549bc521",
@@ -2139,7 +2991,11 @@
    "preco_original": 2.85,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891022640007.png?tr=w-200&v=20261201002249",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a8264dcd-9724-4cc8-9ed3-37c1549bc521",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "385b5ef5-055e-4d4f-bbdf-9aea70c99719",
@@ -2149,7 +3005,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897664130036.png?tr=w-200&v=20261127204517",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/385b5ef5-055e-4d4f-bbdf-9aea70c99719",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "cf0d0633-7b38-4ac6-b479-a8972ddd63c6",
@@ -2159,7 +3019,11 @@
    "preco_original": 2.89,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896098900253.png?tr=w-200&v=20261204231757",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/cf0d0633-7b38-4ac6-b479-a8972ddd63c6",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "6ea9548a-58b6-4a95-a8a0-ca1812c5797b",
@@ -2169,7 +3033,11 @@
    "preco_original": 2.85,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891022637007.png?tr=w-200&v=20261119141412",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/6ea9548a-58b6-4a95-a8a0-ca1812c5797b",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "b917a922-0ce0-419b-bdb5-5364e97695d1",
@@ -2179,7 +3047,11 @@
    "preco_original": 11.55,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7894650013502.png?tr=w-200&v=20261201205945",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b917a922-0ce0-419b-bdb5-5364e97695d1",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3f539e46-f4c7-4ac7-aa6e-fa6db65c4e0b",
@@ -2189,7 +3061,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897534826335.png?tr=w-200&v=20261031151326",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3f539e46-f4c7-4ac7-aa6e-fa6db65c4e0b",
+   "quantidade": 0.5,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "2c3f0333-466b-4b75-a536-c96169a06fd8",
@@ -2199,7 +3075,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896102503661.png?tr=w-200&v=20261201133751",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/2c3f0333-466b-4b75-a536-c96169a06fd8",
+   "quantidade": 0.24,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8fc8f4a2-9cd2-4746-872c-4637f4f8740b",
@@ -2209,7 +3089,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7908235000259.png?tr=w-200&v=20261130190435",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8fc8f4a2-9cd2-4746-872c-4637f4f8740b",
+   "quantidade": 0.31,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "384cbd92-74da-4940-8f1a-34dd472662b0",
@@ -2219,7 +3103,11 @@
    "preco_original": 4.29,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896102503814.png?tr=w-200&v=20261201121649",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/384cbd92-74da-4940-8f1a-34dd472662b0",
+   "quantidade": 0.24,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "d5e0cf90-e467-4f8a-8bb6-b4b406b1a22f",
@@ -2229,7 +3117,11 @@
    "preco_original": 2.29,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898930142197.png?tr=w-200&v=20261202205734",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d5e0cf90-e467-4f8a-8bb6-b4b406b1a22f",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "42f7fada-5e9a-40b3-8b8a-3ed51fef83df",
@@ -2239,7 +3131,11 @@
    "preco_original": 2.59,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/486200.png?tr=w-200&v=20261201182002",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/42f7fada-5e9a-40b3-8b8a-3ed51fef83df",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "abf768b0-8bf3-4e89-ab0d-9debad54cf6b",
@@ -2249,7 +3145,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899659900952.png?tr=w-200&v=20261126141938",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/abf768b0-8bf3-4e89-ab0d-9debad54cf6b",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "255e427e-4157-4ebf-8167-3c4beb67f492",
@@ -2259,7 +3159,11 @@
    "preco_original": 2.39,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896292333000.png?tr=w-200&v=20261204231802",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/255e427e-4157-4ebf-8167-3c4beb67f492",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3d1df457-17de-48aa-80a2-3c3e1d3e9247",
@@ -2269,7 +3173,11 @@
    "preco_original": 2.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898366932768.png?tr=w-200&v=20261201181954",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3d1df457-17de-48aa-80a2-3c3e1d3e9247",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "114bdece-9c2e-4513-a3c6-183026f8e978",
@@ -2279,7 +3187,11 @@
    "preco_original": 5.45,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896036099988.png?tr=w-200&v=20261111114114",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/114bdece-9c2e-4513-a3c6-183026f8e978",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9cb03eba-fdcc-412d-ad45-7b4ec00c5a58",
@@ -2289,7 +3201,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896102503838.png?tr=w-200&v=20261030204848",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/9cb03eba-fdcc-412d-ad45-7b4ec00c5a58",
+   "quantidade": 0.24,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "33dddd99-b191-4fe4-b554-92ab0bfb6396",
@@ -2299,7 +3215,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896102503685.png?tr=w-200&v=20261201121651",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/33dddd99-b191-4fe4-b554-92ab0bfb6396",
+   "quantidade": 0.24,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "106c292a-c1b1-4d0d-8e59-0ddf0fc0710d",
@@ -2309,7 +3229,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/484237.png?tr=w-200&v=20261201182002",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/106c292a-c1b1-4d0d-8e59-0ddf0fc0710d",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "53e1b21b-4ecf-4ec9-af14-0fdfaf35dd7c",
@@ -2319,7 +3243,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896036096079.png?tr=w-200&v=20261201181955",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/53e1b21b-4ecf-4ec9-af14-0fdfaf35dd7c",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "32e1ea98-ae6b-47b1-9fd0-9c254723c939",
@@ -2329,7 +3257,11 @@
    "preco_original": 3.09,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7899659901089.png?tr=w-200&v=20261201182002",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/32e1ea98-ae6b-47b1-9fd0-9c254723c939",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "39bd3f31-acfe-44dd-9175-92091ad044a3",
@@ -2339,7 +3271,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896102503692.png?tr=w-200&v=20261201121651",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/39bd3f31-acfe-44dd-9175-92091ad044a3",
+   "quantidade": 0.24,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "972d2b48-7433-4613-bc7b-0bb95b5869eb",
@@ -2349,7 +3285,11 @@
    "preco_original": 2.75,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7894321722016.png?tr=w-200&v=20261207142953",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/972d2b48-7433-4613-bc7b-0bb95b5869eb",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "fb811d8f-d6a1-42c6-83f9-805494fe0165",
@@ -2359,7 +3299,11 @@
    "preco_original": 1.85,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898215151807.png?tr=w-200&v=20261207115750",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/fb811d8f-d6a1-42c6-83f9-805494fe0165",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3931d12c-6c26-4d63-9f64-e0ac8281f6b9",
@@ -2369,7 +3313,11 @@
    "preco_original": 1.49,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891030003016.png?tr=w-200&v=20261201121649",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3931d12c-6c26-4d63-9f64-e0ac8281f6b9",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9b5e641b-26ee-4004-8c1d-e9336ac74cfe",
@@ -2379,7 +3327,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896256602111.png?tr=w-200&v=20261205122013",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/9b5e641b-26ee-4004-8c1d-e9336ac74cfe",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c3cfec09-bde4-485e-9419-b80c9e34fb9f",
@@ -2389,7 +3341,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/44345.png?tr=w-200&v=20261207142826",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c3cfec09-bde4-485e-9419-b80c9e34fb9f",
+   "quantidade": 0.2,
+   "unidade_medida": "L",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e4caecdf-43c3-46b5-b35f-a802452b5ef4",
@@ -2399,7 +3355,11 @@
    "preco_original": 22.85,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892840819170.png?tr=w-200&v=20261202124453",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e4caecdf-43c3-46b5-b35f-a802452b5ef4",
+   "quantidade": 0.75,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f8927432-c184-4a24-b1c3-d98201adda31",
@@ -2409,7 +3369,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896224803090.png?tr=w-200&v=20261202121107",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f8927432-c184-4a24-b1c3-d98201adda31",
+   "quantidade": 0.4,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f31685bc-fdde-4ee9-a6cc-db810922e1fb",
@@ -2419,7 +3383,11 @@
    "preco_original": 11.95,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892840819507.png?tr=w-200&v=20261202115324",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f31685bc-fdde-4ee9-a6cc-db810922e1fb",
+   "quantidade": 0.37,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ad1eecd2-c0ea-4f39-8928-5fe708d5cec4",
@@ -2429,7 +3397,11 @@
    "preco_original": 9.59,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891000379585.png?tr=w-200&v=20261203171411",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ad1eecd2-c0ea-4f39-8928-5fe708d5cec4",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ab1272cf-9b29-4341-9fc0-4af7a1f20429",
@@ -2439,7 +3411,11 @@
    "preco_original": 16.39,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891000412855.png?tr=w-200&v=20261130185603",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ab1272cf-9b29-4341-9fc0-4af7a1f20429",
+   "quantidade": 0.35,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "54240030-9c78-4cf0-9139-ee2770b6ef86",
@@ -2449,7 +3425,11 @@
    "preco_original": 20.59,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7894321220529.png?tr=w-200&v=20261201181956",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/54240030-9c78-4cf0-9139-ee2770b6ef86",
+   "quantidade": 0.7,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "ac27169e-2fda-4638-9c32-6fbebfdf2a70",
@@ -2459,7 +3439,11 @@
    "preco_original": 4.99,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898080640772.10.png?tr=w-200&v=20261204180856",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ac27169e-2fda-4638-9c32-6fbebfdf2a70",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c23ac357-712d-48ba-9136-02d20c3597d4",
@@ -2469,7 +3453,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896224836098.png?tr=w-200&v=20261115040344",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c23ac357-712d-48ba-9136-02d20c3597d4",
+   "quantidade": 0.7,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "7a1a7193-ea93-4ed1-b1f0-dd273c878e0c",
@@ -2479,7 +3467,11 @@
    "preco_original": 13.95,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892840819798.png?tr=w-200&v=20261201182001",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/7a1a7193-ea93-4ed1-b1f0-dd273c878e0c",
+   "quantidade": 0.48,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "99d6f493-467d-435e-9d05-11ee9a367247",
@@ -2489,7 +3481,11 @@
    "preco_original": 29.19,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7892840814137.png?tr=w-200&v=20261201112803",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/99d6f493-467d-435e-9d05-11ee9a367247",
+   "quantidade": 1.02,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "3cb431aa-e4eb-4358-bc41-c26d50aa881f",
@@ -2499,7 +3495,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898930906065.png?tr=w-200&v=20261128140313",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3cb431aa-e4eb-4358-bc41-c26d50aa881f",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "824885e0-1b06-4770-b24f-e23b6fcf68b3",
@@ -2509,7 +3509,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896304100415.png?tr=w-200&v=20261128140313",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/824885e0-1b06-4770-b24f-e23b6fcf68b3",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "47d61698-05cf-4fe7-ad5a-75e257bf3e73",
@@ -2519,7 +3523,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897314911428.png?tr=w-200&v=20261128140312",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/47d61698-05cf-4fe7-ad5a-75e257bf3e73",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "a13763ff-ed3b-4057-8759-f32ae71e045b",
@@ -2529,7 +3537,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898930906058.png?tr=w-200&v=20261112211121",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a13763ff-ed3b-4057-8759-f32ae71e045b",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "dc0f19b7-7f69-4730-8804-c9d5583e9a8b",
@@ -2539,7 +3551,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896304100996.png?tr=w-200&v=20260928185256",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/dc0f19b7-7f69-4730-8804-c9d5583e9a8b",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "8a3431d2-ba79-4a3e-9ffd-797156fc5ea1",
@@ -2549,7 +3565,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896304100149.png?tr=w-200&v=20261002141638",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8a3431d2-ba79-4a3e-9ffd-797156fc5ea1",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "0360fa7d-bb95-4733-8be5-15e9365662cc",
@@ -2559,7 +3579,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896304103492.png?tr=w-200&v=20260928185257",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0360fa7d-bb95-4733-8be5-15e9365662cc",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "cfabccac-1a27-47c0-bfcc-fbda1d8074cb",
@@ -2569,7 +3593,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896304103409.png?tr=w-200&v=20260928185257",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/cfabccac-1a27-47c0-bfcc-fbda1d8074cb",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9c2f7f49-e1e1-4117-abbf-cc0d1de18533",
@@ -2579,7 +3607,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/Ovos_Vermelhos_Avine_10x1.png?tr=w-200&v=20260928185256",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/9c2f7f49-e1e1-4117-abbf-cc0d1de18533",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "9f93109d-d540-4ab4-b353-25477d8fc94b",
@@ -2589,7 +3621,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898705410186.png?tr=w-200&v=20261111174320",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/9f93109d-d540-4ab4-b353-25477d8fc94b",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "51d10943-4f11-4f9a-8793-d5ffa867ec50",
@@ -2599,7 +3635,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897314911404.png?tr=w-200&v=20261007123758",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/51d10943-4f11-4f9a-8793-d5ffa867ec50",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "e1ccca5d-fa8a-46dd-b496-6a7e9f3d47c7",
@@ -2609,7 +3649,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898959029981.png?tr=w-200&v=20261007123759",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/e1ccca5d-fa8a-46dd-b496-6a7e9f3d47c7",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "89e82f78-56f7-4fb3-a594-b38e7e3dbc70",
@@ -2619,7 +3663,11 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896304100279.png?tr=w-200&v=20261009183317",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/89e82f78-56f7-4fb3-a594-b38e7e3dbc70",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "c9e9ed27-49b5-4313-8206-24a193130bbc",
@@ -2629,7 +3677,11 @@
    "preco_original": 9.79,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896304100934.png?tr=w-200&v=20261009183317",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c9e9ed27-49b5-4313-8206-24a193130bbc",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
   },
   {
    "id": "f360c6c9-669e-4d9a-9bd7-d15a0f27111d",
@@ -2639,7 +3691,641 @@
    "preco_original": null,
    "disponivel": true,
    "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7897314900057.png?tr=w-200&v=20250224131319",
-   "url": null
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f360c6c9-669e-4d9a-9bd7-d15a0f27111d",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "bb722080-4314-4196-b706-c5358bc378a1",
+   "nome": "Banana Prata",
+   "marca": "Y De Lima Silva Neto",
+   "preco": 8.79,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001632.png?tr=w-200&v=20261201133743",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/bb722080-4314-4196-b706-c5358bc378a1",
+   "quantidade": 1.1,
+   "unidade_medida": "kg",
+   "preco_unitario": 7.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "31b480c0-8e05-4d2b-a3d8-08249e3656fc",
+   "nome": "Banana Passas Excelência",
+   "marca": "Hortifrut Cd",
+   "preco": 17.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898928926631.png?tr=w-200&v=20261117203852",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/31b480c0-8e05-4d2b-a3d8-08249e3656fc",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "cc7befd8-7c17-4316-9063-622933438578",
+   "nome": "Banana Maçã",
+   "marca": "Y De Lima Silva Neto",
+   "preco": 9.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001637.png?tr=w-200&v=20261117203844",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/cc7befd8-7c17-4316-9063-622933438578",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 9.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "41361fc0-d5de-428a-9459-0f1550544ab9",
+   "nome": "Banana Passas",
+   "marca": "Arte Vida",
+   "preco": 20.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000002963.png?tr=w-200&v=20240917191540",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/41361fc0-d5de-428a-9459-0f1550544ab9",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": 104.5,
+   "peso_variavel": true
+  },
+  {
+   "id": "a9fe0f58-95c7-4ee7-94ba-5e34328551ff",
+   "nome": "Banana Nanica",
+   "marca": "Y De Lima Silva Neto",
+   "preco": 7.69,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000005043.png?tr=w-200&v=20261123210122",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a9fe0f58-95c7-4ee7-94ba-5e34328551ff",
+   "quantidade": 1.1,
+   "unidade_medida": "kg",
+   "preco_unitario": 6.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "87dd07b5-9036-4a57-be9d-07d1013e35d5",
+   "nome": "Banana Comprida Terra",
+   "marca": "Y De Lima Silva Neto",
+   "preco": 11.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000006561.png?tr=w-200&v=20260915120818",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/87dd07b5-9036-4a57-be9d-07d1013e35d5",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 11.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "a2f42a7e-83bb-415b-ab14-2c7bb7f393da",
+   "nome": "Banana Passas Ricco 150g",
+   "marca": "Hortifrut Cd",
+   "preco": 13.99,
+   "preco_original": 15.15,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898663630169.png?tr=w-200&v=20261111174307",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/a2f42a7e-83bb-415b-ab14-2c7bb7f393da",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "048d45c8-1242-41dd-bff2-2de71ed2f742",
+   "nome": "Banana Chips Excelencia Selects 50g",
+   "marca": "Excelencia Selects",
+   "preco": 12.59,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898671243276.png?tr=w-200&v=20260814205617",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/048d45c8-1242-41dd-bff2-2de71ed2f742",
+   "quantidade": 0.05,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "711cc991-3dd7-4275-8f9a-9ad4529d44f0",
+   "nome": "Nestlé Ninho® Iogurte Polpa de Morango, Salada de Frutas,  Maçã e Banana 540G com 6 unidades",
+   "marca": "Ninho",
+   "preco": 10.95,
+   "preco_original": 13.25,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891000261026_1.png?tr=w-200&v=20261112112130",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/711cc991-3dd7-4275-8f9a-9ad4529d44f0",
+   "quantidade": 0.54,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "ea6860e7-8263-4535-a84f-7c8bffd106bc",
+   "nome": "Biscoito Rosquinha Rancheiro Banana com Canela 300g",
+   "marca": "Rancheiro",
+   "preco": 4.49,
+   "preco_original": 4.59,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896253401861.png?tr=w-200&v=20261205111441",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ea6860e7-8263-4535-a84f-7c8bffd106bc",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "d583b891-1d0b-46bd-8dad-303b3d5b6711",
+   "nome": "Iogurte Integral Morango + Banana e Maçã Betânia Kids Bandeja 540g 6 Unidades",
+   "marca": "Betania",
+   "preco": 10.65,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898403782721.png?tr=w-200&v=20261110163626",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d583b891-1d0b-46bd-8dad-303b3d5b6711",
+   "quantidade": null,
+   "unidade_medida": null,
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "d2b32c11-935a-4b6f-ac38-ff4f03d113cb",
+   "nome": "Barra de Cereal Sabor Banana com Mel",
+   "marca": "Kobber",
+   "preco": 1.59,
+   "preco_original": 1.99,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891772156230.png?tr=w-200&v=20261023122727",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d2b32c11-935a-4b6f-ac38-ff4f03d113cb",
+   "quantidade": 0.02,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "d7963d3a-0c3b-42ea-ae9f-722a7e7b2461",
+   "nome": "Barra De Cereal Nutry Aveia E Banana Com Mel 22g",
+   "marca": "Nutry",
+   "preco": 1.99,
+   "preco_original": 2.35,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891331010508.png?tr=w-200&v=20261202121832",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d7963d3a-0c3b-42ea-ae9f-722a7e7b2461",
+   "quantidade": 0.022,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "40540bf0-b6e2-44cc-b29f-d527edee929b",
+   "nome": "Petit Suisse Danoninho Morango, Banana e Maçã-Verde 320g",
+   "marca": "Danoninho",
+   "preco": 12.99,
+   "preco_original": 15.45,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891025109884.png?tr=w-200&v=20261030204807",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/40540bf0-b6e2-44cc-b29f-d527edee929b",
+   "quantidade": 0.32,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "b1835b19-f150-4af6-abff-aead2b0391cc",
+   "nome": "Barra de Banana e Morango Supino Zero 24g",
+   "marca": "Supino",
+   "preco": 2.89,
+   "preco_original": 3.29,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896798603539.png?tr=w-200&v=20261201133751",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/b1835b19-f150-4af6-abff-aead2b0391cc",
+   "quantidade": 0.024,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "65c47536-707e-4d3c-888e-9d5a190f464f",
+   "nome": "Queijo Mussarela Cruzilia Kg",
+   "marca": "Cruzilia",
+   "preco": 16.48,
+   "preco_original": 17.8,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/00000000419578-01.png?tr=w-200&v=20241010141726",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/65c47536-707e-4d3c-888e-9d5a190f464f",
+   "quantidade": 0.22,
+   "unidade_medida": "kg",
+   "preco_unitario": 74.91,
+   "peso_variavel": true
+  },
+  {
+   "id": "af92294f-aefa-4e1f-bab8-23f913b87fc4",
+   "nome": "Queijo Mussarela Galbani Fatiado 150g",
+   "marca": "Galbani",
+   "preco": 18.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891097105739.png?tr=w-200&v=20261125133429",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/af92294f-aefa-4e1f-bab8-23f913b87fc4",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "8f3eb839-655e-47d5-828f-1a7f69774067",
+   "nome": "Queijo Mussarela Galbani Fatiado 300g",
+   "marca": "Galbani",
+   "preco": 29.99,
+   "preco_original": 41.99,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891097105746.png?tr=w-200&v=20261125133429",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8f3eb839-655e-47d5-828f-1a7f69774067",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "dfb23da2-4c33-4146-935d-7051ef59155f",
+   "nome": "Queijo Mussarela Fatiado Polenghi 150g",
+   "marca": "Polenghi",
+   "preco": 15.29,
+   "preco_original": 18.39,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7891143020399.png?tr=w-200&v=20260402161757",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/dfb23da2-4c33-4146-935d-7051ef59155f",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "d6185012-7406-477b-80a8-cd6af6cdf626",
+   "nome": "Queijo Mussarela Fatiado Président ",
+   "marca": "Presidente",
+   "preco": 13.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898955617526.png?tr=w-200&v=20261125133426",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/d6185012-7406-477b-80a8-cd6af6cdf626",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "008edec3-019e-476e-bc06-a114384a77e1",
+   "nome": "Queijo Mozzarella de Búfala Zero Lactose Bom Destino",
+   "marca": "Bom Destino",
+   "preco": 26.1,
+   "preco_original": 26.94,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/00000000537139.png?tr=w-200&v=20250806175435",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/008edec3-019e-476e-bc06-a114384a77e1",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": 87.0,
+   "peso_variavel": true
+  },
+  {
+   "id": "c808a7e1-f291-49b7-804a-9d7bd2c9fa0b",
+   "nome": "Queijo Prato Fatiado Tirolez",
+   "marca": "Tirolez",
+   "preco": 15.99,
+   "preco_original": 16.79,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7896030520204.png?tr=w-200&v=20250515015833",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c808a7e1-f291-49b7-804a-9d7bd2c9fa0b",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "eedc24c4-f317-48f0-a8a1-45c9c34fa384",
+   "nome": "Queijo Mozzarella Búfala Zero Lactose Bom Destino 160g",
+   "marca": "Bom Destino",
+   "preco": 37.09,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898130990666.png?tr=w-200&v=20250515014050",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/eedc24c4-f317-48f0-a8a1-45c9c34fa384",
+   "quantidade": 0.16,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "78ce903f-0547-43ca-98bd-9294f97d3407",
+   "nome": "Queijo Prato Fatiado Président",
+   "marca": "Presidente",
+   "preco": 13.99,
+   "preco_original": 14.29,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7898955617519.png?tr=w-200&v=20261125133426",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/78ce903f-0547-43ca-98bd-9294f97d3407",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "0f41d012-2d2d-45e0-b1b3-ac471a63c467",
+   "nome": "Queijo Mussarela Fatiado La Paulina 150g",
+   "marca": "Fornecedores Divs",
+   "preco": 12.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/queijo_fatiado..png?tr=w-200&v=20261204210229",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/0f41d012-2d2d-45e0-b1b3-ac471a63c467",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "8e89c160-0d13-4b61-a2a7-7f310a463e07",
+   "nome": "Queijo Mussarela Mandaká Fatiado 150g",
+   "marca": "Bethe",
+   "preco": 12.9,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7000003166591.png?tr=w-200&v=20261124210227",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/8e89c160-0d13-4b61-a2a7-7f310a463e07",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "fe27353f-71c8-4ce7-9701-0af8d495c8a5",
+   "nome": "Queijo Mussarela La Paulina Fatiado 300g",
+   "marca": "Arge",
+   "preco": 19.9,
+   "preco_original": 20.25,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/00000000471528.png?tr=w-200&v=20260807131725",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/fe27353f-71c8-4ce7-9701-0af8d495c8a5",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "9f687572-dd02-414e-bd6c-75dc5d138758",
+   "nome": "Queijo Mussarela Fatiado Mandaka 300g",
+   "marca": "Fornecedores Divs",
+   "preco": 19.9,
+   "preco_original": 22.19,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7000005993737.png?tr=w-200&v=20260323163046",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/9f687572-dd02-414e-bd6c-75dc5d138758",
+   "quantidade": 0.3,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "098fc18f-3935-4fe1-9427-d56a219929af",
+   "nome": "Queijo Mussarela Fatiado Tregar 150g",
+   "marca": "Fornecedores Divs",
+   "preco": 12.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/7000005357614.png?tr=w-200&v=20261123114148",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/098fc18f-3935-4fe1-9427-d56a219929af",
+   "quantidade": 0.15,
+   "unidade_medida": "kg",
+   "preco_unitario": null,
+   "peso_variavel": false
+  },
+  {
+   "id": "c27c155a-6339-4a56-82dd-97ef6924e2b7",
+   "nome": "Queijo Mussarela Zero Lactose Vale do Leite",
+   "marca": "Vale Do Leite",
+   "preco": 14.58,
+   "preco_original": 18.8,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000568114.png?tr=w-200&v=20251002133421",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/c27c155a-6339-4a56-82dd-97ef6924e2b7",
+   "quantidade": 0.2,
+   "unidade_medida": "kg",
+   "preco_unitario": 72.9,
+   "peso_variavel": true
+  },
+  {
+   "id": "6f04f84b-c3fc-452f-a868-53c3449171aa",
+   "nome": "Filé Mignon sem Cordão",
+   "marca": "Eldorado",
+   "preco": 129.99,
+   "preco_original": 158.59,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000009598.png?tr=w-200&v=20261125142704",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/6f04f84b-c3fc-452f-a868-53c3449171aa",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 129.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "ea17bba4-9b22-439c-bccc-5a3bc6bd4ffd",
+   "nome": "Bife de Picanha",
+   "marca": "Fornecedores Divs",
+   "preco": 46.49,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001159.png?tr=w-200&v=20261016205005",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/ea17bba4-9b22-439c-bccc-5a3bc6bd4ffd",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": 92.98,
+   "peso_variavel": true
+  },
+  {
+   "id": "84b5b626-7a78-4ae1-bae5-8f83e9649912",
+   "nome": "Picanha Grill Fatiada Bovina",
+   "marca": "Fornecedores Divs",
+   "preco": 89.69,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001156.png?tr=w-200&v=20261016204812",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/84b5b626-7a78-4ae1-bae5-8f83e9649912",
+   "quantidade": 1.3,
+   "unidade_medida": "kg",
+   "preco_unitario": 68.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "7fb96552-6033-4ef9-a92b-77b4354c341e",
+   "nome": "Costelinha com Filé Bovino",
+   "marca": "Fornecedores Divs",
+   "preco": 39.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000009967.png?tr=w-200&v=20261016205013",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/7fb96552-6033-4ef9-a92b-77b4354c341e",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 39.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "2820ccb5-c127-4384-9604-24aea857fd92",
+   "nome": "Carne Moída De 1ª  Bovina",
+   "marca": "Fornecedores Divs",
+   "preco": 55.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001123.png?tr=w-200&v=20261016204557",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/2820ccb5-c127-4384-9604-24aea857fd92",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 55.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "07bdf8b5-d5d1-405d-aa1b-26c311ecb80d",
+   "nome": "Costela PA Bovina",
+   "marca": "Eldorado",
+   "preco": 26.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000007070.png?tr=w-200&v=20261202204850",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/07bdf8b5-d5d1-405d-aa1b-26c311ecb80d",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 26.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "45b0b445-8b87-4a4c-a6c2-9bb241405912",
+   "nome": "Costela PA Bovina",
+   "marca": "Fornecedores Divs",
+   "preco": 26.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000009090.png?tr=w-200&v=20261202204850",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/45b0b445-8b87-4a4c-a6c2-9bb241405912",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 26.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "31e93560-128b-4568-8898-3cbc6bbc1c98",
+   "nome": "Patinho Bovino",
+   "marca": "Eldorado",
+   "preco": 55.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000009599.png?tr=w-200&v=20261125142704",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/31e93560-128b-4568-8898-3cbc6bbc1c98",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 55.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "07e8492b-5076-4e4b-843c-de0a58546ebe",
+   "nome": "Chã de Fora Bovino",
+   "marca": "Eldorado",
+   "preco": 49.99,
+   "preco_original": 51.99,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000009601.png?tr=w-200&v=20261125142704",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/07e8492b-5076-4e4b-843c-de0a58546ebe",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 49.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "3c32c224-c872-4590-8bcd-b7528d9a5eb2",
+   "nome": "Bife Carioca Bovino",
+   "marca": "Fornecedores Divs",
+   "preco": 26.0,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001098.png?tr=w-200&v=20261018105546",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3c32c224-c872-4590-8bcd-b7528d9a5eb2",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": 52.0,
+   "peso_variavel": true
+  },
+  {
+   "id": "09e8b823-3e40-4b13-8c38-b6bc839e3c44",
+   "nome": "Bife à Rolê",
+   "marca": "Fornecedores Divs",
+   "preco": 26.0,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001112.png?tr=w-200&v=20261016204513",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/09e8b823-3e40-4b13-8c38-b6bc839e3c44",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": 52.0,
+   "peso_variavel": true
+  },
+  {
+   "id": "f8ad7391-19d2-48dd-a73c-d72c9e238410",
+   "nome": "Bife a Mineira",
+   "marca": "Fornecedores Divs",
+   "preco": 28.0,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001180.png?tr=w-200&v=20261016205050",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/f8ad7391-19d2-48dd-a73c-d72c9e238410",
+   "quantidade": 0.5,
+   "unidade_medida": "kg",
+   "preco_unitario": 56.0,
+   "peso_variavel": true
+  },
+  {
+   "id": "28379539-c9e4-4bf5-bf90-a7b77e4a0131",
+   "nome": "Assado Americano",
+   "marca": "Fornecedores Divs",
+   "preco": 55.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001082.png?tr=w-200&v=20261016204125",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/28379539-c9e4-4bf5-bf90-a7b77e4a0131",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 55.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "bf826e89-9a25-49c6-bec3-37cbc1958e8b",
+   "nome": "Assado Especial Bovino",
+   "marca": "Fornecedores Divs",
+   "preco": 38.99,
+   "preco_original": 41.9,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001083.png?tr=w-200&v=20261110204041",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/bf826e89-9a25-49c6-bec3-37cbc1958e8b",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 38.99,
+   "peso_variavel": true
+  },
+  {
+   "id": "3986c6c5-f458-4d13-a787-da1bab0646dd",
+   "nome": "Carne Salgada de Coxão Duro",
+   "marca": "Fornecedores Divs",
+   "preco": 55.99,
+   "preco_original": null,
+   "disponivel": true,
+   "imagem": "https://ik.imagekit.io/glm5kjz1tud/products/None/0000000001382.png?tr=w-200&v=20261027204947",
+   "url": "https://mateusmais.com.br/produtos/2857c51e-ffc9-4365-b39a-0156cfc032b9/3986c6c5-f458-4d13-a787-da1bab0646dd",
+   "quantidade": 1.0,
+   "unidade_medida": "kg",
+   "preco_unitario": 55.99,
+   "peso_variavel": true
   }
  ]
 }

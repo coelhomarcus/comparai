@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparaí: painel de controle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="icon" href="/comum/marca/simbolo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/comum/base.css">
+  <link rel="stylesheet" href="painel.css">
+</head>
+<body>
+  <header class="topo">
+    <div>
+      <h1><span class="marca-nome logotipo" aria-hidden="true">compara<span class="logotipo-i">ı</span></span><span class="visualmente-oculto">Comparaí:</span> <span class="topo-titulo">Painel de controle</span></h1>
+      <p>Simule falhas nos serviços e acompanhe timeout, novas tentativas e circuit breaker em tempo real.</p>
+    </div>
+    <div class="topo-acoes">
+      <a id="link-cliente" class="botao-secundario" href="#" target="_blank" rel="noopener">Abrir o site do cliente</a>
+      <button type="button" id="normalizar" class="botao-principal">Normalizar tudo</button>
+    </div>
+  </header>
+
+  <div id="aviso" class="aviso" hidden></div>
+
+  <section class="secao" aria-labelledby="titulo-caixas">
+    <div class="secao-cabecalho">
+      <h2 id="titulo-caixas">Serviços</h2>
+      <p class="legenda">
+        <span class="item-legenda"><span class="luz luz-fechado"></span> circuito fechado</span>
+        <span class="item-legenda"><span class="luz luz-meio_aberto"></span> meio-aberto (teste)</span>
+        <span class="item-legenda"><span class="luz luz-aberto"></span> aberto (bloqueando)</span>
+        <span class="item-legenda"><span class="luz luz-fora"></span> processo fora do ar</span>
+      </p>
+    </div>
+    <ol id="lista-caixas" class="lista-caixas"></ol>
+  </section>
+
+  <div class="secao colunas">
+    <div class="coluna-esquerda">
+      <section class="cartao" aria-labelledby="titulo-ultima">
+        <h2 id="titulo-ultima">Última busca</h2>
+        <div id="ultima-busca"><p class="apagado">Nenhuma busca ainda. Faça uma no site do cliente.</p></div>
+      </section>
+      <section class="cartao" aria-labelledby="titulo-config">
+        <h2 id="titulo-config">Parâmetros em uso</h2>
+        <dl id="config" class="config"></dl>
+      </section>
+    </div>
+
+    <section class="cartao registro" aria-labelledby="titulo-registro">
+      <div class="registro-cabecalho">
+        <h2 id="titulo-registro">Registro de chamadas</h2>
+        <label class="filtro">Serviço
+          <select id="filtro-servico"><option value="">todos</option></select>
+        </label>
+        <button type="button" id="limpar-registro" class="link">Limpar</button>
+      </div>
+      <ol id="eventos" class="eventos"></ol>
+    </section>
+  </div>
+
+  <template id="tpl-caixa">
+    <li class="caixa">
+      <div class="caixa-topo">
+        <span class="caixa-numero"></span>
+        <h3 class="caixa-nome"></h3>
+        <span class="luz"></span>
+      </div>
+      <p class="caixa-estado"></p>
+      <p class="caixa-detalhe"></p>
+      <dl class="metricas"></dl>
+      <div class="controles">
+        <div class="modos" role="group" aria-label="Modo de falha">
+          <button type="button" data-modo="normal">Normal</button>
+          <button type="button" data-modo="indisponivel">Fora do ar</button>
+          <button type="button" data-modo="sem_resposta">Sem resposta</button>
+          <button type="button" data-modo="intermitente">Instável</button>
+        </div>
+        <label class="atraso">Atraso <output>0 ms</output>
+          <input type="range" min="0" max="8000" step="250" value="0">
+        </label>
+        <label class="temporaria"><input type="checkbox"> Voltar ao normal após 20 s</label>
+        <button type="button" class="link resetar-circuito">Fechar o disjuntor manualmente</button>
+      </div>
+    </li>
+  </template>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

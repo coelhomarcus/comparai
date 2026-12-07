@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Comparaí</title>
+  <rect width="64" height="64" rx="15" fill="#ffd31a"/>
+  <!-- o "í" de Comparaí, centrado no quadrado -->
+  <g fill="#17201c" transform="translate(32 32) scale(0.92) translate(-36.2 -29.3)">
+    <!-- haste -->
+    <rect x="23" y="31" width="15" height="23" rx="4"/>
+    <!-- acento agudo em forma de etiqueta de preço, com o furo do barbante -->
+    <path fill-rule="evenodd" transform="translate(25 25) rotate(-36)"
+          d="M0 0 L7 -7 H22 a3 3 0 0 1 3 3 V4 a3 3 0 0 1 -3 3 H7 Z M7.6 0 a2.5 2.5 0 1 0 0.01 0 Z"/>
+  </g>
+</svg>

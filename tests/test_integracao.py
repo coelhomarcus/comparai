@@ -127,7 +127,7 @@ async def test_circuit_breaker_abre_bloqueia_e_recupera(sistema):
     assert s4["status"] == "sucesso" and s4["circuito"] == "fechado"
     assert (await admin.get("/admin/falhas")).json()["estatisticas"]["requisicoes"] == feitas + 1
 
-    eventos = (await cliente.get("/api/eventos")).json()
+    eventos = (await cliente.get("/api/admin/eventos")).json()
     transicoes = [(e["de"], e["para"]) for e in eventos if e["tipo"] == "circuito"]
     assert transicoes == [("fechado", "aberto"), ("aberto", "meio_aberto"), ("meio_aberto", "fechado")]
     await admin.aclose()
@@ -153,16 +153,38 @@ async def test_recuperacao_sem_reiniciar_backend(sistema):
 
 async def test_painel_de_servicos_e_proxy_de_falhas(sistema):
     cliente, _, roteador = sistema
-    resp = await cliente.put("/api/servicos/s1/falhas", json={"modo": "intermitente", "taxa_erro": 1})
+    resp = await cliente.put("/api/admin/servicos/s1/falhas", json={"modo": "intermitente", "taxa_erro": 1})
     assert resp.status_code == 200 and resp.json()["falha"]["modo"] == "intermitente"
     roteador.desligados.add(INFOS["s2"].porta)
-    situacao = {s["id"]: s for s in (await cliente.get("/api/servicos")).json()}
+    situacao = {s["id"]: s for s in (await cliente.get("/api/admin/servicos")).json()}
     assert situacao["s1"]["falha"]["modo"] == "intermitente"
     assert situacao["s2"]["processo"] == "fora_do_ar"
-    assert (await cliente.put("/api/servicos/s2/falhas", json={})).status_code == 502
+    assert (await cliente.put("/api/admin/servicos/s2/falhas", json={})).status_code == 502
 
 
 async def test_buscas_simultaneas(sistema):
     cliente, _, _ = sistema
     respostas = await asyncio.gather(*(buscar(cliente) for _ in range(20)))
     assert all(r["resumo"]["responderam"] == 4 for r in respostas)
+
+
+async def test_api_do_cliente_separada_da_administrativa(sistema):
+    cliente, _, _ = sistema
+    mercados = (await cliente.get("/api/mercados")).json()
+    assert [m["id"] for m in mercados] == IDS and all("cor" in m for m in mercados)
+    r = await buscar(cliente)
+    assert all("cor" in s for s in r["servicos"])
+    # rotas antigas não existem mais: o controle de falhas só está sob /api/admin
+    assert (await cliente.get("/api/servicos")).status_code == 404
+    assert (await cliente.put("/api/servicos/s1/falhas", json={})).status_code == 404
+
+
+async def test_normalizar_tudo(sistema):
+    cliente, servicos, _ = sistema
+    await cliente.put("/api/admin/servicos/s1/falhas", json={"modo": "indisponivel"})
+    for _ in range(3):
+        await buscar(cliente, fallback="false")
+    assert (await cliente.post("/api/admin/servicos/normalizar")).json() == {sid: "normal" for sid in IDS}
+    situacao = {s["id"]: s for s in (await cliente.get("/api/admin/servicos")).json()}
+    assert situacao["s1"]["falha"]["modo"] == "normal" and situacao["s1"]["circuito"]["estado"] == "fechado"
+    assert status_de(await buscar(cliente), "s1")["status"] == "sucesso"

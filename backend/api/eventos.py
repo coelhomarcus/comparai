@@ -1,4 +1,4 @@
-"""Registro de eventos (falhas, tempos, retries, circuito) e métricas agregadas."""
+"""API administrativa: registro de eventos (falhas, tempos, retries, circuito) e métricas."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from typing import Any
 
 from fastapi import APIRouter, Query, Request
 
-router = APIRouter(prefix="/api", tags=["eventos"])
+router = APIRouter(prefix="/api/admin", tags=["painel: eventos"])
 
 
 @router.get("/eventos")
@@ -37,7 +37,7 @@ def _percentil(valores: list[float], p: float) -> float | None:
 
 @router.get("/metricas")
 async def metricas(request: Request) -> dict[str, Any]:
-    """Resumo por serviço das tentativas registradas desde o último ``DELETE /api/eventos``."""
+    """Resumo por serviço das tentativas registradas desde o último ``DELETE /api/admin/eventos``."""
     por_servico: dict[str, dict[str, Any]] = defaultdict(lambda: defaultdict(int))
     tempos: dict[str, list[float]] = defaultdict(list)
     for e in request.app.state.eventos.todos():

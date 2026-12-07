@@ -84,7 +84,7 @@ def create_app(
         eventos.fechar()
 
     app = FastAPI(
-        title="Market Sync – Backend",
+        title="Comparaí – Backend",
         description="Agregador de preços de supermercados com timeout, retry e circuit breaker.",
         version="2.0",
         lifespan=lifespan,
@@ -101,7 +101,7 @@ def create_app(
     async def health() -> dict:
         return {"status": "ok"}
 
-    @app.get("/api/config", tags=["status"])
+    @app.get("/api/admin/config", tags=["painel: eventos"])
     async def ver_config() -> dict:
         return {k: v for k, v in config.__dict__.items() if k != "arquivo_eventos"}
 

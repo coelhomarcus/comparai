@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sobe o sistema inteiro: 4 serviços + backend + frontend, cada um no seu processo.
+"""Sobe o sistema inteiro: 4 serviços + backend + site do cliente + painel, cada um no seu processo.
 
     python start.py                  # API real com snapshot de reserva
     python start.py --fonte snapshot # tudo offline (sem internet)
@@ -33,7 +33,7 @@ def _repassar_saida(nome: str, cor: str, proc: subprocess.Popen) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--fonte", choices=["auto", "ao_vivo", "snapshot"], default="auto")
-    parser.add_argument("--sem-frontend", action="store_true")
+    parser.add_argument("--sem-frontend", action="store_true", help="não sobe o site do cliente nem o painel")
     args = parser.parse_args()
 
     env = {**os.environ, "PYTHONUNBUFFERED": "1"}
@@ -42,7 +42,8 @@ def main() -> None:
     ]
     comandos.append(("backend", [sys.executable, "-m", "backend"]))
     if not args.sem_frontend:
-        comandos.append(("frontend", [sys.executable, "-m", "frontend"]))
+        comandos.append(("cliente", [sys.executable, "-m", "frontend", "cliente"]))
+        comandos.append(("painel", [sys.executable, "-m", "frontend", "painel"]))
 
     processos: list[subprocess.Popen] = []
     for i, (nome, cmd) in enumerate(comandos):
@@ -55,8 +56,9 @@ def main() -> None:
         if nome == "backend":
             time.sleep(0.5)
 
-    print(f"\n  Frontend: http://127.0.0.1:{settings.FRONTEND_PORT}")
-    print(f"  Backend:  http://127.0.0.1:{settings.BACKEND_PORT}/docs")
+    print(f"\n  Site do cliente:    http://127.0.0.1:{settings.FRONTEND_PORT}")
+    print(f"  Painel de controle: http://127.0.0.1:{settings.PAINEL_PORT}")
+    print(f"  Backend (API):      http://127.0.0.1:{settings.BACKEND_PORT}/docs")
     print("  Ctrl+C encerra tudo.\n", flush=True)
 
     def encerrar(*_: object) -> None:

@@ -39,10 +39,11 @@ class ServiceInfo:
 SERVICES: dict[str, ServiceInfo] = {
     s.id: s
     for s in (
-        ServiceInfo("atacadao", "Atacadão", 5001, "#f26a21"),
+        # Cores tiradas dos logos de cada site.
+        ServiceInfo("atacadao", "Atacadão", 5001, "#f15a22"),
         ServiceInfo("carrefour", "Carrefour", 5002, "#1e5bc6"),
-        ServiceInfo("mateus", "Mateus", 5003, "#d71920"),
-        ServiceInfo("paodeacucar", "Pão de Açúcar", 5004, "#2e9e44"),
+        ServiceInfo("mateus", "Mateus", 5003, "#ed1c24"),
+        ServiceInfo("paodeacucar", "Pão de Açúcar", 5004, "#639b40"),
     )
 }
 
@@ -51,7 +52,8 @@ SERVICES: dict[str, ServiceInfo] = {
 # ---------------------------------------------------------------------------
 BACKEND_HOST = os.getenv("BACKEND_HOST", "127.0.0.1")
 BACKEND_PORT = _env_int("BACKEND_PORT", 8000)
-FRONTEND_PORT = _env_int("FRONTEND_PORT", 8080)
+FRONTEND_PORT = _env_int("FRONTEND_PORT", 8080)  # site do cliente
+PAINEL_PORT = _env_int("PAINEL_PORT", 8081)  # painel de controle (falhas, circuitos, registro)
 
 # ---------------------------------------------------------------------------
 # Serviço -> API real do supermercado

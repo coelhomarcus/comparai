@@ -1,7 +1,13 @@
-"""``python -m frontend`` – serve a interface Web (arquivos estáticos) em um processo próprio.
+"""Servidores estáticos das duas interfaces Web, cada uma no seu processo.
 
-O frontend é independente do backend: só HTML, CSS e JavaScript, que falam com
-o backend via REST/JSON (``http://<host>:8000`` por padrão, ou ``?backend=URL``).
+    python -m frontend cliente   # site do cliente: buscar e comparar preços (porta 8080)
+    python -m frontend painel    # painel de controle: falhas, circuitos, registro (porta 8081)
+
+As duas são só HTML, CSS e JavaScript e falam com o backend via REST/JSON
+(``http://<host>:8000`` por padrão, ou ``?backend=URL``). O cliente usa apenas
+a API pública (``/api/busca``, ``/api/mercados``); o painel usa a API
+administrativa (``/api/admin/...``). Arquivos em ``frontend/comum/`` são
+servidos às duas em ``/comum/``.
 """
 
 from __future__ import annotations
@@ -14,7 +20,8 @@ from pathlib import Path
 
 from common import settings
 
-PUBLIC = Path(__file__).resolve().parent / "public"
+RAIZ = Path(__file__).resolve().parent
+APPS = {"cliente": settings.FRONTEND_PORT, "painel": settings.PAINEL_PORT}
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -24,6 +31,12 @@ class Handler(SimpleHTTPRequestHandler):
     def end_headers(self) -> None:
         self.send_header("Cache-Control", "no-store")
         super().end_headers()
+
+    def translate_path(self, path: str) -> str:
+        # /comum/... vem da pasta compartilhada; o resto, da pasta da interface.
+        if path.startswith("/comum/"):
+            return str(RAIZ / "comum" / Path(path.split("?", 1)[0]).relative_to("/comum"))
+        return super().translate_path(path)
 
 
 class Servidor(ThreadingHTTPServer):
@@ -38,12 +51,16 @@ class Servidor(ThreadingHTTPServer):
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Servidor estático do frontend")
+    parser = argparse.ArgumentParser(description="Servidor estático das interfaces Web")
+    parser.add_argument("app", choices=list(APPS), help="cliente ou painel")
     parser.add_argument("--host", default="127.0.0.1")
-    parser.add_argument("--porta", type=int, default=settings.FRONTEND_PORT)
+    parser.add_argument("--porta", type=int, help="padrão: 8080 (cliente) ou 8081 (painel)")
     args = parser.parse_args()
-    servidor = Servidor((args.host, args.porta), functools.partial(Handler, directory=str(PUBLIC)))
-    print(f"Frontend em http://{args.host}:{args.porta}", flush=True)
+    porta = args.porta or APPS[args.app]
+    pasta = RAIZ / args.app
+    servidor = Servidor((args.host, porta), functools.partial(Handler, directory=str(pasta)))
+    nome = "Site do cliente" if args.app == "cliente" else "Painel de controle"
+    print(f"{nome} em http://{args.host}:{porta}", flush=True)
     try:
         servidor.serve_forever()
     except KeyboardInterrupt:

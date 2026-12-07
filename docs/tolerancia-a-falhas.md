@@ -41,12 +41,12 @@ O backend consulta os quatro serviços **em paralelo** (`asyncio.gather`). Cada 
 - em `servicos[]`, o status, o tempo, o número de tentativas e a mensagem de erro de cada um;
 - os produtos dos serviços que responderam.
 
-O frontend mostra o aviso "Resultado parcial: 3 de 4 mercados responderam", explica o motivo de cada falha, pinta a barra de tempo do serviço que falhou e mantém a lista de produtos.
+O site do cliente mostra o aviso "Mostrando preços de 3 de 4 supermercados", explica em linguagem simples o motivo de cada falha ("O Carrefour está fora do ar") e mantém a lista de produtos. O painel de controle mostra o lado técnico da mesma busca: status, tempo e tentativas de cada serviço, com o traço do timeout.
 
 **Degradação controlada em três níveis:**
 
 1. no serviço: API real lenta ou fora → snapshot local (`origem: snapshot`);
-2. no backend: serviço falhou → último resultado bom daquele serviço para o mesmo termo, se tiver menos de 10 min (`fallback.origem = cache_backend`). O status continua sendo de falha, e o frontend marca os produtos com "preço salvo" e a hora em que foram obtidos;
+2. no backend: serviço falhou → último resultado bom daquele serviço para o mesmo termo, se tiver menos de 10 min (`fallback.origem = cache_backend`). O status continua sendo de falha, e o site do cliente marca os produtos com "preço salvo" e a hora em que foram obtidos;
 3. na busca: sem dados do serviço → resultado parcial com os demais.
 
 ## 3. Retry (6.3)
@@ -80,12 +80,12 @@ stateDiagram-v2
 ```
 
 - **Fechado:** chamadas passam; um sucesso zera o contador.
-- **Aberto:** chamadas são recusadas na hora (`status: circuito_aberto`, 0 ms, nenhuma requisição chega ao serviço). O frontend mostra a luz vermelha piscando, a contagem para o próximo teste e quantas chamadas foram evitadas.
+- **Aberto:** chamadas são recusadas na hora (`status: circuito_aberto`, 0 ms, nenhuma requisição chega ao serviço). O painel de controle mostra a luz vermelha piscando, a contagem para o próximo teste e quantas chamadas foram evitadas.
 - **Meio-aberto:** depois de 15 s, a próxima busca vira a **chamada de teste** (uma só, sem retry). Outras buscas simultâneas continuam bloqueadas até o teste terminar. Teste ok → fechado; teste falhou → aberto por mais 15 s.
 
 **Por que 3 falhas e 15 s?** Três buscas seguidas falhando (cada uma já com 3 tentativas) é um sinal forte de que não é uma falha passageira, e o custo de errar é baixo porque o teste acontece logo depois. 15 s é curto o bastante para a demonstração e para o usuário ver o mercado voltar rápido, e longo o bastante para não martelar um serviço que está reiniciando. Em produção usaríamos valores maiores (ex.: 5 falhas, 30–60 s).
 
-Todas as transições viram eventos `tipo: circuito` com o motivo, e o estado aparece em `GET /api/servicos` e no painel do frontend. O botão "Fechar o disjuntor manualmente" chama `POST /api/servicos/{id}/circuito/reset`.
+Todas as transições viram eventos `tipo: circuito` com o motivo, e o estado aparece em `GET /api/admin/servicos` e no painel de controle. O botão "Fechar o disjuntor manualmente" chama `POST /api/admin/servicos/{id}/circuito/reset`, e "Normalizar tudo" chama `POST /api/admin/servicos/normalizar`.
 
 ## 5. Registro de falhas (6.6)
 
@@ -101,11 +101,11 @@ Todas as transições viram eventos `tipo: circuito` com o motivo, e o estado ap
 | tentativas de recuperação | `tentativa` (1, 2, 3), eventos `retry`, eventos `fallback`, chamadas de teste no meio-aberto |
 | situação de disponibilidade | `disponivel`, `circuito`, eventos `circuito` |
 
-Os eventos vão para a memória (painel "Registro de chamadas" e `GET /api/eventos`), para `logs/eventos.jsonl` (análise) e para o terminal do backend.
+Os eventos vão para a memória (registro de chamadas do painel e `GET /api/admin/eventos`), para `logs/eventos.jsonl` (análise) e para o terminal do backend.
 
 ## 6. Simulação de falhas (seção 7)
 
-Cada serviço tem um `FaultInjector` (`services/core/faults.py`), controlado em tempo de execução por `PUT /admin/falhas` — pelo frontend (painel "Simular falha" de cada mercado), pela API do backend ou pela linha de comando:
+Cada serviço tem um `FaultInjector` (`services/core/faults.py`), controlado em tempo de execução por `PUT /admin/falhas` — pelo painel de controle (botões de cada caixa), pela API administrativa do backend (`PUT /api/admin/servicos/{id}/falhas`) ou pela linha de comando:
 
 | Exigência | Como |
 |---|---|

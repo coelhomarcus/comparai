@@ -1,4 +1,6 @@
-const reais = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+// Formatação e criação de elementos, compartilhadas pelo cliente e pelo painel.
+
+const reais =new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 export const preco = (valor) => reais.format(valor);
 
@@ -11,21 +13,6 @@ export function hora(iso) {
   const d = new Date(iso);
   return d.toLocaleTimeString("pt-BR", { hour12: false });
 }
-
-export const STATUS = {
-  sucesso: "respondeu",
-  timeout: "não respondeu a tempo",
-  indisponivel: "fora do ar",
-  erro: "respondeu com erro",
-  circuito_aberto: "bloqueado pelo disjuntor",
-};
-
-export const MODOS = {
-  normal: "Normal",
-  indisponivel: "Fora do ar",
-  sem_resposta: "Sem resposta",
-  intermitente: "Instável",
-};
 
 export function el(tag, atributos = {}, ...filhos) {
   const no = document.createElement(tag);

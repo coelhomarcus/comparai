@@ -5,7 +5,7 @@ tempo de resposta, resultado (sucesso, timeout, erro de conexão, erro HTTP,
 circuito aberto), número da tentativa (retry), estado do circuito e se o
 serviço estava disponível. Os eventos ficam:
 
-* em memória (os últimos N), para o painel do frontend (``GET /api/eventos``);
+* em memória (os últimos N), para o painel de controle (``GET /api/admin/eventos``);
 * em ``logs/eventos.jsonl`` (uma linha JSON por evento), para análise dos experimentos.
 """
 

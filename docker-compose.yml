@@ -1,0 +1,101 @@
+# Comparaí na VPS: cada componente no seu contêiner, ligados pela rede do Docker.
+#
+#   cp .env.example .env    # preencha DOMINIO e a senha do painel
+#   docker compose up -d --build
+#
+# No Dokploy use o docker-compose.dokploy.yml (o Traefik do Dokploy cuida do HTTPS).
+#
+# Só o proxy (Caddy) fica exposto, nas portas 80 e 443. Ele atende o domínio com
+# HTTPS e encaminha cada caminho ao contêiner certo:
+#   /            -> cliente   (site do cliente)
+#   /painel/     -> painel    (painel de controle, com senha)
+#   /api/        -> backend   (/api/admin/ também pede a senha)
+#   /docs        -> backend   (OpenAPI)
+# Os serviços de supermercado não são acessíveis de fora: só o backend fala com eles.
+#
+# Nada é guardado entre deploys (cache, registro de eventos); só os certificados
+# HTTPS do Caddy ficam num volume, para não pedir certificado novo a cada subida.
+
+name: comparai
+
+# Todos os componentes Python usam a mesma imagem. Ela é construída uma vez só,
+# no primeiro serviço (atacadao); os outros a reutilizam (pull_policy: never).
+x-componente: &componente
+  image: comparai:latest
+  pull_policy: never
+  restart: unless-stopped
+  environment:
+    ATACADAO_URL: http://atacadao:5001
+    CARREFOUR_URL: http://carrefour:5002
+    MATEUS_URL: http://mateus:5003
+    PAODEACUCAR_URL: http://paodeacucar:5004
+
+services:
+  # ---------- serviços de supermercado (um contêiner cada) ----------
+  atacadao:
+    <<: *componente
+    build: .
+    pull_policy: build
+    command: python -m services.atacadao --host 0.0.0.0 --fonte ${FONTE:-auto}
+
+  carrefour:
+    <<: *componente
+    command: python -m services.carrefour --host 0.0.0.0 --fonte ${FONTE:-auto}
+
+  mateus:
+    <<: *componente
+    command: python -m services.mateus --host 0.0.0.0 --fonte ${FONTE:-auto}
+
+  paodeacucar:
+    <<: *componente
+    command: python -m services.paodeacucar --host 0.0.0.0 --fonte ${FONTE:-auto}
+
+  # ---------- backend: agrega os serviços, com timeout, retry e circuit breaker ----------
+  backend:
+    <<: *componente
+    command: python -m backend --host 0.0.0.0
+    # Não depende dos serviços: se algum não subir, o backend trata como falha
+    # e mostra o resultado parcial, como em qualquer outra queda.
+    #
+    # O proxy chama backend, cliente e painel por apelidos com o prefixo "comparai-".
+    # No Dokploy o proxy também entra na rede compartilhada dokploy-network, onde
+    # outro app pode ter um serviço chamado "backend"; o apelido evita a confusão.
+    networks:
+      default:
+        aliases: [comparai-backend]
+
+  # ---------- interfaces Web ----------
+  cliente:
+    <<: *componente
+    command: python -m frontend cliente --host 0.0.0.0
+    networks:
+      default:
+        aliases: [comparai-cliente]
+
+  painel:
+    <<: *componente
+    command: python -m frontend painel --host 0.0.0.0
+    networks:
+      default:
+        aliases: [comparai-painel]
+
+  # ---------- proxy: o único ponto de entrada, no domínio ----------
+  proxy:
+    build:
+      context: .
+      dockerfile: deploy/proxy.Dockerfile
+    image: comparai-proxy:latest
+    restart: unless-stopped
+    ports:
+      - "${PORTA_HTTP:-80}:80"
+      - "${PORTA_HTTPS:-443}:443"
+    environment:
+      DOMINIO: "${DOMINIO:-:80}"  # sem domínio: só HTTP na porta 80
+      PAINEL_USUARIO: "${PAINEL_USUARIO:-admin}"
+      PAINEL_SENHA_HASH: "${PAINEL_SENHA_HASH:?defina PAINEL_SENHA_HASH no .env, veja o .env.example}"
+    volumes:
+      - certificados:/data
+    depends_on: [backend, cliente, painel]
+
+volumes:
+  certificados:

@@ -1,10 +1,10 @@
-"""Rota principal: busca de produtos em todos os supermercados."""
+"""API do cliente: busca de produtos e lista de mercados."""
 
 from __future__ import annotations
 
 from fastapi import APIRouter, Query, Request
 
-router = APIRouter(prefix="/api", tags=["busca"])
+router = APIRouter(prefix="/api", tags=["cliente"])
 
 
 @router.get("/busca")
@@ -20,3 +20,9 @@ async def buscar(
     return await request.app.state.aggregator.buscar(
         termo.strip(), limite=limite, ordenar=ordenar, usar_fallback=fallback, servicos=alvo  # type: ignore[arg-type]
     )
+
+
+@router.get("/mercados")
+async def mercados(request: Request) -> list[dict]:
+    """Mercados comparados (nome e cor), para o site do cliente montar a tela."""
+    return [{"id": c.info.id, "nome": c.info.nome, "cor": c.info.cor} for c in request.app.state.clientes.values()]

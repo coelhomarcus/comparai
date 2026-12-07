@@ -41,6 +41,25 @@ def extrair_medida(nome: str) -> tuple[float, str] | None:
     return (round(total, 6), unidade) if total > 0 else None
 
 
+def _preco_unitario(item: dict[str, Any]) -> tuple[float | None, str | None]:
+    """Preço por kg ou L, na ordem de confiança:
+
+    1. informado pela API (produtos vendidos por peso);
+    2. calculado com a quantidade informada pela API (``quantidade`` + ``unidade_medida``);
+    3. calculado com a medida escrita no nome ("Arroz 5kg").
+    """
+    unidade = item.get("unidade_medida")
+    if item.get("preco_unitario") and unidade:
+        return item["preco_unitario"], unidade
+    if item.get("quantidade") and unidade:
+        return round(item["preco"] / item["quantidade"], 2), unidade
+    medida = extrair_medida(item.get("nome", ""))
+    if medida:
+        quantidade, unidade = medida
+        return round(item["preco"] / quantidade, 2), unidade
+    return None, None
+
+
 def _chave_nome(texto: str) -> str:
     return unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode().lower()
 
@@ -59,12 +78,7 @@ def consolidar(
     for servico_id, mercado, itens in respostas:
         precos = []
         for item in itens:
-            medida = extrair_medida(item.get("nome", ""))
-            preco_unitario = None
-            unidade = None
-            if medida:
-                quantidade, unidade = medida
-                preco_unitario = round(item["preco"] / quantidade, 2)
+            preco_unitario, unidade = _preco_unitario(item)
             produtos.append(
                 {**item, "servico_id": servico_id, "mercado": mercado,
                  "preco_unitario": preco_unitario, "unidade_medida": unidade}

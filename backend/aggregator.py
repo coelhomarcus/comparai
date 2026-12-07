@@ -75,6 +75,11 @@ class Aggregator:
             "busca", None, id_requisicao=id_requisicao, termo=termo, tempo_ms=round(tempo_total, 1),
             responderam=len(responderam), falharam=[r.servico_id for r in falharam],
             total_produtos=len(consolidado["produtos"]),
+            servicos=[
+                {"id": r.servico_id, "status": r.status, "tempo_ms": round(r.tempo_ms, 1),
+                 "tentativas": r.tentativas, "fallback": bool(r.fallback)}
+                for r in resultados
+            ],
         )
         return {
             "id_requisicao": id_requisicao,
@@ -89,6 +94,6 @@ class Aggregator:
                 "com_fallback": sum(1 for r in falharam if r.fallback),
                 "total_produtos": len(consolidado["produtos"]),
             },
-            "servicos": [r.para_json() for r in resultados],
+            "servicos": [{**r.para_json(), "cor": self.clientes[r.servico_id].info.cor} for r in resultados],
             **consolidado,
         }

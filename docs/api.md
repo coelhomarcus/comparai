@@ -7,7 +7,16 @@ Protocolo escolhido: **Alternativa A – HTTP + JSON (REST)**. Motivos:
 - o FastAPI gera o contrato automaticamente em OpenAPI: com o sistema no ar, `http://127.0.0.1:8000/docs` (backend) e `http://127.0.0.1:5001/docs` (qualquer serviço) mostram todos os endpoints e esquemas, e permitem testá-los;
 - os códigos de status HTTP (200, 502, 503, 504) carregam a semântica da falha, o que o retry e o circuit breaker usam para decidir.
 
-A comunicação é real entre processos independentes: o frontend chama o backend pela rede, e o backend chama cada serviço pela rede (`httpx`).
+A comunicação é real entre processos independentes: o site do cliente e o painel de controle chamam o backend pela rede, e o backend chama cada serviço pela rede (`httpx`).
+
+O backend separa duas APIs:
+
+| API | Prefixo | Quem usa |
+|---|---|---|
+| Pública (cliente) | `/api/busca`, `/api/mercados` | site do cliente (:8080) |
+| Administrativa | `/api/admin/...` | painel de controle (:8081), experimentos e testes |
+
+O site do cliente não conhece nenhuma rota de `/api/admin`: simular falhas, fechar disjuntores e ler o registro de chamadas só é possível pelo painel (ou pela linha de comando).
 
 ---
 
@@ -39,7 +48,25 @@ Busca produtos. `limite` vai de 1 a 50 (padrão 20).
       "preco_original": 6.29,
       "disponivel": true,
       "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/211783/3142248_1.jpg",
-      "url": "https://mercado.carrefour.com.br/arroz-branco-longofino-tipo-1-prato-fino-1-kg-3142248/p"
+      "url": "https://mercado.carrefour.com.br/arroz-branco-longofino-tipo-1-prato-fino-1-kg-3142248/p",
+      "quantidade": null,
+      "unidade_medida": null,
+      "preco_unitario": null,
+      "peso_variavel": false
+    },
+    {
+      "id": "211370",
+      "nome": "Banana Nanica Carrefour Aprox. 600g",
+      "marca": "Carrefour",
+      "preco": 3.77,
+      "preco_original": 4.73,
+      "disponivel": true,
+      "imagem": "https://carrefourbrfood.vtexassets.com/arquivos/ids/.../211370_1.jpg",
+      "url": "https://mercado.carrefour.com.br/banana-nanica-carrefour-kg-211370/p",
+      "quantidade": 0.599,
+      "unidade_medida": "kg",
+      "preco_unitario": 6.29,
+      "peso_variavel": true
     }
   ]
 }
@@ -50,6 +77,19 @@ Busca produtos. `limite` vai de 1 a 50 (padrão 20).
 | `origem` | `ao_vivo` (consultou a API real agora), `cache` (resposta da API real guardada há menos de 5 min), `snapshot` (cópia local, usada quando a API real falha ou no modo offline) |
 | `preco` | preço atual para 1 unidade, em R$ |
 | `preco_original` | preço "de" quando há promoção; `null` se não há |
+| `url` | página do produto no site do supermercado |
+| `quantidade`, `unidade_medida` | quanto o `preco` compra, em kg ou L, quando a API informa (ex.: `0.5` `kg`); senão o backend lê a medida do nome ("Arroz 5kg") |
+| `preco_unitario` | preço por kg/L informado pela API, nos produtos vendidos por peso |
+| `peso_variavel` | `true` para produtos pesados na hora (frutas, frios, carnes): `preco` é o valor da unidade aproximada e o total final depende da pesagem |
+
+**Como cada API vira esse formato** (conferido contra o próprio site de cada supermercado):
+
+| Supermercado | Link do produto | Produto vendido por peso |
+|---|---|---|
+| Atacadão | `https://www.atacadao.com.br/{slug}/p` | `measurementUnit: "kg"`: `price` é por kg e `unitMultiplier` é o peso aproximado de 1 unidade. Site: "R$ 6,98/kg – R$ 1,05, 1un / Aprox. 150g" |
+| Carrefour | `https://mercado.carrefour.com.br{link}` | `measurementUnit: "kg"`: `Price`/`ListPrice` são por kg; `calculatedPrice`/`calculatedListPrice` são o valor da unidade aproximada. Site: "de R$ 4,73 por R$ 3,77 – R$ 6,29/kg" |
+| Mateus | a API não traz link; o site usa a rota `https://mateusmais.com.br/produtos/{market_id}/{objectID}` | `is_bulk: true`: `price`/`sale_price` são de uma porção de `bulk_portion` gramas; `bulk_price` é por kg. Embalados trazem `measure` + `measure_type` (500 `G`, 2 `L`) |
+| Pão de Açúcar | `urlDetails` | `variableWeight: true` ("Peso variável" no site): o preço é do pacote aproximado escrito no nome (ex.: "Granel 800g") |
 | `tempo_ms` | tempo de processamento dentro do serviço |
 
 **Erros**
@@ -102,7 +142,7 @@ Esvazia o cache de respostas da API real (usado no experimento 1).
 
 ---
 
-## 2. Backend (porta 8000)
+## 2. Backend (porta 8000) – API do cliente
 
 ### `GET /api/busca?termo={t}&limite={n}&ordenar={campo}&fallback={bool}&servicos={ids}`
 
@@ -131,9 +171,9 @@ Esvazia o cache de respostas da API real (usado no experimento 1).
     "total_produtos": 30
   },
   "servicos": [
-    {"id": "atacadao", "nome": "Atacadão", "status": "sucesso", "tempo_ms": 806.1, "tentativas": 1,
+    {"id": "atacadao", "nome": "Atacadão", "cor": "#f26a21", "status": "sucesso", "tempo_ms": 806.1, "tentativas": 1,
      "circuito": "fechado", "origem": "ao_vivo", "total": 10, "mensagem": null, "http_status": 200, "fallback": null},
-    {"id": "carrefour", "nome": "Carrefour", "status": "indisponivel", "tempo_ms": 646.0, "tentativas": 3,
+    {"id": "carrefour", "nome": "Carrefour", "cor": "#1e5bc6", "status": "indisponivel", "tempo_ms": 646.0, "tentativas": 3,
      "circuito": "fechado", "origem": null, "total": 0, "mensagem": "falha de conexão: ConnectError",
      "http_status": null, "fallback": null}
   ],
@@ -159,9 +199,22 @@ Esvazia o cache de respostas da API real (usado no experimento 1).
 | `erro` | outro erro HTTP ou resposta inválida |
 | `circuito_aberto` | o circuit breaker bloqueou a chamada (o serviço não foi chamado) |
 
-Quando `fallback` não é `null`, `produtos` traz os dados salvos: `{"origem": "cache_backend", "salvo_em": "2026-12-07T15:30:02", "idade_s": 115}`.
+Quando `fallback` não é `null`, `produtos` traz os dados salvos: `{"origem": "cache_backend", "salvo_em": "2026-12-07T15:30:02", "idade_s": 115}`. `cor` é a cor do mercado, usada nas etiquetas do site.
 
-### `GET /api/servicos`
+### `GET /api/mercados`
+
+Lista dos supermercados consultados, para o site do cliente montar as etiquetas antes da primeira busca.
+
+```json
+[{"id": "atacadao", "nome": "Atacadão", "cor": "#f26a21"},
+ {"id": "carrefour", "nome": "Carrefour", "cor": "#1e5bc6"}]
+```
+
+---
+
+## 3. Backend (porta 8000) – API administrativa
+
+### `GET /api/admin/servicos` e `GET /api/admin/servicos/{id}`
 
 Situação de cada serviço: se o processo está no ar (`processo`: `no_ar`/`fora_do_ar`), a falha simulada ativa e o estado do circuit breaker.
 
@@ -179,15 +232,23 @@ Situação de cada serviço: se o processo está no ar (`processo`: `no_ar`/`for
 }]
 ```
 
-### `PUT /api/servicos/{id}/falhas` e `DELETE /api/servicos/{id}/falhas`
+### `PUT /api/admin/servicos/{id}/falhas` e `DELETE /api/admin/servicos/{id}/falhas`
 
-Repassam a configuração para `PUT/DELETE /admin/falhas` do serviço. Assim o frontend controla as falhas sem falar direto com os serviços. Se o processo do serviço estiver fora do ar, respondem 502.
+Repassam a configuração para `PUT/DELETE /admin/falhas` do serviço. Assim o painel controla as falhas sem falar direto com os serviços. Se o processo do serviço estiver fora do ar, respondem 502.
 
-### `POST /api/servicos/{id}/circuito/reset`
+### `POST /api/admin/servicos/{id}/circuito/reset`
 
 Fecha o disjuntor manualmente.
 
-### `GET /api/eventos?desde={seq}&limite={n}&servico={id}`
+### `POST /api/admin/servicos/normalizar`
+
+Fecha todos os disjuntores e remove a falha simulada de todos os serviços (botão "Normalizar tudo" do painel). Responde a situação de cada um:
+
+```json
+{"atacadao": "normal", "carrefour": "normal", "mateus": "normal", "paodeacucar": "fora_do_ar"}
+```
+
+### `GET /api/admin/eventos?desde={seq}&limite={n}&servico={id}`
 
 Registro de chamadas (seção 6.6). Tipos de evento:
 
@@ -199,16 +260,18 @@ Registro de chamadas (seção 6.6). Tipos de evento:
 {"seq": 813, "tipo": "retry", "servico": "carrefour", "proxima_tentativa": 2, "espera_ms": 221, "motivo": "..."}
 {"seq": 820, "tipo": "circuito", "servico": "carrefour", "de": "fechado", "para": "aberto", "motivo": "3 falhas seguidas (...)"}
 {"seq": 821, "tipo": "fallback", "servico": "carrefour", "motivo": "indisponivel", "idade_s": 37}
-{"seq": 822, "tipo": "busca", "servico": null, "termo": "café 500g", "tempo_ms": 718.4, "responderam": 3, "falharam": ["carrefour"]}
+{"seq": 822, "tipo": "busca", "servico": null, "termo": "café 500g", "tempo_ms": 718.4, "responderam": 3, "falharam": ["carrefour"],
+ "total_produtos": 30, "servicos": [{"id": "carrefour", "status": "indisponivel", "tempo_ms": 646.0, "tentativas": 3, "fallback": false}]}
 {"seq": 830, "tipo": "simulacao", "servico": "carrefour", "acao": "PUT", "config": {"modo": "indisponivel"}}
+{"seq": 845, "tipo": "simulacao", "servico": null, "acao": "NORMALIZAR", "config": {"atacadao": "normal", "carrefour": "normal", "...": "..."}}
 ```
 
-Os mesmos eventos são gravados, um por linha, em `logs/eventos.jsonl`. `DELETE /api/eventos` limpa a memória (o arquivo é mantido).
+Os mesmos eventos são gravados, um por linha, em `logs/eventos.jsonl`. Se `desde` for maior que o último evento (o backend reiniciou), a lista recomeça do início. `DELETE /api/admin/eventos` limpa a memória (o arquivo é mantido).
 
-### `GET /api/metricas`
+### `GET /api/admin/metricas`
 
 Resumo por serviço dos eventos em memória: tentativas, sucessos, timeouts, erros, retries, aberturas do circuito, tempo médio e p95.
 
-### `GET /api/config` e `GET /health`
+### `GET /api/admin/config` e `GET /health`
 
 Parâmetros de tolerância a falhas em uso, e verificação de que o backend está no ar.

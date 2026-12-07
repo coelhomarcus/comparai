@@ -1,0 +1,100 @@
+/* Base compartilhada pelo site do cliente e pelo painel.
+   Vocabulário de supermercado: fundo de gôndola, etiqueta amarela de preço,
+   luz de caixa. Uma família tipográfica (Archivo), variando largura e peso. */
+
+:root {
+  --gondola: #e8ece6;
+  --papel: #ffffff;
+  --tinta: #17201c;
+  --tinta-suave: #56625c;
+  --linha: #c9d1cb;
+  --etiqueta: #ffd31a;
+  --verde: #158a4a;
+  --ambar: #e29a00;
+  --vermelho: #cf2338;
+  --foco: #1f5fd6;
+
+  --fonte: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --raio: 6px;
+  --margem: clamp(1rem, 4vw, 3rem);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--gondola);
+  color: var(--tinta);
+  font-family: var(--fonte);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+h1, h2, h3, p { margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+
+.visualmente-oculto {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+.link {
+  background: none; border: 0; padding: 0; cursor: pointer;
+  color: var(--tinta-suave); text-decoration: underline; text-underline-offset: 3px; font-size: 0.875rem;
+}
+.link:hover { color: var(--tinta); }
+
+.marca-nome {
+  font-weight: 900;
+  font-stretch: 62%;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+}
+
+/* Logotipo "comparaí": o acento do í é uma etiqueta de preço (comum/marca/acento.svg),
+   pintada com --cor-acento. O texto visível usa o ı sem pingo; quem lê com leitor de
+   tela ouve o nome do link ou o texto oculto ao lado. */
+.logotipo { display: inline-block; white-space: nowrap; }
+.logotipo-i { position: relative; display: inline-block; }
+.logotipo-i::before {
+  content: ""; position: absolute; left: 0.01em; top: -0.14em; width: 0.42em; height: 0.38em;
+  background: var(--cor-acento, var(--etiqueta));
+  -webkit-mask: url("/comum/marca/acento.svg") left bottom / contain no-repeat;
+  mask: url("/comum/marca/acento.svg") left bottom / contain no-repeat;
+}
+
+/* luz de caixa */
+.luz {
+  display: inline-block; width: 1.3rem; height: 1.3rem; border-radius: 50%; flex: none;
+  background: #9aa59f; box-shadow: inset 0 -2px 0 rgb(0 0 0 / 0.2);
+}
+.luz-fechado { background: var(--verde); box-shadow: 0 0 0 4px rgb(21 138 74 / 0.18); }
+.luz-meio_aberto { background: var(--ambar); box-shadow: 0 0 0 4px rgb(226 154 0 / 0.2); }
+.luz-aberto { background: var(--vermelho); box-shadow: 0 0 0 4px rgb(207 35 56 / 0.18); }
+.luz-fora { background: #9aa59f; }
+
+/* etiqueta de preço */
+.etiqueta {
+  display: inline-grid; justify-items: end;
+  background: var(--etiqueta); color: var(--tinta);
+  padding: 0.35rem 0.7rem 0.4rem; border-radius: 3px;
+  font-variant-numeric: tabular-nums; line-height: 1;
+}
+.etiqueta .valor { font-weight: 900; font-stretch: 62%; font-size: 1.9rem; letter-spacing: -0.01em; }
+.etiqueta .valor small { font-size: 0.55em; vertical-align: 0.6em; margin-right: 0.1em; }
+.etiqueta .de { font-size: 0.75rem; text-decoration: line-through; opacity: 0.7; }
+.etiqueta .unitario { font-size: 0.72rem; margin-top: 0.2rem; }
+
+/* barras de tempo de resposta */
+.barra-linha { display: grid; grid-template-columns: 7.5rem 1fr 5.5rem; gap: 0.6rem; align-items: center; font-size: 0.875rem; padding: 0.15rem 0; }
+.barra-trilho { position: relative; height: 0.7rem; background: #eef1ed; border-radius: 3px; }
+.barra { display: block; height: 100%; border-radius: 3px; background: var(--cor-mercado); min-width: 2px; }
+.barra.falhou { background: repeating-linear-gradient(135deg, var(--tinta) 0 5px, #9aa59f 5px 10px); }
+.barra-limite { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--tinta); }
+.barra-valor { text-align: right; font-variant-numeric: tabular-nums; }
+.barra-valor.falhou { color: var(--vermelho); font-weight: 600; }
+
+@media (max-width: 720px) {
+  .barra-linha { grid-template-columns: 6rem 1fr 4.5rem; }
+}

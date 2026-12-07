@@ -23,6 +23,7 @@ TERMOS_PADRAO = [
     "arroz", "feijão", "café", "leite", "açúcar", "macarrão", "óleo de soja",
     "farinha de trigo", "sabão em pó", "papel higiênico", "biscoito", "manteiga",
     "refrigerante", "sal", "detergente", "molho de tomate", "achocolatado", "ovos",
+    "banana", "queijo mussarela", "carne moída",
 ]
 
 

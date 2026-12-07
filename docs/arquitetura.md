@@ -1,6 +1,6 @@
 # Arquitetura
 
-O Market Sync é um agregador de preços de supermercados. O usuário digita um produto na interface Web, o backend consulta **quatro serviços independentes** ao mesmo tempo, e cada serviço consulta a **API real** de um supermercado: Atacadão, Carrefour, Mateus e Pão de Açúcar. O resultado volta consolidado, ordenado por preço e com o preço por kg/L calculado.
+O Comparaí é um agregador de preços de supermercados. O cliente digita um produto no site, o backend consulta **quatro serviços independentes** ao mesmo tempo, e cada serviço consulta a **API real** de um supermercado: Atacadão, Carrefour, Mateus e Pão de Açúcar. O resultado volta consolidado, ordenado por preço e com o preço por kg/L calculado.
 
 Toda a comunicação entre os componentes usa **HTTP com mensagens JSON (REST)** — Alternativa A do enunciado.
 
@@ -8,26 +8,30 @@ Toda a comunicação entre os componentes usa **HTTP com mensagens JSON (REST)**
 
 | Componente | Processo | Porta | Tecnologia | Responsabilidade |
 |---|---|---|---|---|
-| Frontend | `python -m frontend` | 8080 | HTML, CSS, JavaScript (módulos ES) | Busca, resultados, aviso de resultado parcial, painel dos serviços, simulação de falhas, registro de chamadas |
+| Site do cliente | `python -m frontend cliente` | 8080 | HTML, CSS, JavaScript (módulos ES) | Busca, comparação de preços, aviso de resultado parcial. Usa só a API pública (`/api/busca`, `/api/mercados`) |
+| Painel de controle | `python -m frontend painel` | 8081 | HTML, CSS, JavaScript (módulos ES) | Simulação de falhas, estado dos circuitos, métricas, tempo de cada serviço na última busca, registro de chamadas. Usa a API administrativa (`/api/admin/...`) |
 | Backend | `python -m backend` | 8000 | Python, FastAPI, httpx (assíncrono) | Recebe a busca, consulta os serviços em paralelo, timeout, retry, circuit breaker, fallback, consolidação, registro de eventos |
 | Serviço Atacadão | `python -m services.atacadao` | 5001 | FastAPI | Traduz a busca para o GraphQL do Atacadão (VTEX) |
 | Serviço Carrefour | `python -m services.carrefour` | 5002 | FastAPI | Traduz a busca para o *turbo-stream* do site do Carrefour (Remix) |
 | Serviço Mateus | `python -m services.mateus` | 5003 | FastAPI | Traduz a busca para o índice de catálogo do Mateus Mais |
 | Serviço Pão de Açúcar | `python -m services.paodeacucar` | 5004 | FastAPI | Traduz a busca para a API REST de busca do GPA |
 
-Cada peça é um processo do sistema operacional. Os endereços vêm de `common/settings.py` e podem ser trocados por variáveis de ambiente (`CARREFOUR_URL=http://10.0.0.7:5002`, `BACKEND_PORT=9000`...), então os serviços podem rodar em máquinas diferentes.
+Cada peça é um processo do sistema operacional, sete ao todo. Os endereços vêm de `common/settings.py` e podem ser trocados por variáveis de ambiente (`CARREFOUR_URL=http://10.0.0.7:5002`, `BACKEND_PORT=9000`...), então os serviços podem rodar em máquinas diferentes.
 
 ## Diagrama de arquitetura distribuída
 
 ```mermaid
 flowchart LR
-    U([Usuário]) --> F
+    U([Cliente]) --> F
+    T([Responsável pelos testes]) --> PC
 
     subgraph Navegador
-      F[Frontend<br/>HTML + JS<br/>:8080]
+      F[Site do cliente<br/>HTML + JS<br/>:8080]
+      PC[Painel de controle<br/>HTML + JS<br/>:8081]
     end
 
-    F -- "REST/JSON<br/>GET /api/busca<br/>GET /api/servicos<br/>PUT /api/servicos/{id}/falhas" --> B
+    F -- "REST/JSON<br/>GET /api/busca<br/>GET /api/mercados" --> B
+    PC -- "REST/JSON<br/>GET /api/admin/servicos<br/>PUT /api/admin/servicos/{id}/falhas<br/>GET /api/admin/eventos" --> B
 
     subgraph Backend[:8000 Backend FastAPI]
       direction TB
@@ -68,20 +72,26 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    Usuario([Usuário])
+    Usuario([Cliente])
     Avaliador([Responsável pelos testes])
 
-    subgraph Market Sync
+    subgraph Cliente[Site do cliente :8080]
       UC1((Buscar produto))
       UC2((Comparar preços<br/>e preço por kg/L))
       UC3((Ordenar resultados))
-      UC4((Ver situação<br/>dos mercados))
+      UC4((Ver quais mercados<br/>responderam))
       UC5((Ver resultados parciais<br/>e avisos de falha))
+    end
+
+    subgraph Painel[Painel de controle :8081]
       UC6((Simular falha<br/>em um serviço))
       UC7((Fechar disjuntor<br/>manualmente))
       UC8((Acompanhar registro<br/>de chamadas))
-      UC9((Executar experimentos))
+      UC10((Acompanhar circuitos<br/>e métricas))
+      UC11((Normalizar tudo))
     end
+
+    UC9((Executar experimentos))
 
     Usuario --- UC1
     Usuario --- UC3
@@ -92,7 +102,11 @@ flowchart LR
     Avaliador --- UC7
     Avaliador --- UC8
     Avaliador --- UC9
+    Avaliador --- UC10
+    Avaliador --- UC11
 ```
+
+O cliente só vê o site de compras; a simulação de falhas e o acompanhamento dos circuitos ficam no painel, que é usado por quem testa ou apresenta o sistema.
 
 ## Diagrama de sequência: buscar produto
 
@@ -101,8 +115,8 @@ Cenário com o Carrefour fora do ar e o circuito ainda fechado.
 ```mermaid
 sequenceDiagram
     autonumber
-    actor U as Usuário
-    participant F as Frontend
+    actor U as Cliente
+    participant F as Site do cliente
     participant B as Backend
     participant CB as Circuit breaker<br/>(por serviço)
     participant A as Serviço Atacadão
@@ -139,7 +153,7 @@ sequenceDiagram
     end
     B->>B: registra eventos, consolida, ordena,<br/>usa cache do Carrefour se houver
     B-->>F: 200 {resumo: parcial, servicos[], produtos[], melhor_oferta}
-    F-->>U: produtos de 3 mercados + aviso<br/>"Carrefour fora do ar depois de 3 tentativas"
+    F-->>U: produtos de 3 mercados + aviso<br/>"Mostrando preços de 3 de 4 supermercados"
 ```
 
 ## Circuit breaker
@@ -164,7 +178,7 @@ Detalhes em [tolerancia-a-falhas.md](tolerancia-a-falhas.md).
 
 ```
 market-sync/
-├── start.py                 sobe tudo (4 serviços + backend + frontend); Ctrl+C encerra
+├── start.py                 sobe tudo (4 serviços + backend + cliente + painel); Ctrl+C encerra
 ├── common/settings.py       portas, endereços, timeouts, retry, circuit breaker (com justificativas)
 ├── services/                os 4 serviços independentes
 │   ├── core/                o que todo serviço tem em comum
@@ -181,15 +195,23 @@ market-sync/
 │   └── paodeacucar/         adapter + snapshot.json
 ├── backend/
 │   ├── app.py               fábrica do app, configuração, CORS
-│   ├── api/                 rotas: busca.py, servicos.py, eventos.py
+│   ├── api/                 rotas: busca.py (cliente), servicos.py e eventos.py (/api/admin)
 │   ├── aggregator.py        consulta paralela, resultado parcial, fallback
 │   ├── service_client.py    chamada a um serviço: timeout + retry + circuit breaker
 │   ├── resilience/          circuit_breaker.py, retry.py
 │   ├── consolidation.py     junta, ordena, calcula preço por kg/L
 │   └── event_log.py         registro de falhas e tempos (memória + JSONL)
 ├── frontend/
-│   ├── __main__.py          servidor estático
-│   └── public/              index.html, styles.css, js/ (api, caixas, resultados, eventos)
+│   ├── __main__.py          servidor estático: python -m frontend cliente|painel
+│   ├── comum/               base.css, http.js (endereço do backend: porta 8000 ou o próprio domínio), formato.js, logos.js
+│   │   ├── logos/           logos dos supermercados, tirados do cabeçalho de cada site
+│   │   └── marca/           marca do Comparaí: simbolo.svg (favicon) e acento.svg (etiqueta do í)
+│   ├── cliente/             site do cliente: index.html, cliente.css, js/ (api, resultados, main)
+│   └── painel/              painel: index.html, painel.css, js/ (api, caixas, ultima-busca, eventos, main)
+├── docker-compose.yml       deploy: um contêiner por componente + proxy (docs/deploy.md)
+├── Dockerfile               imagem única dos componentes Python
+├── docker-compose.dokploy.yml  o mesmo para o Dokploy (HTTPS no Traefik do Dokploy)
+├── deploy/                  Caddyfile e proxy.Dockerfile: rotas do domínio, senha no painel
 ├── experiments/             os 6 experimentos obrigatórios (CSV + gráficos)
 ├── tests/                   testes unitários e de integração (pytest)
 ├── tools/record_snapshots.py  grava os snapshots a partir das APIs reais

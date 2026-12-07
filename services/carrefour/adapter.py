@@ -41,6 +41,20 @@ class CarrefourAdapter(MarketAdapter):
         if preco is None:
             return None
         lista = self._preco(oferta.get("ListPrice"))
+        extra: dict = {}
+        if sku.get("measurementUnit") == "kg":
+            # Vendido por peso: Price/ListPrice são por kg; calculatedPrice e
+            # calculatedListPrice são o valor da unidade aproximada (ex.: banana
+            # "Aprox. 600g": R$ 6,29/kg -> R$ 3,77). O site mostra os dois.
+            por_kg = preco
+            preco = self._preco(oferta.get("calculatedPrice")) or por_kg
+            lista = self._preco(oferta.get("calculatedListPrice"))
+            extra = {
+                "quantidade": round(preco / por_kg, 3),
+                "unidade_medida": "kg",
+                "preco_unitario": por_kg,
+                "peso_variavel": True,
+            }
         imagens = sku.get("images") or []
         return Produto(
             id=str(item.get("productId")),
@@ -51,4 +65,5 @@ class CarrefourAdapter(MarketAdapter):
             disponivel=(oferta.get("AvailableQuantity") or 0) > 0,
             imagem=imagens[0].get("imageUrl") if imagens else None,
             url=f"{BASE}{item['link']}" if item.get("link") else None,
+            **extra,
         )

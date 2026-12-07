@@ -1,0 +1,38 @@
+# Comparaí no Dokploy. Mesmos contêineres do docker-compose.yml, com uma diferença:
+# quem atende o domínio e o HTTPS é o Traefik do Dokploy, não o Caddy. Por isso o
+# proxy não publica portas nem pede certificado; ele só escuta na porta 80 da rede
+# interna e continua fazendo as rotas (/, /api, /painel) e a senha do painel.
+#
+# No Dokploy: Compose Path = ./docker-compose.dokploy.yml, e em Domains um domínio
+# apontando para o serviço "proxy", porta 80, com HTTPS (Let's Encrypt).
+# Passo a passo em docs/deploy.md.
+
+services:
+  # Os componentes Python vêm do docker-compose.yml, sem alteração.
+  atacadao:
+    extends: { file: docker-compose.yml, service: atacadao }
+  carrefour:
+    extends: { file: docker-compose.yml, service: carrefour }
+  mateus:
+    extends: { file: docker-compose.yml, service: mateus }
+  paodeacucar:
+    extends: { file: docker-compose.yml, service: paodeacucar }
+  backend:
+    extends: { file: docker-compose.yml, service: backend }
+  cliente:
+    extends: { file: docker-compose.yml, service: cliente }
+  painel:
+    extends: { file: docker-compose.yml, service: painel }
+
+  proxy:
+    build:
+      context: .
+      dockerfile: deploy/proxy.Dockerfile
+    image: comparai-proxy:latest
+    restart: unless-stopped
+    expose: ["80"]
+    environment:
+      DOMINIO: ":80"  # só HTTP interno: o Traefik do Dokploy recebe o HTTPS e repassa
+      PAINEL_USUARIO: "${PAINEL_USUARIO:-admin}"
+      PAINEL_SENHA_HASH: "${PAINEL_SENHA_HASH:?defina PAINEL_SENHA_HASH em Environment no Dokploy}"
+    depends_on: [backend, cliente, painel]

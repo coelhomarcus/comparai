@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comparaí: compare preços de supermercado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="icon" href="/comum/marca/simbolo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/comum/base.css">
+  <link rel="stylesheet" href="cliente.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-linha">
+      <a class="logo" href="./" aria-label="Comparaí, página inicial">
+        <span class="marca-nome logotipo" aria-hidden="true">compara<span class="logotipo-i">ı</span></span>
+      </a>
+      <form id="busca" class="form-busca" role="search">
+        <label for="termo" class="visualmente-oculto">Produto</label>
+        <input id="termo" name="termo" type="search" placeholder="O que você procura? Ex.: arroz 5kg" autocomplete="off" required>
+        <button type="submit" id="botao-buscar" aria-label="Buscar">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+          <span>Buscar</span>
+        </button>
+      </form>
+      <p class="topo-frase">Um produto, quatro supermercados, o menor preço primeiro.</p>
+    </div>
+    <nav class="faixa-mercados" aria-label="Filtrar por supermercado">
+      <ul id="mercados" class="mercados"></ul>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <div aria-live="polite">
+      <div id="aviso" class="aviso" hidden></div>
+    </div>
+
+    <section id="vazio" class="boas-vindas" aria-labelledby="titulo-vazio">
+      <div class="boas-vindas-texto">
+        <h1 id="titulo-vazio">Compare o preço do mesmo produto em quatro supermercados de uma vez.</h1>
+        <p>Buscamos no Atacadão, no Carrefour, no Mateus e no Pão de Açúcar ao mesmo tempo e mostramos tudo do mais barato ao mais caro, com o preço por kg ou litro.</p>
+        <ul id="logos-mercados" class="logos-mercados" aria-label="Supermercados comparados"></ul>
+      </div>
+      <div class="mais-buscados">
+        <h2>Mais buscados</h2>
+        <div class="sugestoes">
+          <button type="button" class="sugestao">arroz 5kg</button>
+          <button type="button" class="sugestao">café 500g</button>
+          <button type="button" class="sugestao">leite integral</button>
+          <button type="button" class="sugestao">feijão carioca</button>
+          <button type="button" class="sugestao">sabão em pó</button>
+          <button type="button" class="sugestao">azeite</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="melhor" class="melhor" hidden aria-label="Melhor oferta"></section>
+
+    <div id="barra-lista" class="barra-lista" hidden>
+      <p id="contagem" class="contagem"></p>
+      <label class="ordenar">
+        <span>Ordenar por</span>
+        <select id="ordenar">
+          <option value="preco">Menor preço</option>
+          <option value="preco_unitario">Menor preço por kg/L</option>
+          <option value="mercado">Supermercado</option>
+        </select>
+      </label>
+    </div>
+    <ul id="produtos" class="produtos"></ul>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <div>
+        <a class="logo" href="./" aria-label="Comparaí, página inicial"><span class="marca-nome logotipo" aria-hidden="true">compara<span class="logotipo-i">ı</span></span></a>
+        <p>Comparador de preços de supermercado.</p>
+      </div>
+      <div>
+        <h2>Supermercados consultados</h2>
+        <ul id="lista-rodape" class="lista-rodape"></ul>
+      </div>
+      <div>
+        <h2>Como funciona</h2>
+        <p>A cada busca consultamos os sites dos quatro supermercados ao mesmo tempo. Se algum deles não responder, mostramos os preços dos outros e avisamos qual ficou de fora.</p>
+      </div>
+    </div>
+    <p class="rodape-final">Trabalho 2 de Sistemas Distribuídos, UNIFESSPA, 2026. Os preços vêm dos sites dos supermercados e podem mudar a qualquer momento. As marcas e os logos pertencem aos respectivos supermercados.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

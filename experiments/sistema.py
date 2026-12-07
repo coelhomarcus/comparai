@@ -107,16 +107,16 @@ class Sistema:
         return self.http.get(f"{BACKEND}/api/busca", params=params).json()
 
     def falha(self, sid: str, **config: Any) -> None:
-        self.http.put(f"{BACKEND}/api/servicos/{sid}/falhas", json=config).raise_for_status()
+        self.http.put(f"{BACKEND}/api/admin/servicos/{sid}/falhas", json=config).raise_for_status()
 
     def resetar_circuitos(self) -> None:
         for sid in settings.SERVICES:
-            self.http.post(f"{BACKEND}/api/servicos/{sid}/circuito/reset")
+            self.http.post(f"{BACKEND}/api/admin/servicos/{sid}/circuito/reset")
 
     def normalizar(self) -> None:
         """Remove falhas simuladas e fecha todos os circuitos."""
         for sid in settings.SERVICES:
-            self.http.delete(f"{BACKEND}/api/servicos/{sid}/falhas")
+            self.http.delete(f"{BACKEND}/api/admin/servicos/{sid}/falhas")
         self.resetar_circuitos()
 
     def limpar_cache_servicos(self) -> None:
@@ -132,10 +132,10 @@ class Sistema:
             return -1
 
     def eventos(self, desde: int = 0) -> list[dict[str, Any]]:
-        return self.http.get(f"{BACKEND}/api/eventos", params={"desde": desde, "limite": 1000}).json()
+        return self.http.get(f"{BACKEND}/api/admin/eventos", params={"desde": desde, "limite": 1000}).json()
 
     def ultimo_seq(self) -> int:
-        ev = self.http.get(f"{BACKEND}/api/eventos", params={"limite": 1}).json()
+        ev = self.http.get(f"{BACKEND}/api/admin/eventos", params={"limite": 1}).json()
         return ev[-1]["seq"] if ev else 0
 
     def aquecer(self) -> None:
