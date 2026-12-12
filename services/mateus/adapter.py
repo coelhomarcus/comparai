@@ -1,6 +1,6 @@
 """Mateus (Mateus Mais): busca no índice de catálogo via ``priority/queries``.
 
-O corpo segue o formato de ``docs/matheus_example0*.md`` (estilo Algolia), mas
+O corpo segue o formato de ``docs/referencias/apis-reais/mateus-exemplo-*.md`` (estilo Algolia), mas
 com ``query=<termo>`` em vez de filtrar por seção.
 """
 

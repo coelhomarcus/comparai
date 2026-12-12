@@ -16,7 +16,7 @@ No Trabalho 1 construímos um comparador de preços de supermercados com sockets
 2. **Dados reais e protocolo moderno**: os supermercados fictícios foram substituídos por quatro serviços que consultam as **APIs reais** do Atacadão, Carrefour, Mateus e Pão de Açúcar. Toda a comunicação entre frontend, backend e serviços usa **HTTP com JSON (REST)**.
 3. **Tolerância a falhas**: timeout em duas camadas, nova tentativa com espera exponencial, circuit breaker por serviço, resultado parcial, fallback para o último resultado bom e registro estruturado de eventos.
 
-Os detalhes de projeto estão em documentos separados, referenciados ao longo do texto: [arquitetura](../arquitetura.md), [endpoints e mensagens](../api.md), [tolerância a falhas](../tolerancia-a-falhas.md) e [requisitos](../requisitos.md).
+Os detalhes de projeto estão em documentos separados, referenciados ao longo do texto: [arquitetura](../tecnica/arquitetura.md), [endpoints e mensagens](../tecnica/api.md), [tolerância a falhas](../tecnica/tolerancia-a-falhas.md) e [requisitos](../tecnica/requisitos.md).
 
 ## 2. Arquitetura
 
@@ -35,11 +35,11 @@ São **sete processos independentes**: o site do cliente e o painel de controle 
 - mantém um cache de 5 min das respostas da API real e um **snapshot local** (~260 produtos), usado quando o site real falha ou demora mais de 4 s, ou para rodar sem internet;
 - permite simular falhas em tempo de execução (`PUT /admin/falhas`): atraso, indisponibilidade (503), ausência de resposta, falha intermitente e recuperação automática após um tempo.
 
-O backend consulta os quatro serviços **em paralelo** (`asyncio.gather`), isola a falha de cada um, consolida os produtos (ordenação por preço ou por preço por kg/L, calculado com a medida informada pela API do supermercado ou, na falta dela, a partir do nome) e devolve sempre uma resposta, mesmo parcial. Diagramas de arquitetura, casos de uso, sequência e circuit breaker estão em [arquitetura.md](../arquitetura.md).
+O backend consulta os quatro serviços **em paralelo** (`asyncio.gather`), isola a falha de cada um, consolida os produtos (ordenação por preço ou por preço por kg/L, calculado com a medida informada pela API do supermercado ou, na falta dela, a partir do nome) e devolve sempre uma resposta, mesmo parcial. Diagramas de arquitetura, casos de uso, sequência e circuit breaker estão em [arquitetura.md](../tecnica/arquitetura.md).
 
 ## 3. Protocolo de comunicação
 
-Escolhemos a **Alternativa A (REST com JSON)**. As quatro APIs reais já são HTTP/JSON, o navegador consome JSON nativamente e o FastAPI publica o contrato de cada componente em OpenAPI (`/docs`), o que serve como documentação executável. Os códigos de status HTTP carregam a semântica da falha (503 indisponível, 500 erro, 502 erro na API real), usada pelo retry para decidir se repete. A comunicação é efetiva entre processos: o frontend chama o backend pela rede (`fetch`), e o backend chama cada serviço pela rede (`httpx`). Endpoints e mensagens: [api.md](../api.md).
+Escolhemos a **Alternativa A (REST com JSON)**. As quatro APIs reais já são HTTP/JSON, o navegador consome JSON nativamente e o FastAPI publica o contrato de cada componente em OpenAPI (`/docs`), o que serve como documentação executável. Os códigos de status HTTP carregam a semântica da falha (503 indisponível, 500 erro, 502 erro na API real), usada pelo retry para decidir se repete. A comunicação é efetiva entre processos: o frontend chama o backend pela rede (`fetch`), e o backend chama cada serviço pela rede (`httpx`). Endpoints e mensagens: [api.md](../tecnica/api.md).
 
 ## 4. Mecanismos de tolerância a falhas
 
@@ -53,7 +53,7 @@ Escolhemos a **Alternativa A (REST com JSON)**. As quatro APIs reais já são HT
 | Fallback | último resultado bom do serviço, até 10 min | Degradação controlada: o usuário vê o preço salvo, marcado como tal. |
 | Registro | cada tentativa, retry, transição de circuito, fallback | Em memória (painel), `logs/eventos.jsonl` e terminal. |
 
-Detalhes e diagramas: [tolerancia-a-falhas.md](../tolerancia-a-falhas.md).
+Detalhes e diagramas: [tolerancia-a-falhas.md](../tecnica/tolerancia-a-falhas.md).
 
 ## 5. Metodologia dos experimentos
 

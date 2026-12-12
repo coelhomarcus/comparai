@@ -5,7 +5,7 @@
 #
 # No Dokploy: Compose Path = ./docker-compose.dokploy.yml, e em Domains um domínio
 # apontando para o serviço "proxy", porta 80, com HTTPS (Let's Encrypt).
-# Passo a passo em docs/deploy.md.
+# Passo a passo em docs/tecnica/deploy.md.
 
 services:
   # Os componentes Python vêm do docker-compose.yml, sem alteração.

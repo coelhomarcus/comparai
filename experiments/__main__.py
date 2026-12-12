@@ -2,7 +2,7 @@
 
 Sobe o próprio sistema (4 serviços + backend), roda os experimentos, grava os
 CSV em ``docs/relatorio/dados/``, os gráficos em ``docs/relatorio/figuras/`` e
-as tabelas em ``docs/relatorio/dados/resultados-experimentos.md``.
+as tabelas em ``docs/relatorio/resultados-experimentos.md``.
 
     python -m experiments              # tudo (~5 min)
     python -m experiments --only 2 4   # só alguns
@@ -23,7 +23,7 @@ from . import (
     exp5_concorrencia,
     exp6_recuperacao,
 )
-from .sistema import DADOS, Sistema
+from .sistema import RELATORIO, Sistema
 
 EXPERIMENTOS = {
     1: exp1_normal,
@@ -57,7 +57,7 @@ def main() -> None:
             secoes.append(EXPERIMENTOS[n].analisar())
         except FileNotFoundError:
             secoes.append(f"### Experimento {n}\n\n(sem dados: rode `python -m experiments --only {n}`)\n")
-    saida = DADOS / "resultados-experimentos.md"
+    saida = RELATORIO / "resultados-experimentos.md"
     saida.write_text(
         "# Resultados dos experimentos\n\nGerado por `python -m experiments`.\n\n" + "\n".join(secoes),
         encoding="utf-8",

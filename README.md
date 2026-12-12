@@ -102,7 +102,7 @@ cp .env.example .env   # preencha DOMINIO e a senha do painel
 docker compose up -d --build
 ```
 
-Cada componente roda no seu contêiner e um proxy (Caddy) atende tudo num domínio só, com HTTPS: o site em `/` e o painel, com senha, em `/painel/`. No Dokploy, use o `docker-compose.dokploy.yml` (o HTTPS fica com o Traefik do Dokploy). Passo a passo dos dois em [docs/deploy.md](docs/deploy.md).
+Cada componente roda no seu contêiner e um proxy (Caddy) atende tudo num domínio só, com HTTPS: o site em `/` e o painel, com senha, em `/painel/`. No Dokploy, use o `docker-compose.dokploy.yml` (o HTTPS fica com o Traefik do Dokploy). Passo a passo dos dois em [docs/tecnica/deploy.md](docs/tecnica/deploy.md).
 
 ## Usando as interfaces
 
@@ -122,7 +122,7 @@ Cada componente roda no seu contêiner e um proxy (Caddy) atende tudo num domín
 - **Parâmetros em uso:** timeout, prazo total, tentativas, circuit breaker e validade do fallback.
 - **Registro de chamadas:** cada tentativa, nova tentativa, mudança de circuito, uso de preço salvo e falha simulada, em tempo real, com filtro por serviço.
 
-Roteiro da demonstração: [docs/roteiro-apresentacao.md](docs/roteiro-apresentacao.md).
+Roteiro da demonstração: [docs/apresentacao/roteiro.md](docs/apresentacao/roteiro.md).
 
 ## Experimentos
 
@@ -132,7 +132,7 @@ Com o `start.py` **parado** (o script sobe o próprio sistema para poder derruba
 .venv/bin/python -m experiments
 ```
 
-Roda os 6 experimentos do enunciado (~5 min) e grava os CSV em `docs/relatorio/dados/`, os gráficos em `docs/relatorio/figuras/` e as tabelas em `docs/relatorio/dados/resultados-experimentos.md`. Opções: `--only 2 4`, `--analisar` (só refaz tabelas e gráficos), `--rapido`, `--fonte snapshot`.
+Roda os 6 experimentos do enunciado (~5 min) e grava os CSV em `docs/relatorio/dados/`, os gráficos em `docs/relatorio/figuras/` e as tabelas em `docs/relatorio/resultados-experimentos.md`. Opções: `--only 2 4`, `--analisar` (só refaz tabelas e gráficos), `--rapido`, `--fonte snapshot`.
 
 ## Testes
 
@@ -154,13 +154,17 @@ Roda os 6 experimentos do enunciado (~5 min) e grava os CSV em `docs/relatorio/d
 
 ## Documentação
 
+Índice completo em [docs/README.md](docs/README.md).
+
 | Documento | Conteúdo |
 |---|---|
-| [docs/arquitetura.md](docs/arquitetura.md) | Componentes, diagramas de arquitetura, casos de uso, sequência e circuit breaker, organização do código |
-| [docs/api.md](docs/api.md) | Escolha do protocolo, endpoints REST e formato de todas as mensagens |
-| [docs/tolerancia-a-falhas.md](docs/tolerancia-a-falhas.md) | Timeout (e justificativa), retry, circuit breaker, fallback, registro e simulação de falhas |
-| [docs/requisitos.md](docs/requisitos.md) | Requisitos funcionais e não funcionais |
+| [docs/enunciado/trabalho2.md](docs/enunciado/trabalho2.md) | Enunciado do Trabalho 2 |
+| [docs/enunciado/checklist.md](docs/enunciado/checklist.md) | Cada exigência do enunciado: se fizemos, como e onde está |
+| [docs/tecnica/requisitos.md](docs/tecnica/requisitos.md) | Requisitos funcionais e não funcionais |
+| [docs/tecnica/arquitetura.md](docs/tecnica/arquitetura.md) | Componentes, diagramas de arquitetura, casos de uso, sequência e circuit breaker, organização do código |
+| [docs/tecnica/api.md](docs/tecnica/api.md) | Escolha do protocolo, endpoints REST e formato de todas as mensagens |
+| [docs/tecnica/tolerancia-a-falhas.md](docs/tecnica/tolerancia-a-falhas.md) | Timeout (e justificativa), retry, circuit breaker, fallback, registro e simulação de falhas |
+| [docs/tecnica/deploy.md](docs/tecnica/deploy.md) | Deploy na VPS com Docker Compose ou no Dokploy (um contêiner por componente, um domínio só) |
 | [docs/relatorio/relatorio.md](docs/relatorio/relatorio.md) | Relatório experimental: tabelas, gráficos e análise |
-| [docs/roteiro-apresentacao.md](docs/roteiro-apresentacao.md) | Passo a passo da demonstração |
-| [docs/deploy.md](docs/deploy.md) | Deploy na VPS com Docker Compose ou no Dokploy (um contêiner por componente, um domínio só) |
-| [docs/apis-reais/](docs/apis-reais/) | Anotações originais das rotas das APIs dos supermercados |
+| [docs/apresentacao/roteiro.md](docs/apresentacao/roteiro.md) | Passo a passo da demonstração |
+| [docs/referencias/apis-reais/](docs/referencias/apis-reais/) | Anotações originais das rotas das APIs dos supermercados |

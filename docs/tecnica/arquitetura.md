@@ -177,7 +177,7 @@ Detalhes em [tolerancia-a-falhas.md](tolerancia-a-falhas.md).
 ## Organização do código
 
 ```
-market-sync/
+comparai/
 ├── start.py                 sobe tudo (4 serviços + backend + cliente + painel); Ctrl+C encerra
 ├── common/settings.py       portas, endereços, timeouts, retry, circuit breaker (com justificativas)
 ├── services/                os 4 serviços independentes
@@ -208,12 +208,17 @@ market-sync/
 │   │   └── marca/           marca do Comparaí: simbolo.svg (favicon) e acento.svg (etiqueta do í)
 │   ├── cliente/             site do cliente: index.html, cliente.css, js/ (api, resultados, main)
 │   └── painel/              painel: index.html, painel.css, js/ (api, caixas, ultima-busca, eventos, main)
-├── docker-compose.yml       deploy: um contêiner por componente + proxy (docs/deploy.md)
+├── docker-compose.yml       deploy: um contêiner por componente + proxy (docs/tecnica/deploy.md)
 ├── Dockerfile               imagem única dos componentes Python
 ├── docker-compose.dokploy.yml  o mesmo para o Dokploy (HTTPS no Traefik do Dokploy)
 ├── deploy/                  Caddyfile e proxy.Dockerfile: rotas do domínio, senha no painel
 ├── experiments/             os 6 experimentos obrigatórios (CSV + gráficos)
 ├── tests/                   testes unitários e de integração (pytest)
 ├── tools/record_snapshots.py  grava os snapshots a partir das APIs reais
-└── docs/                    documentação, relatório e anotações das APIs reais
+└── docs/                    índice em docs/README.md
+    ├── enunciado/           enunciado do Trabalho 2 e checklist de atendimento
+    ├── tecnica/             requisitos, arquitetura, API, tolerância a falhas, deploy
+    ├── relatorio/           relatório, tabelas, dados/ (CSV) e figuras/ (gerados)
+    ├── apresentacao/        roteiro da demonstração
+    └── referencias/         anotações das APIs reais
 ```

@@ -10,7 +10,7 @@ from services.core.adapter import MarketAdapter, UpstreamError
 from services.core.models import Produto
 
 URL = "https://www.atacadao.com.br/api/graphql"
-# Canal de vendas e região da loja usada nas consultas (vem da rota em docs/atacadao.md).
+# Canal de vendas e região da loja usada nas consultas (vem da rota em docs/referencias/apis-reais/atacadao.md).
 CANAL = {"salesChannel": "1", "seller": "atacadaobr60", "regionId": "U1cjYXRhY2FkYW9icjYw"}
 
 

@@ -20,8 +20,9 @@ import httpx
 from common import settings
 
 RAIZ = Path(__file__).resolve().parent.parent
-DADOS = RAIZ / "docs" / "relatorio" / "dados"
-FIGURAS = RAIZ / "docs" / "relatorio" / "figuras"
+RELATORIO = RAIZ / "docs" / "relatorio"
+DADOS = RELATORIO / "dados"
+FIGURAS = RELATORIO / "figuras"
 LOGS = RAIZ / "logs"
 BACKEND = f"http://127.0.0.1:{settings.BACKEND_PORT}"
 
