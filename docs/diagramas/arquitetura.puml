@@ -1,0 +1,52 @@
+@startuml arquitetura
+!include estilo.iuml
+top to bottom direction
+
+actor "Cliente" as cliente
+actor "Responsável\npelos testes" as testador
+
+package "Navegador" {
+  component "Site do cliente\n:8080" as site
+  component "Painel de controle\n:8081" as painel
+}
+
+node "Backend (FastAPI) :8000" as backend {
+  component "Rotas REST\n/api/busca · /api/admin" as rotas
+  component "Agregador\n(asyncio.gather)" as agregador
+  component "Consolidação\n(ordena, preço por kg/L)" as consolidacao
+  component "ServiceClient\ntimeout · retry · circuit breaker" as cliente_servico
+  database "Último\nresultado bom" as fallback
+  database "Registro de eventos\n(logs/eventos.jsonl)" as eventos
+}
+
+node "Serviço Atacadão\n:5001" as s1
+node "Serviço Carrefour\n:5002" as s2
+node "Serviço Mateus\n:5003" as s3
+node "Serviço Pão de Açúcar\n:5004" as s4
+
+cloud "atacadao.com.br\n(GraphQL)" as a1
+cloud "mercado.carrefour.com.br\n(turbo-stream)" as a2
+cloud "app.mateusmais.com.br\n(JSON)" as a3
+cloud "api.vendas.gpa.digital\n(JSON)" as a4
+
+cliente --> site
+testador --> painel
+site --> rotas : REST/JSON
+painel --> rotas : REST/JSON
+
+rotas --> agregador
+agregador --> consolidacao
+agregador --> cliente_servico
+agregador --> fallback
+cliente_servico -[norank]-> eventos
+
+cliente_servico --> s1 : REST/JSON
+cliente_servico --> s2 : REST/JSON
+cliente_servico --> s3 : REST/JSON
+cliente_servico --> s4 : REST/JSON
+
+s1 --> a1 : HTTPS
+s2 --> a2 : HTTPS
+s3 --> a3 : HTTPS
+s4 --> a4 : HTTPS
+@enduml

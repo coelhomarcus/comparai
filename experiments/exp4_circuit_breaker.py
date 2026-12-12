@@ -13,7 +13,7 @@ from __future__ import annotations
 
 from common import settings
 
-from . import linha_do_tempo
+from . import graficos, linha_do_tempo
 from .saida import salvar_csv, tabela
 from .sistema import Sistema
 
@@ -37,18 +37,20 @@ def executar(sis: Sistema, rapido: bool = False) -> None:
 
 
 def analisar() -> str:
+    principal = graficos.exp4(ALVO, FALHA)
     figura = linha_do_tempo.grafico(
-        CSV, ALVO, FALHA, "Mateus respondendo 503",
-        f"Circuit breaker do Mateus (abre com {settings.CB_FAILURE_THRESHOLD} falhas, "
-        f"teste após {settings.CB_OPEN_SECONDS:.0f} s)",
-        "fig-exp4-circuit-breaker.png",
+        CSV, ALVO, FALHA, "Mateus respondendo HTTP 503",
+        "Com o circuito aberto, o backend para de chamar o Mateus",
+        f"Abre depois de {settings.CB_FAILURE_THRESHOLD} buscas com falha e testa a volta a cada "
+        f"{settings.CB_OPEN_SECONDS:.0f} s. O Mateus ficou fora de {FALHA[0]} s a {FALHA[1]} s.",
+        "fig-exp4-detalhe.png",
     )
     tab = linha_do_tempo.resumo_transicoes(CSV)
     return (
         "### Experimento 4 – Falhas recorrentes e Circuit Breaker\n\n"
-        "Mudanças de estado observadas (uma linha a cada mudança):\n\n"
-        + tabela(["t (s)", "Status do Mateus", "Circuito", "Tentativas", "Tempo (ms)", "Req. que chegaram ao serviço"], tab)
-        + f"\n\n![Experimento 4]({figura})\n"
+        + tabela(["Tempo (s)", "O que aconteceu com o Mateus", "Tentativas", "Duração da chamada (ms)",
+                  "Chamadas ao Mateus até aqui"], tab)
+        + f"\n\n![Experimento 4]({principal})\n\nDetalhe:\n\n![Experimento 4, detalhe]({figura})\n"
     )
 
 

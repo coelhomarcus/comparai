@@ -16,7 +16,9 @@ import matplotlib.pyplot as plt
 
 from common import settings
 
-from .saida import CINZA, dec, CORES, TINTA, ler_csv, linhas_por_servico, media, salvar_csv, salvar_figura, tabela
+from . import graficos
+from .saida import (CINZA, DESTAQUE, FALHA, TINTA_2, cabecalho, ler_csv, linhas_por_servico, media,
+                    salvar_csv, salvar_figura, tabela)
 from .sistema import TERMOS, Sistema
 
 CSV = "exp2-latencia.csv"
@@ -47,6 +49,7 @@ def executar(sis: Sistema, rapido: bool = False) -> None:
 
 
 def analisar() -> str:
+    principal = graficos.exp2()
     linhas = ler_csv(CSV)
     timeout_ms = settings.SERVICE_TIMEOUT_S * 1000
     resultado = {}
@@ -68,32 +71,55 @@ def analisar() -> str:
                 ),
             }
 
-    fig, eixo = plt.subplots(figsize=(8, 4))
-    for cenario, cor, rotulo in (("um_servico", CORES[ALVO], "só o Carrefour com atraso"),
-                                 ("todos", TINTA, "os 4 serviços com atraso")):
-        xs = sorted(a for c, a in resultado if c == cenario)
-        eixo.plot(xs, [resultado[(cenario, a)]["total"] for a in xs], "o-", color=cor, label=rotulo)
-    xs = sorted(a for c, a in resultado if c == "um_servico")
-    eixo.plot(xs, [resultado[("um_servico", a)]["outros"] for a in xs], "s--", color=CINZA,
-              label="demais serviços (com o Carrefour lento)")
-    eixo.axhline(timeout_ms, color="#cf2338", lw=1, ls=":")
-    eixo.text(xs[0], timeout_ms + 120, f"timeout do backend ({timeout_ms:.0f} ms)", color="#cf2338", fontsize=8)
-    eixo.set_xlabel("atraso artificial (ms)")
-    eixo.set_ylabel("tempo total da busca (ms)")
-    eixo.set_title("Impacto da latência no tempo de resposta")
-    eixo.legend(frameon=False, fontsize=8)
-    figura = salvar_figura(fig, "fig-exp2-latencia.png")
-
-    tab = [
-        [("Só Carrefour" if c == "um_servico" else "Todos os 4"), a, v["total"], v["alvo"],
-         v["outros"] if c == "um_servico" else "–", f"{v['timeouts']}/{v['n']}", dec(v["responderam"])]
-        for (c, a), v in sorted(resultado.items())
-    ]
+    fig, eixo = plt.subplots(figsize=(8.3, 4))
+    um = sorted(a for c, a in resultado if c == "um_servico")
+    xs = [a / 1000 for a in um]
+    total = [resultado[("um_servico", a)]["total"] / 1000 for a in um]
+    cortado = [resultado[("um_servico", a)]["timeouts"] > 0 for a in um]
+    limite = timeout_ms / 1000
+    eixo.axhline(limite, color=FALHA, lw=1)
+    eixo.text(max(xs), limite + 0.1, f"timeout do backend: {limite:.0f} s", color=FALHA, fontsize=8.5, ha="right")
+    eixo.plot(xs, total, color=DESTAQUE, lw=2, zorder=2)
+    eixo.scatter([x for x, c in zip(xs, cortado) if not c], [t for t, c in zip(total, cortado) if not c],
+                 s=40, color=DESTAQUE, edgecolors="white", linewidths=1.2, zorder=3, label="busca com os 4 mercados")
+    eixo.scatter([x for x, c in zip(xs, cortado) if c], [t for t, c in zip(total, cortado) if c],
+                 s=70, marker="X", color=FALHA, edgecolors="white", linewidths=1, zorder=3,
+                 label="Carrefour cortado: busca volta com 3 mercados")
+    outros = [resultado[("um_servico", a)]["outros"] / 1000 for a in um]
+    eixo.plot(xs, outros, color=CINZA, lw=2, zorder=1)
+    eixo.text(xs[-1], outros[-1] + 0.15, "outros 3 serviços: ~4 ms, não são afetados", ha="right", fontsize=8.5,
+              color=TINTA_2)
+    eixo.annotate("a busca espera o Carrefour...", (2, 2), xytext=(2.6, 1.2), fontsize=8.5, color=TINTA_2,
+                  arrowprops={"arrowstyle": "-", "color": CINZA, "lw": 0.8})
+    eixo.annotate("...só até 5 s", (6, limite), xytext=(6.3, 3.7), fontsize=8.5, color=TINTA_2,
+                  arrowprops={"arrowstyle": "-", "color": CINZA, "lw": 0.8})
+    eixo.set_xlabel("atraso artificial do Carrefour (s)")
+    eixo.set_ylabel("tempo da busca (s)")
+    eixo.set_ylim(-0.2, limite + 0.5)
+    eixo.set_xlim(-0.2, max(xs) + 0.3)
+    eixo.legend(loc="center right", bbox_to_anchor=(1, 0.42))
+    todos = resultado.get(("todos", 2000))
+    extra = (f" Com os 4 atrasando 2 s juntos, a busca leva {todos['total'] / 1000:.1f} s, não 8 s.".replace(".", ",", 1)
+             if todos else "")
+    cabecalho(fig, "Um serviço lento atrasa a busca só até o timeout",
+              "Atraso artificial só no Carrefour; os pontos são a média de 3 buscas." + extra)
+    figura = salvar_figura(fig, "fig-exp2-detalhe.png")
+    tab = []
+    for a in sorted({a for _, a in resultado}):
+        um_, todos = resultado.get(("um_servico", a)), resultado.get(("todos", a))
+        tab.append([
+            a,
+            um_["total"] if um_ else "–",
+            um_["outros"] if um_ else "–",
+            f"{um_['timeouts']} de {um_['n']}" if um_ else "–",
+            f"{um_['responderam']:.0f}" if um_ else "–",
+            todos["total"] if todos else "–",
+        ])
     return (
         "### Experimento 2 – Latência da rede\n\n"
-        + tabela(["Cenário", "Atraso (ms)", "Busca total (ms)", "Carrefour (ms)", "Demais (ms)",
-                  "Timeouts Carrefour", "Serviços que responderam"], tab)
-        + f"\n\n![Experimento 2]({figura})\n"
+        + tabela(["Atraso (ms)", "Só o Carrefour atrasa: tempo da busca (ms)", "Tempo dos outros 3 (ms)",
+                  "Carrefour cortado pelo timeout", "Mercados na resposta", "Os 4 atrasam: tempo da busca (ms)"], tab)
+        + f"\n\n![Experimento 2]({principal})\n\nDetalhe:\n\n![Experimento 2, detalhe]({figura})\n"
     )
 
 

@@ -140,7 +140,7 @@ Roda os 6 experimentos do enunciado (~5 min) e grava os CSV em `docs/relatorio/d
 .venv/bin/python -m tools.documentos
 ```
 
-Gera o [relatório experimental](docs/pdf/relatorio-experimental.pdf) e a [documentação técnica](docs/pdf/documentacao-tecnica.pdf) a partir dos Markdown de `docs/`, com capa, sumário paginado, seções numeradas e legendas de figuras e tabelas. Precisa do Google Chrome. O modelo (capa, formatação e lista de documentos) fica em [docs/modelo/](docs/modelo/README.md).
+Gera o [relatório experimental](docs/pdf/relatorio-experimental.pdf) e a [documentação técnica](docs/pdf/documentacao-tecnica.pdf) a partir dos Markdown de `docs/`, com capa, sumário paginado, seções numeradas e legendas de figuras e tabelas. Precisa do Google Chrome; os diagramas UML (PlantUML, em [docs/diagramas/](docs/diagramas/)) são redesenhados se tiverem mudado, o que precisa do `plantuml` (`brew install plantuml`). O modelo (capa, formatação e lista de documentos) fica em [docs/modelo/](docs/modelo/README.md).
 
 ## Testes
 
@@ -175,6 +175,7 @@ Gera o [relatório experimental](docs/pdf/relatorio-experimental.pdf) e a [docum
 | [docs/tecnica/tolerancia-a-falhas.md](docs/tecnica/tolerancia-a-falhas.md) | Timeout (e justificativa), retry, circuit breaker, fallback, registro e simulação de falhas |
 | [docs/tecnica/deploy.md](docs/tecnica/deploy.md) | Deploy na VPS com Docker Compose ou no Dokploy (um contêiner por componente, um domínio só) |
 | [docs/relatorio/relatorio.md](docs/relatorio/relatorio.md) | Relatório experimental: tabelas, gráficos e análise |
+| [docs/apresentacao/apresentacao.pptx](docs/apresentacao/apresentacao.pptx) | Slides da apresentação (editáveis) |
 | [docs/apresentacao/roteiro.md](docs/apresentacao/roteiro.md) | Passo a passo da demonstração |
 | [docs/referencias/apis-reais/](docs/referencias/apis-reais/) | Anotações originais das rotas das APIs dos supermercados |
 | [docs/modelo/](docs/modelo/README.md) | Modelo dos PDFs: capa, formatação ABNT e lista de documentos |

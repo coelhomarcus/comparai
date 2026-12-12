@@ -19,20 +19,73 @@ from .sistema import DADOS, FIGURAS  # noqa: E402
 
 CORES = {sid: info.cor for sid, info in settings.SERVICES.items()}
 NOMES = {sid: info.nome for sid, info in settings.SERVICES.items()}
-TINTA = "#17201c"
-CINZA = "#8a948f"
+
+# Tinta e cores dos gráficos (as mesmas do template dos slides).
+TINTA = "#16142b"       # texto e marca principal
+TINTA_2 = "#5b5872"     # texto secundário, eixos e legenda
+CINZA = "#b9b6c8"       # marcas de contexto (o que não é o assunto do gráfico)
+GRADE = "#ebe9f2"       # grade em linha fina
+DESTAQUE = "#7c3aed"    # roxo do template: o assunto do gráfico
+DESTAQUE_CLARO = "#c4b5fd"
+CONTRASTE = "#f47230"   # segunda série, ao lado do roxo (validado para daltonismo)
+FAIXA = "#f3effe"       # fundo da janela de falha
+# Estados (sempre acompanhados de rótulo ou hachura, nunca só a cor).
+OK = "#0aac23"
+FALHA = "#dc3c3d"
+ATENCAO = "#f2a600"
+
+# Fontes do template (docs/apresentacao/fontes/); sem elas, a padrão do matplotlib.
+_FONTES = Path(__file__).resolve().parent.parent / "docs" / "apresentacao" / "fontes"
+_familia = "DejaVu Sans"
+if _FONTES.exists():
+    from matplotlib import font_manager
+
+    for _arquivo in sorted(_FONTES.glob("Inter-*.ttf")):
+        font_manager.fontManager.addfont(str(_arquivo))
+    _familia = "Inter"
 
 plt.rcParams.update({
-    "figure.dpi": 130,
+    "figure.dpi": 200,
+    "font.family": _familia,
     "font.size": 10,
+    "text.color": TINTA,
+    "axes.labelcolor": TINTA_2,
+    "axes.edgecolor": "#cfccdc",
+    "axes.linewidth": 0.8,
     "axes.spines.top": False,
     "axes.spines.right": False,
+    "axes.spines.left": False,
     "axes.grid": True,
-    "grid.color": "#e3e7e4",
+    "axes.grid.axis": "y",
+    "grid.color": GRADE,
+    "grid.linewidth": 0.8,
     "axes.axisbelow": True,
     "axes.titleweight": "bold",
-    "axes.titlesize": 11,
+    "axes.titlesize": 10.5,
+    "axes.titlelocation": "left",
+    "axes.titlepad": 8,
+    "xtick.color": TINTA_2,
+    "ytick.color": TINTA_2,
+    "ytick.left": False,
+    "legend.frameon": False,
+    "legend.fontsize": 8.5,
 })
+
+
+def cabecalho(fig, titulo: str, subtitulo: str) -> None:
+    """Título com a conclusão do gráfico e, abaixo, o subtítulo (o que foi medido)."""
+    fig.tight_layout()
+    topo = max(e.get_position().y1 for e in fig.axes)
+    altura = fig.get_figheight()
+    fig.text(0.01, topo + 0.5 / altura, titulo, ha="left", va="bottom", fontsize=13, fontweight="bold", color=TINTA)
+    fig.text(0.01, topo + 0.3 / altura, subtitulo, ha="left", va="bottom", fontsize=9.5, color=TINTA_2)
+
+
+def ms(valor: float) -> str:
+    """Tempo legível: 4 ms, 650 ms, 1,5 s."""
+    if valor >= 1000:
+        return f"{valor / 1000:.1f} s".replace(".", ",")
+    return f"{valor:.0f} ms"
 
 
 def salvar_csv(nome: str, linhas: list[dict[str, Any]]) -> Path:
@@ -52,7 +105,8 @@ def ler_csv(nome: str) -> list[dict[str, str]]:
 
 def salvar_figura(fig, nome: str) -> str:
     FIGURAS.mkdir(parents=True, exist_ok=True)
-    fig.tight_layout()
+    if not fig.texts:
+        fig.tight_layout()
     fig.savefig(FIGURAS / nome, bbox_inches="tight")
     plt.close(fig)
     return f"figuras/{nome}"

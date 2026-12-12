@@ -1,0 +1,40 @@
+@startuml fluxo-servico
+!include estilo.iuml
+
+start
+:GET /api/produtos?nome=...;
+:aplica o atraso artificial,\nse configurado;
+if (falha simulada\nativa?) then (não)
+else (sim)
+  switch (modo)
+  case (indisponível)
+    :responde 503;
+    stop
+  case (sem resposta)
+    :segura a conexão\nsem responder;
+    stop
+  case (intermitente)
+    :responde 500\n(com probabilidade\ntaxa_erro);
+    stop
+  endswitch
+endif
+if (termo no cache\n(últimos 5 min)?) then (sim)
+  :200 + produtos\norigem = cache;
+  stop
+else (não)
+  :adapter consulta a API real\n(timeout de 4 s);
+  if (API real respondeu?) then (sim)
+    :guarda no cache;
+    :200 + produtos\norigem = ao_vivo;
+    stop
+  else (não)
+    if (tem snapshot local?) then (sim)
+      :200 + produtos\norigem = snapshot;
+      stop
+    else (não)
+      :responde 502;
+      stop
+    endif
+  endif
+endif
+@enduml

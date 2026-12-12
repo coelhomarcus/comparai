@@ -10,247 +10,260 @@ Grupo: ______________________________________________
 
 ## 1. Introdução
 
-No Trabalho 1 construímos um comparador de preços de supermercados com sockets TCP e multithreading: um agregador consultava cinco supermercados fictícios, cada um com seu banco SQLite. Neste trabalho a aplicação evoluiu em três direções:
+No Trabalho 1 fizemos um comparador de preços com sockets TCP e cinco supermercados fictícios. Neste trabalho ele ganhou:
 
-1. **Interface Web**: o cliente de terminal virou uma página que mostra os preços, a situação de cada supermercado e o registro das chamadas em tempo real.
-2. **Dados reais e protocolo moderno**: os supermercados fictícios foram substituídos por quatro serviços que consultam as **APIs reais** do Atacadão, Carrefour, Mateus e Pão de Açúcar. Toda a comunicação entre frontend, backend e serviços usa **HTTP com JSON (REST)**.
-3. **Tolerância a falhas**: timeout em duas camadas, nova tentativa com espera exponencial, circuit breaker por serviço, resultado parcial, fallback para o último resultado bom e registro estruturado de eventos.
+1. **interface Web**: um site para o cliente e um painel de controle;
+2. **dados reais**: quatro serviços que consultam as APIs do Atacadão, Carrefour, Mateus e Pão de Açúcar, com toda a comunicação em **REST/JSON**;
+3. **tolerância a falhas**: timeout, nova tentativa, circuit breaker, resultado parcial, fallback e registro de eventos.
 
-Os detalhes de projeto estão na documentação técnica, que acompanha este relatório: [requisitos](../tecnica/requisitos.md), [arquitetura e diagramas](../tecnica/arquitetura.md), [endpoints e mensagens](../tecnica/api.md) e [tolerância a falhas](../tecnica/tolerancia-a-falhas.md).
+Os detalhes de projeto estão na documentação técnica.
 
 ## 2. Arquitetura
 
-```mermaid
-%% Figura: Arquitetura distribuída do Comparaí
-flowchart LR
-    C[Site do cliente<br/>HTML + JS :8080] -- REST/JSON --> B
-    P[Painel de controle<br/>HTML + JS :8081] -- REST/JSON --> B
-    B[Backend FastAPI :8000<br/>timeout, retry, circuit breaker,<br/>fallback, consolidação, registro]
-    B -- REST/JSON --> S1[Serviço Atacadão :5001]
-    B -- REST/JSON --> S2[Serviço Carrefour :5002]
-    B -- REST/JSON --> S3[Serviço Mateus :5003]
-    B -- REST/JSON --> S4[Serviço Pão de Açúcar :5004]
-    S1 -- HTTPS --> A1[(atacadao.com.br)]
-    S2 -- HTTPS --> A2[(mercado.carrefour.com.br)]
-    S3 -- HTTPS --> A3[(app.mateusmais.com.br)]
-    S4 -- HTTPS --> A4[(api.vendas.gpa.digital)]
-```
+![Arquitetura distribuída do Comparaí](../diagramas/arquitetura.svg)
 
-São **sete processos independentes**: o site do cliente e o painel de controle (servidores estáticos), o backend e um processo por supermercado. O site do cliente usa apenas a API pública (`/api/busca`, `/api/mercados`); o painel, usado para testar e demonstrar, usa a API administrativa (`/api/admin/...`) para simular falhas e acompanhar circuitos e o registro de chamadas. Cada serviço:
+São **sete processos independentes**: site do cliente, painel de controle, backend e um serviço por supermercado. Cada serviço expõe `GET /api/produtos?nome=arroz`, traduz a busca para a API real do seu supermercado e devolve os produtos num formato comum. Quando a API real falha ou demora mais de 4 s, ele usa um snapshot local (~260 produtos). Cada serviço também permite simular falhas (`PUT /admin/falhas`).
 
-- expõe a mesma interface REST (`GET /api/produtos?nome=arroz`), no formato sugerido pelo enunciado (`servico`, `produtos`, `preco`, `status`);
-- traduz a busca para o formato da API real do seu supermercado (GraphQL, turbo-stream do Remix, consulta de índice, REST) por meio de um *adapter*;
-- normaliza a resposta (nome, marca, preço, preço "de", disponibilidade, imagem, link);
-- mantém um cache de 5 min das respostas da API real e um **snapshot local** (~260 produtos), usado quando o site real falha ou demora mais de 4 s, ou para rodar sem internet;
-- permite simular falhas em tempo de execução (`PUT /admin/falhas`): atraso, indisponibilidade (503), ausência de resposta, falha intermitente e recuperação automática após um tempo.
-
-O backend consulta os quatro serviços **em paralelo** (`asyncio.gather`), isola a falha de cada um, consolida os produtos (ordenação por preço ou por preço por kg/L, calculado com a medida informada pela API do supermercado ou, na falta dela, a partir do nome) e devolve sempre uma resposta, mesmo parcial. Os diagramas de casos de uso, sequência e circuit breaker estão na documentação técnica ([arquitetura](../tecnica/arquitetura.md)).
+O backend consulta os quatro serviços **em paralelo**, isola a falha de cada um, ordena os produtos (por preço ou por preço por kg/L) e sempre devolve uma resposta, mesmo parcial.
 
 ## 3. Protocolo de comunicação
 
-Escolhemos a **Alternativa A (REST com JSON)**. As quatro APIs reais já são HTTP/JSON, o navegador consome JSON nativamente e o FastAPI publica o contrato de cada componente em OpenAPI (`/docs`), o que serve como documentação executável. Os códigos de status HTTP carregam a semântica da falha (503 indisponível, 500 erro, 502 erro na API real), usada pelo retry para decidir se repete. A comunicação é efetiva entre processos: o frontend chama o backend pela rede (`fetch`), e o backend chama cada serviço pela rede (`httpx`). Os endpoints e o formato das mensagens estão na documentação técnica ([endpoints e mensagens](../tecnica/api.md)).
+Usamos a **Alternativa A (REST com JSON)**: as APIs reais já são HTTP/JSON, o navegador lê JSON nativamente e o FastAPI publica o contrato em OpenAPI (`/docs`). Os códigos HTTP (503, 500, 502) indicam o tipo de falha ao retry. O frontend chama o backend pela rede (`fetch`), e o backend chama os serviços pela rede (`httpx`).
 
 ## 4. Mecanismos de tolerância a falhas
 
 Tabela: Mecanismos de tolerância a falhas e seus parâmetros
 
-| Mecanismo | Configuração | Justificativa resumida |
+| Mecanismo | Configuração | Justificativa |
 |---|---|---|
-| Timeout serviço → API real | 4 s | As APIs reais respondem em 0,2–2 s; o Carrefour tem picos de ~6 s. Acima de 4 s o serviço usa o snapshot. |
-| Timeout backend → serviço | 5 s por tentativa, 1 s para conectar | 1 s acima do timeout interno, para o serviço conseguir responder com o snapshot; acima de 5 s é melhor mostrar o resultado parcial do que deixar a página parada. |
-| Prazo total por serviço | 6 s | Nenhuma combinação de tentativas segura a busca além disso. |
-| Retry | até 3 tentativas, espera 0,2 s e 0,4 s (±25 %) | Só para conexão recusada e HTTP 500/502/503/504. Timeout não é repetido: o serviço está lento e repetir dobraria a espera. |
-| Circuit breaker | abre com 3 falhas seguidas; testa após 15 s | Uma chamada de teste no estado meio-aberto; sucesso fecha, falha reabre. |
-| Fallback | último resultado bom do serviço, até 10 min | Degradação controlada: o usuário vê o preço salvo, marcado como tal. |
-| Registro | cada tentativa, retry, transição de circuito, fallback | Em memória (painel), `logs/eventos.jsonl` e terminal. |
-
-Os detalhes e a justificativa de cada valor estão na documentação técnica ([tolerância a falhas](../tecnica/tolerancia-a-falhas.md)).
+| Timeout serviço → API real | 4 s | As APIs reais levam 0,2–2 s, com picos de ~6 s; depois de 4 s o serviço usa o snapshot. |
+| Timeout backend → serviço | 5 s por tentativa | 1 s acima do anterior, para o serviço responder com o snapshot. |
+| Prazo total por serviço | 6 s | Limita a soma das tentativas. |
+| Retry | até 3 tentativas, espera 0,2 s e 0,4 s | Só para conexão recusada e HTTP 5xx; timeout não é repetido. |
+| Circuit breaker | abre com 3 falhas seguidas; testa após 15 s | Para de chamar um serviço que está fora e testa sozinho a volta. |
+| Fallback | último resultado bom, até 10 min | O usuário vê o preço salvo, marcado como tal. |
+| Registro | toda tentativa, retry, mudança de circuito e fallback | Em memória (painel), `logs/eventos.jsonl` e terminal. |
 
 ## 5. Metodologia dos experimentos
 
-- **Ambiente:** Apple M1 (8 núcleos, 8 GB), macOS 26.6, Python 3.12.16; todos os processos na mesma máquina, comunicando por `127.0.0.1`.
-- **Execução:** `python -m experiments` sobe os 4 serviços e o backend como processos separados, aplica as falhas pela própria API REST (`PUT /api/admin/servicos/{id}/falhas`), encerra e reinicia processos quando o experimento pede, e grava os dados brutos em CSV (`docs/relatorio/dados/`). As tabelas e os gráficos abaixo são gerados a partir desses CSV.
-- **Dados:** os serviços consultaram as APIs reais (modo `auto`). Para não sobrecarregar os sites reais e para isolar o efeito estudado, os experimentos 2 a 6 aquecem o cache dos serviços antes de medir: a única latência variável passa a ser a artificial. O experimento 1 mede as duas situações.
-- **Termos buscados:** arroz, feijão, café, leite, açúcar, macarrão, óleo de soja, biscoito, manteiga, sal.
-- Durante a execução o backend registrou 7.090 tentativas de chamada em `logs/eventos.jsonl`.
+- **Ambiente:** Apple M1 (8 núcleos, 8 GB), macOS 26.6, Python 3.12; todos os processos na mesma máquina (`127.0.0.1`).
+- **Execução:** `python -m experiments` sobe os serviços e o backend, aplica as falhas pela API REST, encerra e reinicia processos e grava os dados em CSV (`docs/relatorio/dados/`), de onde saem as tabelas e os gráficos.
+- **Dados:** APIs reais. Os experimentos 2 a 6 aquecem o cache antes de medir, para que só a latência artificial varie; o experimento 1 mede com e sem cache.
+- **Termos:** arroz, feijão, café, leite, açúcar, macarrão, óleo de soja, biscoito, manteiga, sal.
 
 ## 6. Resultados
 
 ### Experimento 1 – Funcionamento normal
 
-Dez buscas com todos os serviços no ar, primeiro com o cache dos serviços vazio (cada serviço consulta o site real) e depois com o cache cheio.
+Dez buscas com todos os serviços no ar: primeiro sem cache (API real), depois com cache.
+
+**Como ler:** cada linha é um serviço; "Busca completa" é o tempo que o usuário espera. "Pior caso" é a busca mais lenta das dez.
 
 Tabela: Tempos de resposta com todos os serviços no ar (experimento 1)
 
-| Fase | Serviço | Tempo médio (ms) | Máximo (ms) | Sucesso | Produtos (média) |
+| Fase | Serviço | Tempo médio (ms) | Pior caso (ms) | Respondeu | Produtos por busca |
 |---|---|---|---|---|---|
-| API real | Atacadão | 835,3 | 1.749,1 | 10/10 | 9,6 |
-| API real | Carrefour | 795,0 | 1.207,7 | 10/10 | 10,0 |
-| API real | Mateus | 68,5 | 173,3 | 10/10 | 10,0 |
-| API real | Pão de Açúcar | 128,9 | 287,0 | 10/10 | 9,5 |
-| API real | **Busca completa** | **983,1** | **1.749,7** | | ~39 |
-| Cache | Atacadão | 2,8 | 4,5 | 10/10 | 9,6 |
-| Cache | Carrefour | 2,8 | 4,5 | 10/10 | 10,0 |
-| Cache | Mateus | 2,9 | 5,2 | 10/10 | 10,0 |
-| Cache | Pão de Açúcar | 2,9 | 5,1 | 10/10 | 9,5 |
-| Cache | **Busca completa** | **4,3** | **7,0** | | ~39 |
+| API real | Atacadão | 1.055,2 | 3.170,5 | 10 de 10 | 9,9 |
+| API real | Carrefour | 1.202,4 | 2.362,3 | 10 de 10 | 10,0 |
+| API real | Mateus | 494,0 | 668,3 | 10 de 10 | 10,0 |
+| API real | Pão de Açúcar | 105,1 | 238,8 | 10 de 10 | 9,5 |
+| API real | **Busca completa** | **1.460,8** | **3.171,4** | | |
+| Com cache | Atacadão | 2,7 | 4,4 | 10 de 10 | 9,9 |
+| Com cache | Carrefour | 2,5 | 3,8 | 10 de 10 | 10,0 |
+| Com cache | Mateus | 2,8 | 4,4 | 10 de 10 | 10,0 |
+| Com cache | Pão de Açúcar | 2,7 | 4,3 | 10 de 10 | 9,5 |
+| Com cache | **Busca completa** | **4,0** | **6,3** | | |
 
-![Experimento 1: tempo por serviço e efeito do paralelismo](figuras/fig-exp1-normal.png)
+![Experimento 1: em paralelo, a busca fica 2× mais rápida](figuras/fig-exp1-normal.png)
 
-**Análise.** Os quatro serviços responderam em todas as buscas, entregando ~39 produtos por busca. Com a API real, Atacadão e Carrefour dominam o tempo (~0,8 s cada), enquanto Mateus e Pão de Açúcar respondem em 70–130 ms. Como as chamadas são paralelas, a busca completa levou em média **983 ms**, próximo do serviço mais lento, contra **1.828 ms** se os serviços fossem consultados um após o outro (soma dos tempos) — ganho de 1,9×, o mesmo efeito observado no Trabalho 1 com threads. Com o cache, a busca inteira leva **4,3 ms**: esse é o custo da nossa própria camada distribuída (frontend → backend → 4 serviços → backend), duas ordens de grandeza abaixo da latência dos sites reais. Ou seja, o gargalo do sistema é externo, o que justifica o cache e o snapshot nos serviços.
+**Análise.** Os quatro serviços responderam em todas as buscas. Com a API real, Atacadão e Carrefour levam ~1,1 s, o Mateus ~0,5 s e o Pão de Açúcar ~0,1 s. Como as chamadas são paralelas, cada busca leva o tempo do serviço mais lento naquela busca, que varia (ora o Atacadão, ora o Carrefour); por isso a média, **1.461 ms**, passa da média de cada serviço. Em sequência seriam **2.857 ms** (2,0× mais lento). Com cache, a busca leva **4,0 ms**: o custo da nossa camada distribuída é pequeno, e o gargalo são os sites externos.
 
 ### Experimento 2 – Latência da rede
 
-Atraso artificial configurado em um serviço (Carrefour, de 0 a 8 s) e, depois, nos quatro ao mesmo tempo (0 a 2 s). Três buscas por valor.
+Atraso artificial no Carrefour (0 a 8 s) e depois nos quatro serviços ao mesmo tempo (0 a 2 s); três buscas por valor.
+
+**Como ler:** cada linha é um atraso. A coluna "Carrefour cortado" conta em quantas das 3 buscas o backend desistiu do Carrefour por timeout; nesse caso a resposta veio com 3 mercados.
 
 Tabela: Tempo da busca em função do atraso artificial (experimento 2)
 
-| Cenário | Atraso (ms) | Busca total (ms) | Carrefour (ms) | Demais (ms) | Timeouts do Carrefour | Serviços que responderam |
-|---|---|---|---|---|---|---|
-| Só Carrefour | 0 | 2,8 | 1,8 | 1,9 | 0/3 | 4 |
-| Só Carrefour | 500 | 509,9 | 507,9 | 4,5 | 0/3 | 4 |
-| Só Carrefour | 1000 | 1.010,8 | 1.008,6 | 4,2 | 0/3 | 4 |
-| Só Carrefour | 2000 | 2.010,8 | 2.008,9 | 4,3 | 0/3 | 4 |
-| Só Carrefour | 3000 | 3.008,6 | 3.006,9 | 4,2 | 0/3 | 4 |
-| Só Carrefour | 4000 | 4.009,6 | 4.007,9 | 4,3 | 0/3 | 4 |
-| Só Carrefour | 4500 | 4.510,6 | 4.508,8 | 3,9 | 0/3 | 4 |
-| Só Carrefour | 6000 | 5.009,3 | 5.007,5 | 5,5 | 3/3 | 3 |
-| Só Carrefour | 8000 | 5.006,7 | 5.005,1 | 7,0 | 3/3 | 3 |
-| Todos os 4 | 500 | 513,3 | 509,9 | – | 0/3 | 4 |
-| Todos os 4 | 1000 | 1.013,2 | 1.010,7 | – | 0/3 | 4 |
-| Todos os 4 | 2000 | 2.011,7 | 2.008,8 | – | 0/3 | 4 |
+| Atraso (ms) | Só o Carrefour atrasa: tempo da busca (ms) | Tempo dos outros 3 (ms) | Carrefour cortado pelo timeout | Mercados na resposta | Os 4 atrasam: tempo da busca (ms) |
+|---|---|---|---|---|---|
+| 0 | 2,7 | 1,8 | 0 de 3 | 4 | 4,3 |
+| 250 | 259,1 | 3,5 | 0 de 3 | 4 | 261,5 |
+| 500 | 508,4 | 3,9 | 0 de 3 | 4 | 513,2 |
+| 1000 | 1.009,5 | 4,1 | 0 de 3 | 4 | 1.012,1 |
+| 2000 | 2.009,3 | 4,3 | 0 de 3 | 4 | 2.012,6 |
+| 3000 | 3.009,7 | 4,4 | 0 de 3 | 4 | – |
+| 4000 | 4.007,9 | 3,8 | 0 de 3 | 4 | – |
+| 4500 | 4.510,3 | 4,6 | 0 de 3 | 4 | – |
+| 6000 | 5.005,8 | 5,1 | 3 de 3 | 3 | – |
+| 8000 | 5.006,1 | 5,8 | 3 de 3 | 3 | – |
 
-![Experimento 2: tempo da busca em função do atraso](figuras/fig-exp2-latencia.png)
+![Experimento 2: um mercado lento atrasa a busca no máximo 5 s](figuras/fig-exp2-latencia.png)
 
-**Análise.** O tempo da busca cresce linearmente com o atraso do serviço mais lento (inclinação 1) e **não** com a soma dos atrasos: com os quatro serviços atrasando 2 s, a busca leva 2,0 s, não 8 s. Os demais serviços não são afetados pelo Carrefour lento (≈4 ms em todos os casos), porque as chamadas são independentes e assíncronas. A partir de 5 s o **timeout** limita a espera: com 6 s ou 8 s de atraso a busca termina em 5,0 s, o Carrefour aparece como "não respondeu a tempo" e o usuário recebe os produtos dos outros três. Sem o timeout, um serviço travado (modo "sem resposta") seguraria a busca indefinidamente. O experimento também mostra o custo do timeout: entre 0 e 5 s, um único serviço lento atrasa a página inteira, o que motivou deixar o limite em 5 s e não em valores maiores.
+**Análise.** O tempo da busca acompanha o serviço mais lento, não a soma: com os quatro atrasando 2 s, a busca leva 2 s. Os outros serviços não são afetados (~4 ms). A partir de 5 s o **timeout** corta a espera: com 6 s ou 8 s de atraso, a busca termina em 5 s e o usuário recebe os produtos dos outros três.
 
 ### Experimento 3 – Serviço indisponível
 
-Oito buscas em cada fase: normal; processo do Pão de Açúcar encerrado; processo encerrado com fallback ligado; processo de volta, mas respondendo HTTP 503.
+Oito buscas por fase: normal; Pão de Açúcar encerrado; encerrado com o preço salvo (fallback) ligado; de volta, mas respondendo HTTP 503.
+
+**Como ler:** cada linha é uma fase de 8 buscas. A terceira coluna diz o que aconteceu com o Pão de Açúcar nessas buscas; "bloqueado pelo circuito" quer dizer que o backend nem tentou chamá-lo.
 
 Tabela: Comportamento com o Pão de Açúcar indisponível (experimento 3)
 
-| Fase | Buscas | Tempo médio (ms) | Status do Pão de Açúcar | Demais serviços ok | Produtos por busca | Buscas com fallback | Falhas no log |
-|---|---|---|---|---|---|---|---|
-| Normal | 8 | 2,8 | sucesso (8) | 24/24 | 38,9 | 0 | 0 |
-| Processo encerrado | 8 | 251,8 | indisponível (3), circuito aberto (5) | 24/24 | 29,5 | 0 | 14 |
-| Processo encerrado + fallback | 8 | 226,7 | indisponível (3), circuito aberto (5) | 24/24 | 38,9 | 8 | 14 |
-| HTTP 503 | 8 | 239,3 | indisponível (3), circuito aberto (5) | 24/24 | 29,5 | 0 | 14 |
+| Fase | Tempo médio da busca (ms) | Pão de Açúcar (8 buscas) | Outros 3 responderam | Produtos por busca | Buscas com preço salvo | Falhas registradas |
+|---|---|---|---|---|---|---|
+| Normal | 2,6 | respondeu em 8 | 24 de 24 | 39,2 | 0 | 0 |
+| Processo encerrado | 231,8 | indisponível em 3; bloqueado pelo circuito em 5 | 24 de 24 | 29,9 | 0 | 14 |
+| Encerrado, com preço salvo | 219,2 | indisponível em 3; bloqueado pelo circuito em 5 | 24 de 24 | 39,2 | 8 | 14 |
+| Respondendo HTTP 503 | 226,7 | indisponível em 3; bloqueado pelo circuito em 5 | 24 de 24 | 29,9 | 0 | 14 |
 
-![Experimento 3: produtos devolvidos por busca](figuras/fig-exp3-indisponivel.png)
+![Experimento 3: com um mercado fora, o usuário recebe os outros três](figuras/fig-exp3-indisponivel.png)
 
-**Análise.** Em todas as 24 buscas com o Pão de Açúcar fora do ar, **os outros três serviços responderam normalmente** (72/72 chamadas com sucesso) e o usuário recebeu ~30 produtos em vez de ~39 — resultado parcial, com o aviso de qual mercado falhou e por quê. As duas formas de indisponibilidade foram identificadas corretamente: conexão recusada (processo encerrado) e HTTP 503 (processo no ar, mas sem atender) resultam em `indisponivel` após 3 tentativas. Cada uma dessas buscas levou ~650 ms (663 ms e 630 ms em média), que é o custo das duas esperas do retry (0,2 s + 0,4 s). A partir da 4ª busca o circuito abriu e as buscas voltaram a levar ~5 ms, porque o backend deixou de chamar o serviço. Com o fallback ligado, o backend completou a resposta com o último resultado bom do Pão de Açúcar: as 8 buscas tiveram ~39 produtos, como no funcionamento normal, marcados no site do cliente como "preço salvo". Todas as falhas ficaram no registro: 9 tentativas com erro (3 buscas × 3 tentativas) e 5 chamadas bloqueadas pelo circuito por fase.
+**Análise.** Com o Pão de Açúcar fora, **os outros três responderam em todas as 24 buscas** (72/72 chamadas), e o usuário recebeu ~30 produtos em vez de ~39, com o aviso da falha. Processo encerrado e HTTP 503 foram identificados como `indisponivel` após 3 tentativas, em ~600 ms (as esperas do retry). A partir da 4ª busca o circuito abriu, e as buscas voltaram a ~4 ms. Com o fallback, as buscas tiveram ~39 produtos, marcados como "preço salvo".
 
 ### Experimento 4 – Falhas recorrentes e Circuit Breaker
 
-Uma busca por segundo durante 45 s; o Mateus respondeu HTTP 503 de t = 5 s a t = 25 s.
+Uma busca por segundo durante 45 s; o Mateus respondeu 503 de t = 5 s a t = 25 s.
+
+**Como ler:** uma linha a cada vez que o comportamento muda. "Tentativas" é quantas vezes o backend chamou o Mateus naquela busca (0 = circuito aberto); a última coluna soma todas as chamadas desde o início.
 
 Tabela: Linha do tempo do circuit breaker do Mateus (experimento 4)
 
-| t (s) | Status do Mateus | Circuito | Tentativas | Tempo (ms) | Requisições que chegaram ao serviço |
-|---|---|---|---|---|---|
-| 0,0 | sucesso | fechado | 1 | 3 | 1 |
-| 5,7 | indisponível | fechado (1/3) | 3 | 678 | 8 |
-| 7,6 | indisponível | **aberto** (3/3) | 3 | 549 | 14 |
-| 8,0 | circuito aberto | aberto | 0 | 0 | 14 |
-| 23,0 | indisponível (teste) | meio-aberto → **aberto** | 1 | 7 | 15 |
-| 24,0 | circuito aberto | aberto | 0 | 0 | 15 |
-| 39,0 | sucesso (teste) | meio-aberto → **fechado** | 1 | 9 | 16 |
+| Tempo (s) | O que aconteceu com o Mateus | Tentativas | Duração da chamada (ms) | Chamadas ao Mateus até aqui |
+|---|---|---|---|---|
+| 0,0 | responde normalmente | 1 | 4 | 1 |
+| 5,6 | primeira falha (retry tenta 3 vezes) | 3 | 621 | 8 |
+| 7,7 | nova falha: circuito abre | 3 | 658 | 14 |
+| 8,0 | buscas seguintes nem chamam o serviço | 0 | 0 | 14 |
+| 23,0 | teste falhou: circuito continua aberto | 1 | 9 | 15 |
+| 24,0 | buscas seguintes nem chamam o serviço | 0 | 0 | 15 |
+| 39,0 | teste passou: circuito fecha | 1 | 8 | 16 |
 
-![Experimento 4: estado do circuito e requisições que chegaram ao Mateus](figuras/fig-exp4-circuit-breaker.png)
+![Experimento 4: o circuit breaker cortou 83 % das chamadas ao serviço com falha](figuras/fig-exp4-circuit-breaker.png)
 
-**Análise.** O experimento mostra o ciclo completo do disjuntor:
+**Análise.** A tabela mostra o ciclo do disjuntor:
 
-1. **Identificação das falhas:** as três primeiras buscas após a falha (t = 5,7 s a 7,6 s) fizeram 3 tentativas cada (9 requisições ao Mateus).
-2. **Abertura:** na 3ª falha seguida o circuito abriu (t = 7,6 s).
-3. **Bloqueio temporário:** de t = 8 s a 22 s, 15 buscas encontraram o circuito aberto e **nenhuma requisição chegou ao Mateus** (a linha vermelha do gráfico fica plana enquanto a cinza continua subindo). Essas buscas levaram 0 ms para o Mateus — o usuário não espera por um serviço que sabidamente está fora.
-4. **Tentativa de recuperação:** em t = 23 s (15 s depois da abertura) a busca virou a chamada de teste (meio-aberto). O Mateus ainda estava fora, o teste falhou com uma única requisição e o circuito reabriu por mais 15 s.
-5. **Retorno ao normal:** o Mateus voltou em t = 25 s; em t = 39 s o novo teste teve sucesso e o circuito fechou. Daí em diante, uma requisição por busca.
+1. as três primeiras buscas após a falha fizeram 3 tentativas cada;
+2. na 3ª falha seguida o circuito abriu (t = 7,7 s);
+3. de t = 8 s a 22 s, **nenhuma requisição chegou ao Mateus**;
+4. em t = 23 s a chamada de teste falhou, e o circuito reabriu;
+5. em t = 39 s o teste passou, e o circuito fechou.
 
-Nos 20 s em que o Mateus ficou fora do ar, ele recebeu só 10 requisições (9 das buscas que abriram o circuito e 1 teste), contra 60 que receberia sem o disjuntor (20 buscas × 3 tentativas): redução de 83 %. O custo é a recuperação mais lenta: o serviço voltou em t = 25 s, mas só foi consultado de novo em t = 39 s. O tempo de 15 s equilibra esse atraso com a proteção ao serviço.
+Durante a falha, o Mateus recebeu 10 requisições em vez de 60 (−83 %); as 60 são estimadas: 20 buscas × 3 tentativas, o que aconteceria sem o circuit breaker. O custo: o serviço voltou em t = 25 s, mas só foi consultado de novo em t = 39 s.
 
 ### Experimento 5 – Múltiplas requisições simultâneas
 
-N clientes (sessões HTTP independentes) disparando buscas ao mesmo tempo, 4 buscas cada. Cenário "normal" com os serviços respondendo do cache, e cenário com o Atacadão atrasando 1 s.
+De 1 a 100 usuários buscando ao mesmo tempo, 4 buscas cada, com os serviços no cache e depois com o Atacadão atrasando 1 s.
 
-Tabela: Latência e vazão com clientes simultâneos (experimento 5)
+**Como ler:** "Metade das buscas abaixo de" é a mediana; "95 % das buscas abaixo de" é o tempo que quase todos os usuários esperam (percentil 95). "Buscas por segundo" é quantas buscas o backend completou por segundo naquela rodada.
 
-| Cenário | Clientes | Buscas | Média (ms) | Mediana (ms) | p95 (ms) | Buscas/s | Com os 4 mercados | Erros |
-|---|---|---|---|---|---|---|---|---|
-| Normal | 1 | 4 | 10,1 | 4,7 | 26,7 | 83,3 | 4/4 | 0 |
-| Normal | 5 | 20 | 26,4 | 26,5 | 45,1 | 155,0 | 20/20 | 0 |
-| Normal | 10 | 40 | 60,3 | 60,9 | 95,3 | 136,1 | 40/40 | 0 |
-| Normal | 25 | 100 | 182,2 | 153,8 | 434,7 | 107,6 | 100/100 | 0 |
-| Normal | 50 | 200 | 295,1 | 170,5 | 838,0 | 138,7 | 200/200 | 0 |
-| Normal | 100 | 400 | 1.040,2 | 938,3 | 2.702,7 | 80,3 | 400/400 | 0 |
-| Atacadão +1 s | 1 | 4 | 1.031,9 | 1.026,6 | 1.054,7 | 1,0 | 4/4 | 0 |
-| Atacadão +1 s | 10 | 40 | 1.034,4 | 1.020,9 | 1.087,5 | 9,5 | 40/40 | 0 |
-| Atacadão +1 s | 25 | 100 | 1.073,6 | 1.045,4 | 1.213,8 | 22,7 | 100/100 | 0 |
-| Atacadão +1 s | 50 | 200 | 1.165,4 | 1.089,8 | 1.584,6 | 39,9 | 200/200 | 0 |
-| Atacadão +1 s | 100 | 400 | 2.063,8 | 1.591,8 | 4.553,5 | 45,5 | 400/400 | 0 |
+Tabela: Tempo de resposta e vazão com usuários simultâneos (experimento 5)
 
-![Experimento 5: latência e vazão com clientes simultâneos](figuras/fig-exp5-concorrencia.png)
+| Cenário | Usuários simultâneos | Buscas | Metade das buscas abaixo de (ms) | 95 % das buscas abaixo de (ms) | Buscas por segundo | Erros |
+|---|---|---|---|---|---|---|
+| Normal | 1 | 4 | 4,7 | 23,9 | 93,0 | 0 |
+| Normal | 5 | 20 | 28,7 | 40,7 | 143,9 | 0 |
+| Normal | 10 | 40 | 59,9 | 106,3 | 137,5 | 0 |
+| Normal | 25 | 100 | 149,3 | 426,3 | 99,9 | 0 |
+| Normal | 50 | 200 | 181,8 | 723,7 | 154,0 | 0 |
+| Normal | 100 | 400 | 1.368,1 | 3.088,2 | 60,1 | 0 |
+| Atacadão +1 s | 1 | 4 | 1.026,0 | 1.041,0 | 1,0 | 0 |
+| Atacadão +1 s | 5 | 20 | 1.019,9 | 1.052,2 | 4,8 | 0 |
+| Atacadão +1 s | 10 | 40 | 1.025,6 | 1.085,9 | 9,5 | 0 |
+| Atacadão +1 s | 25 | 100 | 1.016,4 | 1.235,9 | 22,5 | 0 |
+| Atacadão +1 s | 50 | 200 | 1.090,4 | 1.385,6 | 41,6 | 0 |
+| Atacadão +1 s | 100 | 400 | 1.111,8 | 3.529,6 | 43,3 | 0 |
 
-**Análise.** O backend atendeu **todas as 1.528 buscas sem erro e com os quatro mercados** em todos os níveis de concorrência. No cenário normal, a latência fica abaixo de 100 ms (p95) até 10 clientes simultâneos e a vazão atinge ~155 buscas/s — cada busca gera 4 chamadas, então são ~620 chamadas HTTP por segundo entre backend e serviços. A partir de 25 clientes a latência cresce e a vazão cai: backend e serviços rodam, cada um, em um único processo com um único laço de eventos, que passa a disputar a CPU com 4 × N conexões e com a gravação do registro de eventos (uma linha por tentativa no arquivo e no terminal). Com 100 clientes a mediana chega a 0,9 s e o p95 a 2,7 s, ainda sem nenhuma falha.
+![Experimento 5: até 5 usuários simultâneos, as buscas ficam dentro da meta](figuras/fig-exp5-concorrencia.png)
 
-O cenário com o Atacadão lento mostra a vantagem do modelo assíncrono: a latência fica presa em ~1 s (o atraso do serviço) e a vazão **cresce quase linearmente** com o número de clientes (1 → 9,5 → 22,7 → 39,9 buscas/s), porque as buscas que esperam o Atacadão não ocupam threads nem bloqueiam as outras. Para escalar além de ~50 clientes, os próximos passos seriam rodar várias instâncias do backend (ex.: `uvicorn --workers`) atrás de um balanceador e registrar eventos de forma assíncrona.
+**Análise.** As **1.528 buscas** foram atendidas sem erro e com os quatro mercados. No cenário normal, 95 % das buscas ficam abaixo de 41 ms com 5 usuários, dentro da meta do RNF06 (100 ms), e de 106 ms com 10; a vazão chega a ~154 buscas/s. Acima de 25 usuários o tempo sobe, porque backend e serviços rodam num único processo cada. Com o Atacadão lento, o tempo fica em ~1 s e a vazão **cresce com o número de usuários** (1 → 43 buscas/s), porque as buscas em espera não bloqueiam as outras.
 
 ### Experimento 6 – Recuperação do serviço
 
-Uma busca por segundo durante 45 s. O processo do Atacadão foi encerrado em t = 5 s e iniciado novamente em t = 20 s; o backend ficou rodando o tempo todo.
+Uma busca por segundo durante 45 s; o processo do Atacadão foi encerrado em t = 5 s e reiniciado em t = 20 s, sem reiniciar o backend.
 
 Tabela: Resumo da queda e da recuperação do Atacadão (experimento 6)
 
 | Medida | Valor |
 |---|---|
 | Processo encerrado em | 5 s |
-| Primeira falha detectada em | 5,7 s |
-| Circuito aberto em | 7,7 s |
+| Primeira falha detectada em | 5,6 s |
+| Circuito aberto em | 7,5 s |
 | Processo reiniciado em | 20 s |
-| Primeira resposta com sucesso após o restart | 23,7 s |
-| Tempo entre o restart e a recuperação | 3,7 s |
+| Primeira resposta com sucesso após o restart | 23,8 s |
+| Tempo entre o restart e a recuperação | 3,8 s |
 | Buscas sem o Atacadão | 18 de 45 |
 | Buscas em que os outros 3 responderam | 45 de 45 |
 
+**Como ler:** a mesma linha do tempo do experimento 4, agora com o processo encerrado e reiniciado.
+
 Tabela: Linha do tempo da recuperação do Atacadão (experimento 6)
 
-| t (s) | Status do Atacadão | Circuito | Tentativas | Tempo (ms) | Requisições que chegaram ao serviço |
-|---|---|---|---|---|---|
-| 0,0 | sucesso | fechado | 1 | 5 | 1 |
-| 5,7 | indisponível | fechado | 3 | 677 | 5 |
-| 7,7 | indisponível | aberto | 3 | 697 | 5 |
-| 8,0 | circuito aberto | aberto | 0 | 0 | 5 |
-| 23,7 | sucesso (teste) | meio-aberto → fechado | 1 | 693 | 6 |
+| Tempo (s) | O que aconteceu com o Atacadão | Tentativas | Duração da chamada (ms) |
+|---|---|---|---|
+| 0,0 | responde normalmente | 1 | 4 |
+| 5,6 | primeira falha (retry tenta 3 vezes) | 3 | 590 |
+| 7,5 | nova falha: circuito abre | 3 | 496 |
+| 8,0 | buscas seguintes nem chamam o serviço | 0 | 0 |
+| 23,8 | teste passou: circuito fecha | 1 | 819 |
 
-![Experimento 6: queda e recuperação do Atacadão](figuras/fig-exp6-recuperacao.png)
+![Experimento 6: o Atacadão voltou sozinho, sem reiniciar o backend](figuras/fig-exp6-recuperacao.png)
 
-**Análise.** A queda foi detectada na primeira busca após o encerramento (0,7 s depois) e o circuito abriu em 2,7 s. O processo voltou em t = 20 s, e em t = 23,7 s — assim que o tempo de espera do circuito terminou — a chamada de teste teve sucesso e o Atacadão voltou a participar das buscas, **sem reiniciar o backend**. Isso funciona porque o backend não guarda conexões fixas com os serviços: o pool do `httpx` descarta conexões que falharam e abre novas na próxima tentativa, e o circuit breaker faz a verificação periódica. A chamada de teste levou 693 ms porque o serviço recém-iniciado estava com o cache vazio e consultou o site real do Atacadão. Em nenhuma das 45 buscas os outros três mercados deixaram de responder.
+**Análise.** A queda foi detectada 0,6 s depois do encerramento, e o circuito abriu em 2,5 s. O processo voltou em t = 20 s; em t = 23,8 s, ao fim da espera do circuito, a chamada de teste passou e o Atacadão voltou às buscas **sem reiniciar o backend**. Os outros três responderam em todas as 45 buscas.
 
 ## 7. Discussão dos mecanismos de recuperação
 
-- **Timeout** é o mecanismo mais básico e o mais importante: sem ele, um único serviço travado faz a busca inteira travar (experimento 2). O valor é um compromisso — curto demais descarta respostas lentas mas válidas (o Carrefour real chega a 6 s), longo demais deixa a página parada. As duas camadas (4 s no serviço, 5 s no backend) resolvem parte desse conflito: o serviço lento ainda devolve o snapshot antes de o backend desistir.
-- **Retry** resolve falhas passageiras (um serviço reiniciando, uma conexão derrubada), mas tem custo: ~0,6 s por busca enquanto o serviço está realmente fora (experimento 3). Por isso ele é restrito a erros transitórios, nunca repete timeouts, tem limite de 3 tentativas e de prazo total, e usa jitter para não sincronizar vários clientes.
-- **Circuit breaker** complementa o retry: quando a falha deixa de ser passageira, ele para de gastar tempo do usuário e requisições do serviço doente (de 60 para 10 requisições no experimento 4) e testa a recuperação sozinho (experimentos 4 e 6). O preço é uma janela em que o serviço já voltou mas ainda não é consultado (até 15 s).
-- **Resultado parcial e fallback** garantem que a falha de um serviço reduz a qualidade da resposta, e não a disponibilidade da aplicação: em todos os experimentos o usuário recebeu os produtos dos serviços que responderam, e com o fallback chegou a receber o resultado completo (com preços salvos, sinalizados).
-- **Registro de eventos** foi o que tornou os experimentos analisáveis: cada tentativa, espera, transição de circuito e fallback ficou registrada com horário, tempo e motivo, e o painel de controle mostra a mesma informação ao vivo durante a demonstração.
+- **Timeout:** o mais importante; sem ele, um serviço travado trava a busca inteira (experimento 2).
+- **Retry:** resolve falhas passageiras, mas custa ~0,6 s quando o serviço está mesmo fora (experimento 3); por isso tem limite e não repete timeouts.
+- **Circuit breaker:** quando a falha persiste, para de chamar o serviço (de 60 para 10 requisições) e testa a volta sozinho (experimentos 4 e 6). O custo é até 15 s de atraso para reincorporar o serviço.
+- **Resultado parcial e fallback:** a falha de um serviço reduz a resposta, mas não derruba a aplicação.
+- **Registro de eventos:** permitiu analisar os experimentos e mostra tudo ao vivo no painel.
 
 ## 8. Conclusões
 
-A aplicação cumpre o objetivo do trabalho: uma interface Web, um backend e quatro serviços independentes que integram APIs reais de supermercados por REST/JSON, e que **continua funcionando quando parte da infraestrutura falha**. Os experimentos mostraram que:
+Os experimentos mostraram que:
 
-1. a consulta paralela torna o tempo da busca igual ao do serviço mais lento, não à soma (983 ms contra 1.828 ms com as APIs reais);
-2. o timeout limita a espera do usuário a 5 s, qualquer que seja o atraso ou travamento de um serviço;
-3. a falha de um serviço — processo encerrado ou HTTP 503 — não afeta os demais (100 % das chamadas aos outros serviços com sucesso) e gera resultado parcial devidamente sinalizado;
-4. o circuit breaker reduziu em 83 % as requisições a um serviço com falha recorrente e detectou sozinho a recuperação;
-5. um serviço que volta ao ar é reincorporado em segundos, sem reiniciar o backend;
-6. o backend assíncrono atende dezenas de clientes simultâneos sem erros, e um serviço lento não reduz a capacidade de atendimento.
+1. a consulta paralela faz a busca levar o tempo do serviço mais lento, não a soma;
+2. o timeout limita a espera a 5 s;
+3. a falha de um serviço não afeta os demais e gera resultado parcial sinalizado;
+4. o circuit breaker reduziu em 83 % as requisições ao serviço com falha;
+5. um serviço que volta é reincorporado em segundos, sem reiniciar o backend;
+6. o backend atende dezenas de clientes simultâneos sem erro.
 
-A principal lição é que, em sistemas distribuídos, falhas parciais são o caso normal e não a exceção: os sites reais que consultamos variaram de 0,2 s a 6 s durante o próprio desenvolvimento. Projetar para esse cenário exige decisões explícitas — quanto esperar, quando repetir, quando desistir e o que mostrar ao usuário quando algo falha —, e cada uma dessas decisões tem um custo que só aparece medindo.
+Em sistemas distribuídos, falha parcial é o caso comum: as APIs reais variaram de 0,2 s a 6 s durante o desenvolvimento. Por isso cada decisão (quanto esperar, quando repetir, quando desistir) precisa ser medida.
 
 ## Referências
 
 - NYGARD, M. T. *Release It!: Design and Deploy Production-Ready Software*. 2. ed. Pragmatic Bookshelf, 2018. (padrões Timeout, Circuit Breaker e Bulkhead)
 - FOWLER, M. *CircuitBreaker*. 2014. Disponível em: https://martinfowler.com/bliki/CircuitBreaker.html.
-- NIELSEN, J. *Response Times: The 3 Important Limits*. Nielsen Norman Group, 1993.
 - TANENBAUM, A. S.; VAN STEEN, M. *Distributed Systems*. 4. ed. 2023.
 - FastAPI. Documentação oficial. https://fastapi.tiangolo.com. HTTPX. Documentação oficial. https://www.python-httpx.org.
+
+## Apêndice A – Gráficos detalhados dos experimentos
+
+Os gráficos da seção 6 mostram só a conclusão de cada experimento. Os gráficos abaixo mostram os mesmos dados com mais detalhe: cada busca, cada estado do circuito e cada tentativa.
+
+**Experimento 1.** À esquerda, cada linha é uma busca; a barra é o tempo da busca e os pontos são os quatro serviços. A barra sempre termina no ponto roxo, o serviço mais lento daquela busca. À direita, a média das buscas em paralelo comparada com a soma dos quatro tempos.
+
+![Experimento 1, detalhe: cada busca leva o tempo do serviço mais lento](figuras/fig-exp1-detalhe.png)
+
+**Experimento 2.** A linha roxa sobe junto com o atraso do Carrefour até encostar na linha vermelha do timeout (5 s) e para ali; os X marcam as buscas em que o Carrefour foi cortado. A linha cinza, quase no zero, são os outros três serviços.
+
+![Experimento 2, detalhe: o tempo da busca para de crescer no timeout](figuras/fig-exp2-detalhe.png)
+
+**Experimento 3.** À esquerda, quantos produtos o usuário recebe em cada fase; a parte cinza vem dos outros três mercados e a roxa do Pão de Açúcar (hachurada quando é o preço salvo). À direita, o tempo de cada busca com o processo encerrado: as três primeiras esperam o retry; depois o circuito abre e a busca volta a levar poucos milissegundos.
+
+![Experimento 3, detalhe: o usuário continua recebendo os outros três mercados](figuras/fig-exp3-detalhe.png)
+
+**Experimento 4.** A faixa de cima é o estado do circuito (verde fechado, vermelho aberto) e os triângulos são as chamadas de teste. Embaixo, cada barra é uma busca e sua altura é o número de tentativas; o X marca as buscas em que o circuito estava aberto e o Mateus não foi chamado. O fundo lilás é o período em que o Mateus estava com falha.
+
+![Experimento 4, detalhe: com o circuito aberto, o backend para de chamar o Mateus](figuras/fig-exp4-detalhe.png)
+
+**Experimento 5.** À esquerda, o tempo que 95 % das buscas não ultrapassam, em escala logarítmica (cada linha de grade é 10 vezes a anterior); a linha tracejada é a meta do RNF06. À direita, as buscas atendidas por segundo.
+
+![Experimento 5, detalhe: mais usuários aumentam o tempo, sem erros](figuras/fig-exp5-detalhe.png)
+
+**Experimento 6.** Igual ao detalhe do experimento 4. O fundo lilás é o período com o processo encerrado; depois que ele volta (t = 20 s), o circuito continua aberto até a chamada de teste, que passa e fecha o circuito.
+
+![Experimento 6, detalhe: o Atacadão volta às buscas sem reiniciar o backend](figuras/fig-exp6-detalhe.png)

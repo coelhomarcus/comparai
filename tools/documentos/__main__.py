@@ -3,10 +3,12 @@
     python -m tools.documentos              # todos os documentos de docs/modelo/documentos.json
     python -m tools.documentos relatorio    # só um (relatorio, tecnica, ...)
     python -m tools.documentos --html       # guarda também o HTML final ao lado do PDF
+    python -m tools.documentos --diagramas  # só redesenha os diagramas (docs/diagramas/*.puml → .svg)
 
 O modelo fica em docs/modelo/: documentos.json (capa e lista de documentos),
 abnt.css (formatação) e documento.html (esqueleto). Precisa do Google Chrome
-(ou Chromium/Edge) instalado; na primeira vez baixa o Mermaid para desenhar os diagramas.
+(ou Chromium/Edge) instalado. Os diagramas UML ficam em docs/diagramas/ como
+PlantUML (.puml) e são desenhados em SVG antes dos PDFs, se tiverem mudado.
 
 O sumário é paginado em três passadas pelo Chrome: (1) só capa e sumário, para
 saber em que página o texto começa; (2) o documento inteiro, para achar a página
@@ -24,11 +26,12 @@ import time
 from pathlib import Path
 from string import Template
 
-from . import pdf
+from . import diagramas, pdf
 from .conversao import converter, sumario
 
 RAIZ = Path(__file__).resolve().parent.parent.parent
 DOCS = RAIZ / "docs"
+DIAGRAMAS = DOCS / "diagramas"
 MODELO = DOCS / "modelo"
 
 MERMAID_CONFIG = """{
@@ -124,10 +127,17 @@ def main() -> None:
     parser.add_argument("documentos", nargs="*", metavar="documento",
                         help=f"quais gerar ({', '.join(config['documentos'])}); padrão: todos")
     parser.add_argument("--html", action="store_true", help="guarda também o HTML final ao lado do PDF")
+    parser.add_argument("--diagramas", action="store_true",
+                        help="só redesenha todos os diagramas de docs/diagramas/ (sem gerar PDF)")
     args = parser.parse_args()
     desconhecidos = set(args.documentos) - set(config["documentos"])
     if desconhecidos:
         parser.error(f"documento desconhecido: {', '.join(sorted(desconhecidos))}")
+
+    if args.diagramas:
+        diagramas.desenhar(DIAGRAMAS, todos=True)
+        return
+    diagramas.desenhar(DIAGRAMAS)
 
     for nome in args.documentos or list(config["documentos"]):
         inicio = time.time()

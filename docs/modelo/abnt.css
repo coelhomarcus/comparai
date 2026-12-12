@@ -9,6 +9,7 @@
  * - seções primárias em NEGRITO MAIÚSCULO, começando em página nova; secundárias em MAIÚSCULO;
  *   terciárias em negrito; títulos separados do texto por um espaço de 1,5;
  * - legenda acima das figuras e tabelas ("Figura 1 – ...") e fonte abaixo, em tamanho 10;
+ * - tabelas com bordas em todas as células e cabeçalho sombreado (repetido quando a tabela quebra de página);
  * - tabelas, legendas, fontes, notas e citações longas em tamanho menor e espaçamento simples.
  */
 
@@ -146,6 +147,7 @@ blockquote p { text-indent: 0; }
 /* ---------- figuras e tabelas ---------- */
 
 figure { margin: 12pt 0; break-inside: avoid; text-align: center; hyphens: manual; }
+p:has(+ figure), p:has(+ .legenda-tabela) { break-after: avoid; } /* frase que apresenta a figura não fica sozinha no pé da página */
 figcaption, .legenda-tabela {
   font-size: 10pt;
   line-height: 1.15;
@@ -154,7 +156,7 @@ figcaption, .legenda-tabela {
   margin: 12pt 0 4pt;
   break-after: avoid;
 }
-figure img { max-width: 100%; max-height: 18cm; }
+figure img { max-width: 100%; max-height: 20cm; }
 figure .mermaid { border: 0; padding: 0; margin: 0; white-space: pre; text-align: center; }
 figure .mermaid svg, figure .mermaid svg * { white-space: normal; overflow-wrap: normal; word-break: normal; }
 figure .mermaid svg { max-width: 100%; max-height: 20cm; height: auto; }
@@ -167,18 +169,36 @@ figure .mermaid svg { max-width: 100%; max-height: 20cm; height: auto; }
 }
 figure .fonte { text-align: center; }
 
+/*
+ * Bordas no modelo "separate": todas ficam dentro da caixa da tabela. Com "collapse",
+ * metade da borda externa sai da área do texto e o Chrome corta o lado direito na impressão.
+ */
 table {
-  width: 100%;
-  border-collapse: collapse;
+  width: calc(100% - 1pt); /* folga: o Chrome corta a borda que encosta na margem direita */
+  box-sizing: border-box;
+  border-collapse: separate;
+  border-spacing: 0;
   margin: 6pt 0;
   font-size: 10pt;
   line-height: 1.15;
   text-align: left;
-  border-top: 1pt solid #000;
+  border: 1pt solid #000;
+}
+th, td {
+  padding: 3pt 5pt;
+  vertical-align: top;
+  hyphens: manual;
+  border-right: 0.5pt solid #000;
+  border-bottom: 0.5pt solid #000;
+}
+th:last-child, td:last-child { border-right: 0; }
+tbody tr:last-child td { border-bottom: 0; }
+th {
+  font-weight: bold;
+  background: #e6e6e6;
   border-bottom: 1pt solid #000;
 }
-th, td { padding: 3pt 4pt; vertical-align: top; hyphens: manual; }
-th { font-weight: bold; border-bottom: 0.75pt solid #000; }
+thead { display: table-header-group; } /* repete o cabeçalho quando a tabela quebra de página */
 tr { break-inside: avoid; }
 td code, th code { font-size: 9pt; }
 .legenda-tabela + table { margin-top: 0; }

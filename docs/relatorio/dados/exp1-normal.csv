@@ -1,81 +1,81 @@
 fase,termo,id_requisicao,tempo_total_ms,servico,status,tempo_servico_ms,tentativas,circuito,origem,produtos
-ao_vivo,arroz,b7d092d4,1021.5,atacadao,sucesso,634.0,1,fechado,ao_vivo,10
-ao_vivo,arroz,b7d092d4,1021.5,carrefour,sucesso,1020.5,1,fechado,ao_vivo,10
-ao_vivo,arroz,b7d092d4,1021.5,mateus,sucesso,173.3,1,fechado,ao_vivo,10
-ao_vivo,arroz,b7d092d4,1021.5,paodeacucar,sucesso,152.7,1,fechado,ao_vivo,10
-ao_vivo,feijão,d09eccaa,1002.3,atacadao,sucesso,1001.5,1,fechado,ao_vivo,10
-ao_vivo,feijão,d09eccaa,1002.3,carrefour,sucesso,705.5,1,fechado,ao_vivo,10
-ao_vivo,feijão,d09eccaa,1002.3,mateus,sucesso,56.3,1,fechado,ao_vivo,10
-ao_vivo,feijão,d09eccaa,1002.3,paodeacucar,sucesso,67.2,1,fechado,ao_vivo,10
-ao_vivo,café,e38c8c47,1209.1,atacadao,sucesso,679.0,1,fechado,ao_vivo,10
-ao_vivo,café,e38c8c47,1209.1,carrefour,sucesso,1207.7,1,fechado,ao_vivo,10
-ao_vivo,café,e38c8c47,1209.1,mateus,sucesso,59.1,1,fechado,ao_vivo,10
-ao_vivo,café,e38c8c47,1209.1,paodeacucar,sucesso,88.8,1,fechado,ao_vivo,10
-ao_vivo,leite,3f1ca2f4,783.5,atacadao,sucesso,726.5,1,fechado,ao_vivo,10
-ao_vivo,leite,3f1ca2f4,783.5,carrefour,sucesso,782.4,1,fechado,ao_vivo,10
-ao_vivo,leite,3f1ca2f4,783.5,mateus,sucesso,62.2,1,fechado,ao_vivo,10
-ao_vivo,leite,3f1ca2f4,783.5,paodeacucar,sucesso,236.7,1,fechado,ao_vivo,10
-ao_vivo,açúcar,c847847b,678.5,atacadao,sucesso,636.1,1,fechado,ao_vivo,10
-ao_vivo,açúcar,c847847b,678.5,carrefour,sucesso,677.3,1,fechado,ao_vivo,10
-ao_vivo,açúcar,c847847b,678.5,mateus,sucesso,55.0,1,fechado,ao_vivo,10
-ao_vivo,açúcar,c847847b,678.5,paodeacucar,sucesso,80.4,1,fechado,ao_vivo,10
-ao_vivo,macarrão,f52985e0,995.7,atacadao,sucesso,995.0,1,fechado,ao_vivo,10
-ao_vivo,macarrão,f52985e0,995.7,carrefour,sucesso,488.5,1,fechado,ao_vivo,10
-ao_vivo,macarrão,f52985e0,995.7,mateus,sucesso,57.4,1,fechado,ao_vivo,10
-ao_vivo,macarrão,f52985e0,995.7,paodeacucar,sucesso,93.0,1,fechado,ao_vivo,10
-ao_vivo,óleo de soja,080e1809,858.8,atacadao,sucesso,858.2,1,fechado,ao_vivo,6
-ao_vivo,óleo de soja,080e1809,858.8,carrefour,sucesso,845.6,1,fechado,ao_vivo,10
-ao_vivo,óleo de soja,080e1809,858.8,mateus,sucesso,55.7,1,fechado,ao_vivo,10
-ao_vivo,óleo de soja,080e1809,858.8,paodeacucar,sucesso,120.6,1,fechado,ao_vivo,5
-ao_vivo,biscoito,03a54ff7,1749.7,atacadao,sucesso,1749.1,1,fechado,ao_vivo,10
-ao_vivo,biscoito,03a54ff7,1749.7,carrefour,sucesso,692.0,1,fechado,ao_vivo,10
-ao_vivo,biscoito,03a54ff7,1749.7,mateus,sucesso,56.8,1,fechado,ao_vivo,10
-ao_vivo,biscoito,03a54ff7,1749.7,paodeacucar,sucesso,287.0,1,fechado,ao_vivo,10
-ao_vivo,manteiga,2a8dd082,691.7,atacadao,sucesso,485.0,1,fechado,ao_vivo,10
-ao_vivo,manteiga,2a8dd082,691.7,carrefour,sucesso,690.5,1,fechado,ao_vivo,10
-ao_vivo,manteiga,2a8dd082,691.7,mateus,sucesso,56.4,1,fechado,ao_vivo,10
-ao_vivo,manteiga,2a8dd082,691.7,paodeacucar,sucesso,79.5,1,fechado,ao_vivo,10
-ao_vivo,sal,ffb8a18e,840.3,atacadao,sucesso,588.4,1,fechado,ao_vivo,10
-ao_vivo,sal,ffb8a18e,840.3,carrefour,sucesso,839.5,1,fechado,ao_vivo,10
-ao_vivo,sal,ffb8a18e,840.3,mateus,sucesso,52.9,1,fechado,ao_vivo,10
-ao_vivo,sal,ffb8a18e,840.3,paodeacucar,sucesso,83.1,1,fechado,ao_vivo,10
-cache,arroz,eb88aff3,6.0,atacadao,sucesso,3.7,1,fechado,cache,10
-cache,arroz,eb88aff3,6.0,carrefour,sucesso,4.2,1,fechado,cache,10
-cache,arroz,eb88aff3,6.0,mateus,sucesso,4.0,1,fechado,cache,10
-cache,arroz,eb88aff3,6.0,paodeacucar,sucesso,3.9,1,fechado,cache,10
-cache,feijão,62320a4b,7.0,atacadao,sucesso,4.5,1,fechado,cache,10
-cache,feijão,62320a4b,7.0,carrefour,sucesso,4.5,1,fechado,cache,10
-cache,feijão,62320a4b,7.0,mateus,sucesso,5.2,1,fechado,cache,10
-cache,feijão,62320a4b,7.0,paodeacucar,sucesso,5.1,1,fechado,cache,10
-cache,café,ca250658,4.9,atacadao,sucesso,3.0,1,fechado,cache,10
-cache,café,ca250658,4.9,carrefour,sucesso,3.3,1,fechado,cache,10
-cache,café,ca250658,4.9,mateus,sucesso,3.2,1,fechado,cache,10
-cache,café,ca250658,4.9,paodeacucar,sucesso,3.1,1,fechado,cache,10
-cache,leite,fdcc9c8a,4.7,atacadao,sucesso,3.3,1,fechado,cache,10
-cache,leite,fdcc9c8a,4.7,carrefour,sucesso,2.6,1,fechado,cache,10
-cache,leite,fdcc9c8a,4.7,mateus,sucesso,3.3,1,fechado,cache,10
-cache,leite,fdcc9c8a,4.7,paodeacucar,sucesso,3.2,1,fechado,cache,10
-cache,açúcar,d13c9b8e,4.1,atacadao,sucesso,2.5,1,fechado,cache,10
-cache,açúcar,d13c9b8e,4.1,carrefour,sucesso,3.0,1,fechado,cache,10
-cache,açúcar,d13c9b8e,4.1,mateus,sucesso,2.9,1,fechado,cache,10
-cache,açúcar,d13c9b8e,4.1,paodeacucar,sucesso,2.8,1,fechado,cache,10
-cache,macarrão,6b294087,3.7,atacadao,sucesso,2.8,1,fechado,cache,10
-cache,macarrão,6b294087,3.7,carrefour,sucesso,2.3,1,fechado,cache,10
-cache,macarrão,6b294087,3.7,mateus,sucesso,2.4,1,fechado,cache,10
-cache,macarrão,6b294087,3.7,paodeacucar,sucesso,2.5,1,fechado,cache,10
-cache,óleo de soja,d94baf59,3.5,atacadao,sucesso,2.3,1,fechado,cache,6
-cache,óleo de soja,d94baf59,3.5,carrefour,sucesso,2.1,1,fechado,cache,10
-cache,óleo de soja,d94baf59,3.5,mateus,sucesso,2.4,1,fechado,cache,10
-cache,óleo de soja,d94baf59,3.5,paodeacucar,sucesso,2.3,1,fechado,cache,5
-cache,biscoito,55fea229,3.3,atacadao,sucesso,2.1,1,fechado,cache,10
-cache,biscoito,55fea229,3.3,carrefour,sucesso,2.5,1,fechado,cache,10
-cache,biscoito,55fea229,3.3,mateus,sucesso,1.6,1,fechado,cache,10
-cache,biscoito,55fea229,3.3,paodeacucar,sucesso,2.1,1,fechado,cache,10
-cache,manteiga,de318935,3.0,atacadao,sucesso,1.9,1,fechado,cache,10
-cache,manteiga,de318935,3.0,carrefour,sucesso,1.8,1,fechado,cache,10
-cache,manteiga,de318935,3.0,mateus,sucesso,2.0,1,fechado,cache,10
-cache,manteiga,de318935,3.0,paodeacucar,sucesso,2.0,1,fechado,cache,10
-cache,sal,6123f92c,3.1,atacadao,sucesso,2.2,1,fechado,cache,10
-cache,sal,6123f92c,3.1,carrefour,sucesso,2.1,1,fechado,cache,10
-cache,sal,6123f92c,3.1,mateus,sucesso,2.0,1,fechado,cache,10
-cache,sal,6123f92c,3.1,paodeacucar,sucesso,2.1,1,fechado,cache,10
+ao_vivo,arroz,ffd68df2,1172.0,atacadao,sucesso,977.5,1,fechado,ao_vivo,10
+ao_vivo,arroz,ffd68df2,1172.0,carrefour,sucesso,1171.0,1,fechado,ao_vivo,10
+ao_vivo,arroz,ffd68df2,1172.0,mateus,sucesso,439.3,1,fechado,ao_vivo,10
+ao_vivo,arroz,ffd68df2,1172.0,paodeacucar,sucesso,238.8,1,fechado,ao_vivo,10
+ao_vivo,feijão,4a8d9c1d,1178.9,atacadao,sucesso,1178.1,1,fechado,ao_vivo,10
+ao_vivo,feijão,4a8d9c1d,1178.9,carrefour,sucesso,803.0,1,fechado,ao_vivo,10
+ao_vivo,feijão,4a8d9c1d,1178.9,mateus,sucesso,210.8,1,fechado,ao_vivo,10
+ao_vivo,feijão,4a8d9c1d,1178.9,paodeacucar,sucesso,74.4,1,fechado,ao_vivo,10
+ao_vivo,café,846c0609,945.7,atacadao,sucesso,603.4,1,fechado,ao_vivo,10
+ao_vivo,café,846c0609,945.7,carrefour,sucesso,944.0,1,fechado,ao_vivo,10
+ao_vivo,café,846c0609,945.7,mateus,sucesso,589.0,1,fechado,ao_vivo,10
+ao_vivo,café,846c0609,945.7,paodeacucar,sucesso,107.4,1,fechado,ao_vivo,10
+ao_vivo,leite,b403fd8f,1176.8,atacadao,sucesso,867.1,1,fechado,ao_vivo,10
+ao_vivo,leite,b403fd8f,1176.8,carrefour,sucesso,1175.6,1,fechado,ao_vivo,10
+ao_vivo,leite,b403fd8f,1176.8,mateus,sucesso,668.3,1,fechado,ao_vivo,10
+ao_vivo,leite,b403fd8f,1176.8,paodeacucar,sucesso,111.0,1,fechado,ao_vivo,10
+ao_vivo,açúcar,ca82ea61,1125.9,atacadao,sucesso,720.1,1,fechado,ao_vivo,10
+ao_vivo,açúcar,ca82ea61,1125.9,carrefour,sucesso,1124.8,1,fechado,ao_vivo,10
+ao_vivo,açúcar,ca82ea61,1125.9,mateus,sucesso,634.0,1,fechado,ao_vivo,10
+ao_vivo,açúcar,ca82ea61,1125.9,paodeacucar,sucesso,106.0,1,fechado,ao_vivo,10
+ao_vivo,macarrão,1145c9ab,3171.4,atacadao,sucesso,3170.5,1,fechado,ao_vivo,10
+ao_vivo,macarrão,1145c9ab,3171.4,carrefour,sucesso,972.1,1,fechado,ao_vivo,10
+ao_vivo,macarrão,1145c9ab,3171.4,mateus,sucesso,388.1,1,fechado,ao_vivo,10
+ao_vivo,macarrão,1145c9ab,3171.4,paodeacucar,sucesso,93.7,1,fechado,ao_vivo,10
+ao_vivo,óleo de soja,86827c5a,2363.6,atacadao,sucesso,626.2,1,fechado,ao_vivo,9
+ao_vivo,óleo de soja,86827c5a,2363.6,carrefour,sucesso,2362.3,1,fechado,ao_vivo,10
+ao_vivo,óleo de soja,86827c5a,2363.6,mateus,sucesso,504.9,1,fechado,ao_vivo,10
+ao_vivo,óleo de soja,86827c5a,2363.6,paodeacucar,sucesso,73.0,1,fechado,ao_vivo,5
+ao_vivo,biscoito,5d3609fd,1330.6,atacadao,sucesso,907.4,1,fechado,ao_vivo,10
+ao_vivo,biscoito,5d3609fd,1330.6,carrefour,sucesso,1329.5,1,fechado,ao_vivo,10
+ao_vivo,biscoito,5d3609fd,1330.6,mateus,sucesso,603.6,1,fechado,ao_vivo,10
+ao_vivo,biscoito,5d3609fd,1330.6,paodeacucar,sucesso,90.7,1,fechado,ao_vivo,10
+ao_vivo,manteiga,504e60dc,929.5,atacadao,sucesso,800.6,1,fechado,ao_vivo,10
+ao_vivo,manteiga,504e60dc,929.5,carrefour,sucesso,928.4,1,fechado,ao_vivo,10
+ao_vivo,manteiga,504e60dc,929.5,mateus,sucesso,300.4,1,fechado,ao_vivo,10
+ao_vivo,manteiga,504e60dc,929.5,paodeacucar,sucesso,77.8,1,fechado,ao_vivo,10
+ao_vivo,sal,236032fc,1214.1,atacadao,sucesso,701.0,1,fechado,ao_vivo,10
+ao_vivo,sal,236032fc,1214.1,carrefour,sucesso,1213.0,1,fechado,ao_vivo,10
+ao_vivo,sal,236032fc,1214.1,mateus,sucesso,601.5,1,fechado,ao_vivo,10
+ao_vivo,sal,236032fc,1214.1,paodeacucar,sucesso,78.3,1,fechado,ao_vivo,10
+cache,arroz,fbb93445,6.3,atacadao,sucesso,4.4,1,fechado,cache,10
+cache,arroz,fbb93445,6.3,carrefour,sucesso,3.4,1,fechado,cache,10
+cache,arroz,fbb93445,6.3,mateus,sucesso,4.4,1,fechado,cache,10
+cache,arroz,fbb93445,6.3,paodeacucar,sucesso,4.3,1,fechado,cache,10
+cache,feijão,5a1a75f6,5.3,atacadao,sucesso,3.2,1,fechado,cache,10
+cache,feijão,5a1a75f6,5.3,carrefour,sucesso,3.8,1,fechado,cache,10
+cache,feijão,5a1a75f6,5.3,mateus,sucesso,3.7,1,fechado,cache,10
+cache,feijão,5a1a75f6,5.3,paodeacucar,sucesso,3.6,1,fechado,cache,10
+cache,café,48ad6f77,4.4,atacadao,sucesso,2.5,1,fechado,cache,10
+cache,café,48ad6f77,4.4,carrefour,sucesso,3.1,1,fechado,cache,10
+cache,café,48ad6f77,4.4,mateus,sucesso,3.0,1,fechado,cache,10
+cache,café,48ad6f77,4.4,paodeacucar,sucesso,2.9,1,fechado,cache,10
+cache,leite,d40347f8,4.1,atacadao,sucesso,2.6,1,fechado,cache,10
+cache,leite,d40347f8,4.1,carrefour,sucesso,2.4,1,fechado,cache,10
+cache,leite,d40347f8,4.1,mateus,sucesso,2.7,1,fechado,cache,10
+cache,leite,d40347f8,4.1,paodeacucar,sucesso,2.6,1,fechado,cache,10
+cache,açúcar,70c6cadf,3.9,atacadao,sucesso,2.5,1,fechado,cache,10
+cache,açúcar,70c6cadf,3.9,carrefour,sucesso,2.3,1,fechado,cache,10
+cache,açúcar,70c6cadf,3.9,mateus,sucesso,2.6,1,fechado,cache,10
+cache,açúcar,70c6cadf,3.9,paodeacucar,sucesso,2.5,1,fechado,cache,10
+cache,macarrão,4d2eb9f6,3.7,atacadao,sucesso,2.4,1,fechado,cache,10
+cache,macarrão,4d2eb9f6,3.7,carrefour,sucesso,2.2,1,fechado,cache,10
+cache,macarrão,4d2eb9f6,3.7,mateus,sucesso,2.5,1,fechado,cache,10
+cache,macarrão,4d2eb9f6,3.7,paodeacucar,sucesso,2.5,1,fechado,cache,10
+cache,óleo de soja,4abecaad,3.1,atacadao,sucesso,2.2,1,fechado,cache,9
+cache,óleo de soja,4abecaad,3.1,carrefour,sucesso,1.7,1,fechado,cache,10
+cache,óleo de soja,4abecaad,3.1,mateus,sucesso,2.1,1,fechado,cache,10
+cache,óleo de soja,4abecaad,3.1,paodeacucar,sucesso,2.1,1,fechado,cache,5
+cache,biscoito,98eb180e,3.5,atacadao,sucesso,2.8,1,fechado,cache,10
+cache,biscoito,98eb180e,3.5,carrefour,sucesso,2.3,1,fechado,cache,10
+cache,biscoito,98eb180e,3.5,mateus,sucesso,2.4,1,fechado,cache,10
+cache,biscoito,98eb180e,3.5,paodeacucar,sucesso,2.4,1,fechado,cache,10
+cache,manteiga,0c051486,3.1,atacadao,sucesso,2.2,1,fechado,cache,10
+cache,manteiga,0c051486,3.1,carrefour,sucesso,1.7,1,fechado,cache,10
+cache,manteiga,0c051486,3.1,mateus,sucesso,2.2,1,fechado,cache,10
+cache,manteiga,0c051486,3.1,paodeacucar,sucesso,2.1,1,fechado,cache,10
+cache,sal,86ba0efe,2.9,atacadao,sucesso,1.9,1,fechado,cache,10
+cache,sal,86ba0efe,2.9,carrefour,sucesso,1.8,1,fechado,cache,10
+cache,sal,86ba0efe,2.9,mateus,sucesso,2.1,1,fechado,cache,10
+cache,sal,86ba0efe,2.9,paodeacucar,sucesso,2.0,1,fechado,cache,10

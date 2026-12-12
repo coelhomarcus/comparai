@@ -17,7 +17,9 @@ import time
 import httpx
 import matplotlib.pyplot as plt
 
-from .saida import CORES, TINTA, ler_csv, media, percentil, salvar_csv, salvar_figura, tabela
+from . import graficos
+from .saida import (CONTRASTE, DESTAQUE, TINTA, TINTA_2, cabecalho, ler_csv, media, ms, percentil, salvar_csv,
+                    salvar_figura, tabela)
 from .sistema import BACKEND, TERMOS, Sistema
 
 CSV = "exp5-concorrencia.csv"
@@ -71,6 +73,7 @@ def executar(sis: Sistema, rapido: bool = False) -> None:
 
 
 def analisar() -> str:
+    principal = graficos.exp5()
     linhas = ler_csv(CSV)
     res = {}
     for l in linhas:
@@ -83,34 +86,53 @@ def analisar() -> str:
                              "erros": sum(l["ok"] != "True" for l in ls),
                              "completas": sum(int(l["responderam"]) == 4 for l in ls), "n": len(ls)}
         v = res[(cenario, n)]
-        tab.append(["Normal" if cenario == "normal" else "Atacadão +1 s", n, v["n"], v["media"], v["p50"], v["p95"],
-                    v["vazao"], f"{v['completas']}/{v['n']}", v["erros"]])
+        tab.append(["Normal" if cenario == "normal" else "Atacadão +1 s", n, v["n"], v["p50"], v["p95"], v["vazao"],
+                    v["erros"]])
 
-    fig, (esq, dir_) = plt.subplots(1, 2, figsize=(10, 3.8))
-    for cenario, cor, rotulo in (("normal", TINTA, "normal"), ("um_lento", CORES["atacadao"], "Atacadão com +1 s")):
+    from matplotlib.lines import Line2D
+    fig, (esq, dir_) = plt.subplots(1, 2, figsize=(8.3, 3.9))
+    pos = {n: k for k, n in enumerate(CLIENTES)}
+    estilos = (("normal", DESTAQUE, "todos os serviços normais"), ("um_lento", CONTRASTE, "Atacadão com +1 s"))
+    for cenario, cor, rotulo in estilos:
         xs = sorted(n for c, n in res if c == cenario)
-        esq.plot(xs, [res[(cenario, n)]["p50"] for n in xs], "o-", color=cor, label=f"mediana ({rotulo})")
-        esq.plot(xs, [res[(cenario, n)]["p95"] for n in xs], "o:", color=cor, alpha=0.7, label=f"p95 ({rotulo})")
-        dir_.plot(xs, [res[(cenario, n)]["vazao"] for n in xs], "o-", color=cor, label=rotulo)
-    esq.set_xscale("log")
-    esq.set_xticks(CLIENTES, [str(c) for c in CLIENTES])
-    esq.set_xlabel("clientes simultâneos")
-    esq.set_ylabel("latência da busca (ms)")
-    esq.set_title("Latência percebida pelo cliente")
-    esq.legend(frameon=False, fontsize=7)
-    dir_.set_xscale("log")
-    dir_.set_xticks(CLIENTES, [str(c) for c in CLIENTES])
-    dir_.set_xlabel("clientes simultâneos")
-    dir_.set_ylabel("buscas por segundo")
-    dir_.set_title("Vazão do backend")
-    dir_.legend(frameon=False, fontsize=8)
-    figura = salvar_figura(fig, "fig-exp5-concorrencia.png")
+        p95 = [res[(cenario, n)]["p95"] for n in xs]
+        esq.plot([pos[n] for n in xs], p95, "o-", color=cor, lw=2, ms=6, mec="white", mew=1.2, label=rotulo)
+        dir_.plot([pos[n] for n in xs], [res[(cenario, n)]["vazao"] for n in xs], "o-", color=cor, lw=2, ms=6,
+                  mec="white", mew=1.2, label=rotulo)
+        esq.annotate(ms(p95[-1]), (pos[xs[-1]], p95[-1]), xytext=(8, 6 if cenario == "um_lento" else -8),
+                     textcoords="offset points", va="center", fontsize=8.5, color=TINTA)
+        acima = cenario == "um_lento"
+        esq.annotate(rotulo, (pos[xs[0]], p95[0]), xytext=(0, 9 if acima else -14), textcoords="offset points",
+                     fontsize=8.5, color=TINTA, va="center")
+        vz = [res[(cenario, n)]["vazao"] for n in xs]
+        k = 1 if not acima else len(xs) - 1
+        dir_.annotate(rotulo, (pos[xs[k]], vz[k]), xytext=(0, 10), textcoords="offset points", fontsize=8.5,
+                      color=TINTA, ha="center" if not acima else "right")
+    meta = 100
+    esq.axhline(meta, color=TINTA_2, lw=0.8, ls=(0, (4, 3)))
+    esq.text(-0.1, meta * 1.15, "meta RNF06: 100 ms", fontsize=8, color=TINTA_2)
+    esq.set_yscale("log")
+    esq.set_yticks([10, 100, 1000, 10000], ["10 ms", "100 ms", "1 s", "10 s"])
+    esq.minorticks_off()
+    esq.set_title("Tempo de resposta (95 % das buscas abaixo de)")
+    dir_.set_title("Buscas atendidas por segundo")
+    for eixo in (esq, dir_):
+        eixo.set_xticks(range(len(CLIENTES)), [str(c) for c in CLIENTES])
+        eixo.set_xlabel("usuários buscando ao mesmo tempo")
+        eixo.set_xlim(-0.3, len(CLIENTES) - 0.35)
+    dir_.set_ylim(0, max(v["vazao"] for v in res.values() if isinstance(v, dict)) * 1.15)
+    erros = sum(v["erros"] for v in res.values() if isinstance(v, dict))
+    total = sum(v["n"] for v in res.values() if isinstance(v, dict))
+    cabecalho(fig, "Mais usuários aumentam o tempo de resposta, mas nenhuma busca falhou",
+              f"{total} buscas com 1 a 100 usuários simultâneos e {erros} erros. "
+              "Com cache, até 5 usuários ficam abaixo de 100 ms.")
+    figura = salvar_figura(fig, "fig-exp5-detalhe.png")
 
     return (
         "### Experimento 5 – Múltiplas requisições simultâneas\n\n"
-        + tabela(["Cenário", "Clientes", "Buscas", "Média (ms)", "Mediana (ms)", "p95 (ms)", "Buscas/s",
-                  "Com os 4 mercados", "Erros"], tab)
-        + f"\n\n![Experimento 5]({figura})\n"
+        + tabela(["Cenário", "Usuários simultâneos", "Buscas", "Metade das buscas abaixo de (ms)",
+                  "95 % das buscas abaixo de (ms)", "Buscas por segundo", "Erros"], tab)
+        + f"\n\n![Experimento 5]({principal})\n\nDetalhe:\n\n![Experimento 5, detalhe]({figura})\n"
     )
 
 

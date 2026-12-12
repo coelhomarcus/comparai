@@ -1,0 +1,43 @@
+@startuml casos-de-uso
+!include estilo.iuml
+left to right direction
+skinparam nodesep 18
+skinparam ranksep 60
+
+actor "Cliente" as cliente
+actor "Responsável\npelos testes" as testador
+
+rectangle "Comparaí" {
+  rectangle "Site do cliente" as site {
+    usecase "Buscar produto" as UC1
+    usecase "Comparar preços\ne preço por kg/L" as UC2
+    usecase "Ordenar e filtrar\nresultados" as UC3
+    usecase "Ver resultado parcial\ne aviso de falha" as UC4
+  }
+  rectangle "Painel de controle" as painel {
+    usecase "Simular falha\nem um serviço" as UC5
+    usecase "Acompanhar circuitos\ne métricas" as UC6
+    usecase "Acompanhar registro\nde chamadas" as UC7
+    usecase "Fechar disjuntor\nmanualmente" as UC8
+    usecase "Normalizar todos\nos serviços" as UC9
+  }
+  usecase "Executar\nexperimentos" as UC10
+}
+
+actor "APIs dos\nsupermercados" as apis <<sistema externo>>
+
+cliente -- UC1
+cliente -- UC3
+
+testador -- UC5
+testador -- UC6
+testador -- UC7
+testador -- UC8
+testador -- UC9
+testador -- UC10
+
+UC2 <. UC1 : <<include>>
+UC1 <. UC4 : <<extend>>
+
+UC1 --- apis
+@enduml

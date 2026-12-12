@@ -15,7 +15,7 @@ Cada exigência do [enunciado do Trabalho 2](trabalho2.md), se está feita, como
 | 8. Requisitos | ✅ |
 | 9. Experimentos e resultados | ✅ |
 | 10. Modelagem e documentação | ✅ |
-| 11. Entregáveis | ⚠️ slides não estão no repositório · documentação e relatório também em PDF (ABNT) |
+| 11. Entregáveis | ✅ slides em PowerPoint editável · documentação e relatório também em PDF (ABNT) |
 | 12. Apresentação | ✅ roteiro pronto · ⏳ demonstração e participação de todos |
 
 ---
@@ -131,7 +131,7 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 | Exigência | Status | Como fizemos | Onde |
 |---|---|---|---|
 | Tabelas com os resultados | ✅ | Uma ou mais tabelas por experimento | [relatório §6](../relatorio/relatorio.md), [resultados-experimentos.md](../relatorio/resultados-experimentos.md) |
-| Pelo menos 3 gráficos | ✅ | 6 gráficos, um por experimento | [relatorio/figuras/](../relatorio/figuras/) |
+| Pelo menos 3 gráficos | ✅ | 6 gráficos simples, um por experimento (título com a conclusão, comparação com a referência: sem o mecanismo ou a meta), gerados por `experiments/graficos.py`; mais 6 gráficos detalhados no apêndice do relatório | [relatorio/figuras/](../relatorio/figuras/) |
 | Comparação dos tempos de resposta | ✅ | Paralelo × soma sequencial, ao vivo × cache, efeito do atraso e do timeout | [relatório §6](../relatorio/relatorio.md) (exp. 1, 2 e 5) |
 | Análise das situações de falha | ✅ | Exp. 3, 4 e 6 analisados | [relatório §6](../relatorio/relatorio.md) |
 | Discussão dos mecanismos de recuperação | ✅ | Seção própria | [relatório §7](../relatorio/relatorio.md) |
@@ -141,15 +141,15 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 
 | Exigência | Status | Como fizemos | Onde |
 |---|---|---|---|
-| Diagrama de casos de uso atualizado | ✅ | Mermaid | [tecnica/arquitetura.md](../tecnica/arquitetura.md) |
-| Diagrama de arquitetura distribuída | ✅ | Mermaid | [tecnica/arquitetura.md](../tecnica/arquitetura.md) |
-| Diagrama de sequência de uma operação principal | ✅ | "Buscar produto", em Mermaid | [tecnica/arquitetura.md](../tecnica/arquitetura.md) |
+| Diagrama de casos de uso atualizado | ✅ | UML (PlantUML): atores Cliente, Responsável pelos testes e APIs dos supermercados; `<<include>>` e `<<extend>>` | [tecnica/arquitetura.md](../tecnica/arquitetura.md), [diagramas/casos-de-uso.puml](../diagramas/casos-de-uso.puml) |
+| Diagrama de arquitetura distribuída | ✅ | Componentes e implantação (PlantUML): navegador, backend e seus componentes, 4 serviços e as APIs reais; mais o diagrama de atividades do fluxo dentro de um serviço | [tecnica/arquitetura.md](../tecnica/arquitetura.md), [diagramas/arquitetura.puml](../diagramas/arquitetura.puml), [diagramas/fluxo-servico.puml](../diagramas/fluxo-servico.puml) |
+| Diagrama de sequência de uma operação principal | ✅ | "Buscar produto" com o Carrefour fora do ar: consulta paralela (`par`), retry e circuit breaker (PlantUML) | [tecnica/arquitetura.md](../tecnica/arquitetura.md), [diagramas/sequencia-busca.puml](../diagramas/sequencia-busca.puml) |
 | Descrição dos endpoints REST | ✅ | Serviços, API do cliente e API administrativa | [tecnica/api.md](../tecnica/api.md) |
 | Formatos de mensagens | ✅ | Exemplos de requisição e resposta, incluindo os erros | [tecnica/api.md](../tecnica/api.md) |
 | Mecanismos de tolerância a falhas | ✅ | Timeout, retry, circuit breaker, fallback, registro e simulação | [tecnica/tolerancia-a-falhas.md](../tecnica/tolerancia-a-falhas.md) |
-| Diagrama do circuit breaker | ✅ | Diagrama de estados em Mermaid | [tecnica/arquitetura.md](../tecnica/arquitetura.md), [tolerancia-a-falhas.md §4](../tecnica/tolerancia-a-falhas.md) |
+| Diagrama do circuit breaker | ✅ | Máquina de estados UML: fechado, aberto e meio-aberto, com as transições (PlantUML) | [tolerancia-a-falhas.md §4](../tecnica/tolerancia-a-falhas.md), [diagramas/circuit-breaker.puml](../diagramas/circuit-breaker.puml) |
 
-> Os diagramas em Mermaid aparecem desenhados no GitHub e nos PDFs gerados por `python -m tools.documentos` ([pdf/documentacao-tecnica.pdf](../pdf/documentacao-tecnica.pdf)), como figuras numeradas.
+> Os diagramas são PlantUML em [docs/diagramas/](../diagramas/), desenhados em SVG: aparecem no GitHub e nos PDFs ([pdf/documentacao-tecnica.pdf](../pdf/documentacao-tecnica.pdf)) como figuras numeradas.
 
 ## 11. Entregáveis
 
@@ -159,7 +159,7 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 | 2. Código-fonte com instruções de instalação e execução | ✅ | Código organizado por componente; instalação e execução no README | [README](../../README.md), [arquitetura.md, organização do código](../tecnica/arquitetura.md) |
 | 3. Documentação técnica | ✅ | Arquitetura, requisitos, protocolo, recuperação e modelagem; também em PDF no formato ABNT, com capa, sumário e diagramas | [docs/tecnica/](../tecnica/), [pdf/documentacao-tecnica.pdf](../pdf/documentacao-tecnica.pdf) |
 | 4. Relatório experimental | ✅ | Experimentos, tabelas, gráficos e análise; também em PDF no formato ABNT | [relatorio/relatorio.md](../relatorio/relatorio.md), [pdf/relatorio-experimental.pdf](../pdf/relatorio-experimental.pdf) |
-| 5. Apresentação e demonstração prática | ⚠️ | O roteiro da demonstração está pronto; os **slides não estão no repositório** | [apresentacao/roteiro.md](../apresentacao/roteiro.md) |
+| 5. Apresentação e demonstração prática | ✅ · ⏳ | Slides editáveis (18, no estilo do template, com os mesmos 6 gráficos simples dos experimentos, editáveis e notas do apresentador) e roteiro da demonstração; a demonstração acontece no dia | [apresentacao/apresentacao.pptx](../apresentacao/apresentacao.pptx), [apresentacao.pdf](../apresentacao/apresentacao.pdf), [roteiro.md](../apresentacao/roteiro.md) |
 
 ## 12. Apresentação
 
@@ -178,5 +178,4 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 
 ## O que falta
 
-1. **Slides** da apresentação (entregável 5). Não estão no repositório.
-2. **Dividir o roteiro entre os integrantes**: todos precisam participar.
+1. **Dividir o roteiro e os slides entre os integrantes**: todos precisam participar.

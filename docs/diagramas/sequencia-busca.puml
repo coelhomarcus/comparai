@@ -1,0 +1,44 @@
+@startuml sequencia-busca
+!include estilo.iuml
+autonumber
+hide footbox
+skinparam maxMessageSize 150
+
+actor "Cliente" as U
+participant "Site do\ncliente" as F
+participant "Backend" as B
+participant "Serviço\nAtacadão" as A
+participant "Serviço\nCarrefour" as C
+participant "Serviços\nMateus e\nPão de Açúcar" as MP
+participant "API real do\nAtacadão" as API
+
+U -> F : busca "arroz 5kg"
+F -> B : GET /api/busca
+activate B
+
+par consulta paralela
+  hnote over B : circuito do Atacadão\nfechado: libera
+  B -> A : GET /api/produtos\n(timeout 5 s)
+  activate A
+  A -> API : consulta GraphQL
+  API --> A : produtos
+  A --> B : 200 produtos
+  deactivate A
+else
+  hnote over C : fora do ar
+  B ->x C : tentativa 1
+  hnote over B : espera 0,2 s
+  B ->x C : tentativa 2
+  hnote over B : espera 0,4 s
+  B ->x C : tentativa 3
+  hnote over B : circuito do Carrefour:\nfalha 1 de 3
+else
+  B -> MP : GET /api/produtos
+  MP --> B : 200 produtos
+end
+
+B -> B : consolida e ordena;\nusa o último resultado\nbom do Carrefour
+B --> F : 200 {parcial, produtos}
+deactivate B
+F --> U : 3 de 4 mercados\n+ aviso de falha
+@enduml

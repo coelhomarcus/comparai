@@ -5,9 +5,10 @@ docs/
 ├── enunciado/          o que o professor pede e como estamos atendendo
 ├── tecnica/            documentação técnica (entregável 3)
 ├── relatorio/          relatório experimental (entregável 4)
-├── apresentacao/       roteiro da demonstração (entregável 5)
+├── apresentacao/       slides editáveis e roteiro da demonstração (entregável 5)
 ├── pdf/                relatório e documentação técnica em PDF, formato ABNT (gerados)
 ├── modelo/             modelo dos PDFs: capa, formatação e lista de documentos
+├── diagramas/          diagramas UML em PlantUML (.puml) e os SVG gerados
 └── referencias/        anotações das APIs reais dos supermercados
 ```
 
@@ -47,11 +48,13 @@ Gerados por `python -m tools.documentos` a partir dos Markdown acima. Não edite
 | [pdf/relatorio-experimental.pdf](pdf/relatorio-experimental.pdf) | `relatorio/relatorio.md` | 4 |
 | [pdf/documentacao-tecnica.pdf](pdf/documentacao-tecnica.pdf) | `tecnica/` (introdução, requisitos, arquitetura, API, tolerância a falhas) | 3 |
 | [modelo/](modelo/README.md) | Capa, formatação ABNT, lista de documentos e regras de escrita do Markdown | — |
+| [diagramas/](diagramas/) | Arquitetura, casos de uso, sequência, fluxo do serviço e circuit breaker, em PlantUML | 10 |
 
 ## Apresentação
 
 | Documento | Conteúdo | Seção do enunciado |
 |---|---|---|
+| [apresentacao/apresentacao.pptx](apresentacao/apresentacao.pptx) | Slides editáveis (PowerPoint, Keynote ou Google Slides), com notas do apresentador; [PDF](apresentacao/apresentacao.pdf) para conferência. Fontes Inter e Archivo Black em [apresentacao/fontes/](apresentacao/fontes/) | 11 e 12 |
 | [apresentacao/roteiro.md](apresentacao/roteiro.md) | Passo a passo da demonstração, cobrindo os itens 5 a 13 | 12 |
 
 ## Referências

@@ -1,0 +1,101 @@
+' Estilo comum dos diagramas (incluído por todos os .puml desta pasta).
+' Visual sóbrio, em tons de cinza, que funciona impresso e na tela.
+
+skinparam backgroundColor white
+skinparam shadowing false
+skinparam roundCorner 8
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+skinparam defaultFontColor #1a1a1a
+skinparam ArrowColor #333333
+skinparam ArrowFontSize 11
+skinparam ArrowFontColor #333333
+skinparam ArrowThickness 1.1
+skinparam padding 2
+skinparam nodesep 40
+skinparam ranksep 55
+
+skinparam actor {
+  BorderColor #1a1a1a
+  BackgroundColor #ffffff
+  FontStyle bold
+}
+
+skinparam usecase {
+  BorderColor #333333
+  BackgroundColor #f3f3f3
+  FontSize 13
+}
+
+skinparam rectangle {
+  BorderColor #333333
+  BackgroundColor #ffffff
+  FontStyle bold
+}
+
+skinparam component {
+  BorderColor #333333
+  BackgroundColor #f3f3f3
+  FontSize 12
+}
+
+skinparam node {
+  BorderColor #333333
+  BackgroundColor #ffffff
+  FontStyle bold
+}
+
+skinparam package {
+  BorderColor #333333
+  BackgroundColor #ffffff
+  FontStyle bold
+}
+
+skinparam database {
+  BorderColor #333333
+  BackgroundColor #e6e6e6
+}
+
+skinparam cloud {
+  BorderColor #333333
+  BackgroundColor #ffffff
+}
+
+skinparam note {
+  BorderColor #999999
+  BackgroundColor #fafafa
+  FontSize 11
+}
+
+skinparam sequence {
+  ParticipantBorderColor #333333
+  ParticipantBackgroundColor #f3f3f3
+  ParticipantFontStyle bold
+  ActorBorderColor #1a1a1a
+  ActorBackgroundColor #ffffff
+  LifeLineBorderColor #9a9a9a
+  LifeLineBackgroundColor #e6e6e6
+  GroupBorderColor #666666
+  GroupBackgroundColor #eeeeee
+  GroupHeaderFontStyle bold
+  DividerBackgroundColor #eeeeee
+  MessageAlign center
+}
+
+skinparam state {
+  BorderColor #333333
+  BackgroundColor #f3f3f3
+  StartColor #1a1a1a
+  EndColor #1a1a1a
+  AttributeFontSize 11
+  AttributeFontColor #444444
+}
+
+skinparam activity {
+  BorderColor #333333
+  BackgroundColor #f3f3f3
+  DiamondBorderColor #333333
+  DiamondBackgroundColor #ffffff
+  StartColor #1a1a1a
+  EndColor #1a1a1a
+}

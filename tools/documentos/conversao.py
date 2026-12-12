@@ -102,7 +102,7 @@ class Conversor:
     def _titulo(self, nivel: int, bruto: str) -> tuple[str, str]:
         """Devolve a linha Markdown do título e o título limpo (para legendas)."""
         limpo = _limpar_titulo(bruto)
-        sem_numero = limpo.lower() in SEM_NUMERO
+        sem_numero = limpo.lower().split(" ")[0] in SEM_NUMERO  # "Apêndice A – ..." também
         if sem_numero:
             numero = ""
         else:

@@ -8,7 +8,7 @@ volta a consultar o serviço — sem reiniciar nada.
 
 from __future__ import annotations
 
-from . import linha_do_tempo
+from . import graficos, linha_do_tempo
 from .saida import dec, ler_csv, salvar_csv, tabela
 from .sistema import Sistema
 
@@ -29,12 +29,15 @@ def executar(sis: Sistema, rapido: bool = False) -> None:
 
 
 def analisar() -> str:
+    principal = graficos.exp6(ALVO, QUEDA, VOLTA)
     linhas = ler_csv(CSV)
     figura = linha_do_tempo.grafico(
         CSV, ALVO, (QUEDA, VOLTA), "processo do Atacadão encerrado",
-        "Recuperação do Atacadão sem reiniciar o backend", "fig-exp6-recuperacao.png",
+        "O Atacadão volta às buscas sem reiniciar o backend",
+        f"Processo encerrado em {QUEDA} s e iniciado de novo em {VOLTA} s; "
+        "a primeira chamada de teste depois disso o reincorpora.",
+        "fig-exp6-detalhe.png",
     )
-
     def primeiro(cond):
         return next((float(l["t_s"]) for l in linhas if cond(l)), None)
 
@@ -55,10 +58,10 @@ def analisar() -> str:
     return (
         "### Experimento 6 – Recuperação do serviço\n\n"
         + tabela(["Medida", "Valor"], metricas)
-        + "\n\nMudanças de estado:\n\n"
-        + tabela(["t (s)", "Status do Atacadão", "Circuito", "Tentativas", "Tempo (ms)", "Req. que chegaram ao serviço"],
-                 linha_do_tempo.resumo_transicoes(CSV))
-        + f"\n\n![Experimento 6]({figura})\n"
+        + "\n\n"
+        + tabela(["Tempo (s)", "O que aconteceu com o Atacadão", "Tentativas", "Duração da chamada (ms)"],
+                 linha_do_tempo.resumo_transicoes(CSV, chamadas=False))
+        + f"\n\n![Experimento 6]({principal})\n\nDetalhe:\n\n![Experimento 6, detalhe]({figura})\n"
     )
 
 
