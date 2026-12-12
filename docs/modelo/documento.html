@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!--
+  Esqueleto dos documentos em PDF. Os $nomes são preenchidos por `python -m tools.documentos`
+  com os dados de documentos.json e o conteúdo dos arquivos Markdown.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>$titulo</title>
+<link rel="stylesheet" href="$css">
+</head>
+<body>
+
+<section class="capa">
+  <div class="capa-instituicao">
+    <p>$instituicao</p>
+    <p>$faculdade</p>
+    <p>Curso de $curso</p>
+  </div>
+  <div class="capa-autores">
+    $integrantes
+  </div>
+  <div class="capa-titulo">
+    <p class="titulo">$titulo</p>
+    <p class="subtitulo">$subtitulo</p>
+  </div>
+  <div class="capa-natureza">
+    <p>$natureza</p>
+  </div>
+  <div class="capa-local">
+    <p>$local</p>
+    <p>$ano</p>
+  </div>
+</section>
+
+<section class="sumario">
+  <h1 class="sumario-titulo">Sumário</h1>
+  $sumario
+</section>
+
+<main class="texto">
+$corpo
+</main>
+
+$scripts
+</body>
+</html>

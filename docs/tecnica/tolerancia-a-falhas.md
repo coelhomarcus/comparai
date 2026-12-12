@@ -2,6 +2,8 @@
 
 Todos os valores ficam em `common/settings.py` e podem ser trocados por variáveis de ambiente.
 
+Tabela: Mecanismos de tolerância a falhas e seus valores
+
 | Mecanismo | Onde | Valor |
 |---|---|---|
 | Timeout serviço → API real | `services/core/app.py` | 4 s |
@@ -16,6 +18,8 @@ Todos os valores ficam em `common/settings.py` e podem ser trocados por variáve
 ## 1. Timeout (6.1)
 
 **Por que 5 s?** Medimos as APIs reais antes de escolher:
+
+Tabela: Tempos observados nas APIs reais
 
 | API real | Tempo observado |
 |---|---|
@@ -51,6 +55,8 @@ O site do cliente mostra o aviso "Mostrando preços de 3 de 4 supermercados", ex
 
 ## 3. Retry (6.3)
 
+Tabela: Quando o backend repete uma chamada
+
 | Situação | Repete? | Motivo |
 |---|---|---|
 | Conexão recusada / derrubada | Sim | falha típica de reinício rápido ou instabilidade passageira |
@@ -71,6 +77,7 @@ No pior caso de serviço fora do ar, o retry custa ~0,6 s; a busca não espera p
 Um disjuntor por serviço. Uma **busca** que termina em falha (depois das repetições) conta como uma falha.
 
 ```mermaid
+%% Figura: Transições de estado do circuit breaker
 stateDiagram-v2
     [*] --> Fechado
     Fechado --> Aberto: 3 falhas seguidas
@@ -91,6 +98,8 @@ Todas as transições viram eventos `tipo: circuito` com o motivo, e o estado ap
 
 `backend/event_log.py` registra cada tentativa com:
 
+Tabela: Campos do registro de falhas
+
 | Exigência | Campo |
 |---|---|
 | serviço consultado | `servico` |
@@ -106,6 +115,8 @@ Os eventos vão para a memória (registro de chamadas do painel e `GET /api/admi
 ## 6. Simulação de falhas (seção 7)
 
 Cada serviço tem um `FaultInjector` (`services/core/faults.py`), controlado em tempo de execução por `PUT /admin/falhas` — pelo painel de controle (botões de cada caixa), pela API administrativa do backend (`PUT /api/admin/servicos/{id}/falhas`) ou pela linha de comando:
+
+Tabela: Simulação de falhas em cada serviço
 
 | Exigência | Como |
 |---|---|

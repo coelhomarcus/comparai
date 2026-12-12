@@ -11,6 +11,8 @@ A comunicação é real entre processos independentes: o site do cliente e o pai
 
 O backend separa duas APIs:
 
+Tabela: APIs do backend e quem as usa
+
 | API | Prefixo | Quem usa |
 |---|---|---|
 | Pública (cliente) | `/api/busca`, `/api/mercados` | site do cliente (:8080) |
@@ -72,6 +74,8 @@ Busca produtos. `limite` vai de 1 a 50 (padrão 20).
 }
 ```
 
+Tabela: Campos de cada produto na resposta dos serviços
+
 | Campo | Significado |
 |---|---|
 | `origem` | `ao_vivo` (consultou a API real agora), `cache` (resposta da API real guardada há menos de 5 min), `snapshot` (cópia local, usada quando a API real falha ou no modo offline) |
@@ -84,6 +88,8 @@ Busca produtos. `limite` vai de 1 a 50 (padrão 20).
 
 **Como cada API vira esse formato** (conferido contra o próprio site de cada supermercado):
 
+Tabela: Como cada API real é convertida para o formato comum
+
 | Supermercado | Link do produto | Produto vendido por peso |
 |---|---|---|
 | Atacadão | `https://www.atacadao.com.br/{slug}/p` | `measurementUnit: "kg"`: `price` é por kg e `unitMultiplier` é o peso aproximado de 1 unidade. Site: "R$ 6,98/kg – R$ 1,05, 1un / Aprox. 150g" |
@@ -93,6 +99,8 @@ Busca produtos. `limite` vai de 1 a 50 (padrão 20).
 | `tempo_ms` | tempo de processamento dentro do serviço |
 
 **Erros**
+
+Tabela: Respostas de erro dos serviços
 
 | HTTP | Quando | Corpo |
 |---|---|---|
@@ -126,6 +134,8 @@ Liga uma falha simulada. Corpo:
 {"modo": "indisponivel", "atraso_ms": 0, "taxa_erro": 0.5, "duracao_s": 20}
 ```
 
+Tabela: Campos da configuração de falhas simuladas
+
 | Campo | Valores |
 |---|---|
 | `modo` | `normal`, `indisponivel` (HTTP 503), `sem_resposta` (não responde), `intermitente` (HTTP 500 com probabilidade `taxa_erro`) |
@@ -145,6 +155,8 @@ Esvazia o cache de respostas da API real (usado no experimento 1).
 ## 2. Backend (porta 8000) – API do cliente
 
 ### `GET /api/busca?termo={t}&limite={n}&ordenar={campo}&fallback={bool}&servicos={ids}`
+
+Tabela: Parâmetros de GET /api/busca
 
 | Parâmetro | Padrão | Descrição |
 |---|---|---|
@@ -190,6 +202,8 @@ Esvazia o cache de respostas da API real (usado no experimento 1).
 ```
 
 `servicos[].status`:
+
+Tabela: Status de cada serviço na resposta da busca
 
 | Status | Significado |
 |---|---|

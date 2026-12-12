@@ -17,15 +17,24 @@ Comparador de preços de supermercados: frontend Web (site do cliente :8080 e pa
 
 ## Documentação (`docs/`)
 
-Índice em [docs/README.md](docs/README.md). Ao mover ou renomear um documento, atualize os links no `README.md`, em `docs/README.md`, no checklist, na árvore de `docs/tecnica/arquitetura.md` e neste arquivo.
+Índice em [docs/README.md](docs/README.md). Ao mover ou renomear um documento, atualize os links no `README.md`, em `docs/README.md`, no checklist, em `docs/modelo/documentos.json`, na árvore de `docs/tecnica/arquitetura.md` e neste arquivo.
 
 | Pasta | Conteúdo | Seção do enunciado |
 |---|---|---|
 | `docs/enunciado/` | enunciado e checklist | todas |
-| `docs/tecnica/` | `requisitos.md`, `arquitetura.md` (diagramas Mermaid), `api.md`, `tolerancia-a-falhas.md`, `deploy.md` | 4 a 8 e 10 |
+| `docs/tecnica/` | `introducao.md`, `requisitos.md`, `arquitetura.md` (diagramas Mermaid), `api.md`, `tolerancia-a-falhas.md`, `deploy.md` | 4 a 8 e 10 |
 | `docs/relatorio/` | `relatorio.md`, `resultados-experimentos.md`, `dados/` e `figuras/` (os três últimos gerados por `python -m experiments`) | 9 |
 | `docs/apresentacao/` | `roteiro.md` | 12 |
+| `docs/pdf/` | PDFs no formato ABNT, gerados (relatório experimental e documentação técnica) | 11 (entregáveis 3 e 4) |
+| `docs/modelo/` | modelo dos PDFs: `documentos.json` (capa e lista de documentos), `abnt.css`, `documento.html` | — |
 | `docs/referencias/apis-reais/` | anotações das rotas das APIs reais | — |
+
+## PDFs no formato ABNT
+
+- Os PDFs de `docs/pdf/` são gerados por `python -m tools.documentos` a partir dos Markdown listados em `docs/modelo/documentos.json`. **Nunca edite um PDF**: edite o Markdown ou o modelo e gere de novo.
+- Depois de mudar um Markdown que entra num PDF (relatório ou documentação técnica), gere os PDFs de novo e inclua-os no mesmo commit, para não ficarem desatualizados.
+- Siga as convenções de escrita de [docs/modelo/README.md](docs/modelo/README.md): `Tabela: legenda` antes de cada tabela, `%% Figura: legenda` dentro de cada bloco Mermaid, `![legenda](figura.png)` sozinho na linha. Arquivo novo que deva entrar num PDF precisa ser acrescentado em `documentos.json`.
+- Depois de gerar, confira o PDF olhando as páginas (ex.: `pdftoppm -r 50 -png`), principalmente diagramas e tabelas largas.
 
 ## Comandos
 
@@ -34,6 +43,7 @@ Comparador de preços de supermercados: frontend Web (site do cliente :8080 e pa
 .venv/bin/python -m pytest -q          # testes unitários e de integração
 .venv/bin/python -m experiments        # roda os 6 experimentos e gera CSV/gráficos
 .venv/bin/python -m experiments --analisar   # só refaz tabelas e gráficos a partir dos CSV
+.venv/bin/python -m tools.documentos   # gera os PDFs ABNT em docs/pdf/ (precisa do Chrome)
 ```
 
 Texto do projeto (código, docs, commits) em português.

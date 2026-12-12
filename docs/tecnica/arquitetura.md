@@ -6,6 +6,8 @@ Toda a comunicação entre os componentes usa **HTTP com mensagens JSON (REST)**
 
 ## Componentes e processos
 
+Tabela: Componentes e processos do sistema
+
 | Componente | Processo | Porta | Tecnologia | Responsabilidade |
 |---|---|---|---|---|
 | Site do cliente | `python -m frontend cliente` | 8080 | HTML, CSS, JavaScript (módulos ES) | Busca, comparação de preços, aviso de resultado parcial. Usa só a API pública (`/api/busca`, `/api/mercados`) |
@@ -21,7 +23,8 @@ Cada peça é um processo do sistema operacional, sete ao todo. Os endereços v�
 ## Diagrama de arquitetura distribuída
 
 ```mermaid
-flowchart LR
+%% Figura: Arquitetura distribuída do Comparaí
+flowchart TB
     U([Cliente]) --> F
     T([Responsável pelos testes]) --> PC
 
@@ -30,8 +33,8 @@ flowchart LR
       PC[Painel de controle<br/>HTML + JS<br/>:8081]
     end
 
-    F -- "REST/JSON<br/>GET /api/busca<br/>GET /api/mercados" --> B
-    PC -- "REST/JSON<br/>GET /api/admin/servicos<br/>PUT /api/admin/servicos/{id}/falhas<br/>GET /api/admin/eventos" --> B
+    F -- "REST/JSON<br/>GET /api/busca<br/>GET /api/mercados" --> R
+    PC -- "REST/JSON<br/>GET /api/admin/servicos<br/>PUT /api/admin/servicos/{id}/falhas<br/>GET /api/admin/eventos" --> R
 
     subgraph Backend[:8000 Backend FastAPI]
       direction TB
@@ -56,6 +59,7 @@ flowchart LR
 Dentro de cada serviço:
 
 ```mermaid
+%% Figura: Fluxo de uma busca dentro de um serviço de supermercado
 flowchart LR
     REQ[GET /api/produtos] --> FI{Falha simulada?<br/>atraso / 503 /<br/>sem resposta / instável}
     FI -- sim --> ERR[atraso ou erro HTTP]
@@ -71,6 +75,7 @@ flowchart LR
 ## Diagrama de casos de uso
 
 ```mermaid
+%% Figura: Diagrama de casos de uso
 flowchart LR
     Usuario([Cliente])
     Avaliador([Responsável pelos testes])
@@ -113,6 +118,7 @@ O cliente só vê o site de compras; a simulação de falhas e o acompanhamento 
 Cenário com o Carrefour fora do ar e o circuito ainda fechado.
 
 ```mermaid
+%% Figura: Diagrama de sequência da busca de um produto, com o Carrefour fora do ar
 sequenceDiagram
     autonumber
     actor U as Cliente
@@ -161,6 +167,7 @@ sequenceDiagram
 Um disjuntor por serviço, dentro do backend (`backend/resilience/circuit_breaker.py`).
 
 ```mermaid
+%% Figura: Estados do circuit breaker
 stateDiagram-v2
     [*] --> Fechado
     Fechado --> Fechado: sucesso (zera falhas)

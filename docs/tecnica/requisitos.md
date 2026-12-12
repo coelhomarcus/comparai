@@ -2,6 +2,8 @@
 
 ## Requisitos funcionais
 
+Tabela: Requisitos funcionais
+
 | Código | Requisito | Onde é atendido |
 |---|---|---|
 | RF01 | O sistema deve disponibilizar um site para o cliente buscar produtos e comparar preços, sem acesso aos controles de teste. | `frontend/cliente/` |
@@ -20,6 +22,8 @@
 | RF14 | O sistema deve permitir executar os experimentos de desempenho e tolerância a falhas e gerar tabelas e gráficos. | `python -m experiments` |
 
 ## Requisitos não funcionais
+
+Tabela: Requisitos não funcionais
 
 | Código | Requisito | Como é atendido |
 |---|---|---|

@@ -134,6 +134,14 @@ Com o `start.py` **parado** (o script sobe o próprio sistema para poder derruba
 
 Roda os 6 experimentos do enunciado (~5 min) e grava os CSV em `docs/relatorio/dados/`, os gráficos em `docs/relatorio/figuras/` e as tabelas em `docs/relatorio/resultados-experimentos.md`. Opções: `--only 2 4`, `--analisar` (só refaz tabelas e gráficos), `--rapido`, `--fonte snapshot`.
 
+## Documentos em PDF (formato ABNT)
+
+```bash
+.venv/bin/python -m tools.documentos
+```
+
+Gera o [relatório experimental](docs/pdf/relatorio-experimental.pdf) e a [documentação técnica](docs/pdf/documentacao-tecnica.pdf) a partir dos Markdown de `docs/`, com capa, sumário paginado, seções numeradas e legendas de figuras e tabelas. Precisa do Google Chrome. O modelo (capa, formatação e lista de documentos) fica em [docs/modelo/](docs/modelo/README.md).
+
 ## Testes
 
 ```bash
@@ -160,6 +168,7 @@ Roda os 6 experimentos do enunciado (~5 min) e grava os CSV em `docs/relatorio/d
 |---|---|
 | [docs/enunciado/trabalho2.md](docs/enunciado/trabalho2.md) | Enunciado do Trabalho 2 |
 | [docs/enunciado/checklist.md](docs/enunciado/checklist.md) | Cada exigência do enunciado: se fizemos, como e onde está |
+| [docs/pdf/](docs/pdf/) | Relatório experimental e documentação técnica em PDF, no formato ABNT (gerados) |
 | [docs/tecnica/requisitos.md](docs/tecnica/requisitos.md) | Requisitos funcionais e não funcionais |
 | [docs/tecnica/arquitetura.md](docs/tecnica/arquitetura.md) | Componentes, diagramas de arquitetura, casos de uso, sequência e circuit breaker, organização do código |
 | [docs/tecnica/api.md](docs/tecnica/api.md) | Escolha do protocolo, endpoints REST e formato de todas as mensagens |
@@ -168,3 +177,4 @@ Roda os 6 experimentos do enunciado (~5 min) e grava os CSV em `docs/relatorio/d
 | [docs/relatorio/relatorio.md](docs/relatorio/relatorio.md) | Relatório experimental: tabelas, gráficos e análise |
 | [docs/apresentacao/roteiro.md](docs/apresentacao/roteiro.md) | Passo a passo da demonstração |
 | [docs/referencias/apis-reais/](docs/referencias/apis-reais/) | Anotações originais das rotas das APIs dos supermercados |
+| [docs/modelo/](docs/modelo/README.md) | Modelo dos PDFs: capa, formatação ABNT e lista de documentos |

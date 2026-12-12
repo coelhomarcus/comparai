@@ -6,6 +6,8 @@ docs/
 ├── tecnica/            documentação técnica (entregável 3)
 ├── relatorio/          relatório experimental (entregável 4)
 ├── apresentacao/       roteiro da demonstração (entregável 5)
+├── pdf/                relatório e documentação técnica em PDF, formato ABNT (gerados)
+├── modelo/             modelo dos PDFs: capa, formatação e lista de documentos
 └── referencias/        anotações das APIs reais dos supermercados
 ```
 
@@ -20,6 +22,7 @@ docs/
 
 | Documento | Conteúdo | Seção do enunciado |
 |---|---|---|
+| [tecnica/introducao.md](tecnica/introducao.md) | Apresentação do sistema e deste conjunto de documentos | — |
 | [tecnica/requisitos.md](tecnica/requisitos.md) | Requisitos funcionais e não funcionais | 8 |
 | [tecnica/arquitetura.md](tecnica/arquitetura.md) | Componentes; diagramas de arquitetura, casos de uso, sequência e circuit breaker; organização do código | 4 e 10 |
 | [tecnica/api.md](tecnica/api.md) | Escolha do protocolo, endpoints REST e formato das mensagens | 5 e 10 |
@@ -34,6 +37,16 @@ docs/
 | [relatorio/resultados-experimentos.md](relatorio/resultados-experimentos.md) | Tabelas geradas por `python -m experiments` | 9 |
 | [relatorio/dados/](relatorio/dados/) | CSV de cada experimento (gerado) | 9 |
 | [relatorio/figuras/](relatorio/figuras/) | Gráficos de cada experimento (gerado) | 9.1 |
+
+## PDFs no formato ABNT
+
+Gerados por `python -m tools.documentos` a partir dos Markdown acima. Não edite os PDFs: edite o Markdown e gere de novo.
+
+| Documento | Gerado de | Entregável |
+|---|---|---|
+| [pdf/relatorio-experimental.pdf](pdf/relatorio-experimental.pdf) | `relatorio/relatorio.md` | 4 |
+| [pdf/documentacao-tecnica.pdf](pdf/documentacao-tecnica.pdf) | `tecnica/` (introdução, requisitos, arquitetura, API, tolerância a falhas) | 3 |
+| [modelo/](modelo/README.md) | Capa, formatação ABNT, lista de documentos e regras de escrita do Markdown | — |
 
 ## Apresentação
 

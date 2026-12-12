@@ -16,15 +16,24 @@ No Trabalho 1 construímos um comparador de preços de supermercados com sockets
 2. **Dados reais e protocolo moderno**: os supermercados fictícios foram substituídos por quatro serviços que consultam as **APIs reais** do Atacadão, Carrefour, Mateus e Pão de Açúcar. Toda a comunicação entre frontend, backend e serviços usa **HTTP com JSON (REST)**.
 3. **Tolerância a falhas**: timeout em duas camadas, nova tentativa com espera exponencial, circuit breaker por serviço, resultado parcial, fallback para o último resultado bom e registro estruturado de eventos.
 
-Os detalhes de projeto estão em documentos separados, referenciados ao longo do texto: [arquitetura](../tecnica/arquitetura.md), [endpoints e mensagens](../tecnica/api.md), [tolerância a falhas](../tecnica/tolerancia-a-falhas.md) e [requisitos](../tecnica/requisitos.md).
+Os detalhes de projeto estão na documentação técnica, que acompanha este relatório: [requisitos](../tecnica/requisitos.md), [arquitetura e diagramas](../tecnica/arquitetura.md), [endpoints e mensagens](../tecnica/api.md) e [tolerância a falhas](../tecnica/tolerancia-a-falhas.md).
 
 ## 2. Arquitetura
 
-```
- Cliente (:8080)   ──REST/JSON──▶  Backend (:8000)  ──REST/JSON──▶  Serviço Atacadão (:5001)     ──HTTPS──▶ atacadao.com.br (GraphQL)
- HTML + JS                         FastAPI assíncrono               Serviço Carrefour (:5002)    ──HTTPS──▶ mercado.carrefour.com.br (turbo-stream)
- Painel (:8081)    ──REST/JSON──▶  timeout, retry,                  Serviço Mateus (:5003)       ──HTTPS──▶ app.mateusmais.com.br (busca de catálogo)
- HTML + JS         (/api/admin)    circuit breaker, fallback        Serviço Pão de Açúcar (:5004)──HTTPS──▶ api.vendas.gpa.digital (REST)
+```mermaid
+%% Figura: Arquitetura distribuída do Comparaí
+flowchart LR
+    C[Site do cliente<br/>HTML + JS :8080] -- REST/JSON --> B
+    P[Painel de controle<br/>HTML + JS :8081] -- REST/JSON --> B
+    B[Backend FastAPI :8000<br/>timeout, retry, circuit breaker,<br/>fallback, consolidação, registro]
+    B -- REST/JSON --> S1[Serviço Atacadão :5001]
+    B -- REST/JSON --> S2[Serviço Carrefour :5002]
+    B -- REST/JSON --> S3[Serviço Mateus :5003]
+    B -- REST/JSON --> S4[Serviço Pão de Açúcar :5004]
+    S1 -- HTTPS --> A1[(atacadao.com.br)]
+    S2 -- HTTPS --> A2[(mercado.carrefour.com.br)]
+    S3 -- HTTPS --> A3[(app.mateusmais.com.br)]
+    S4 -- HTTPS --> A4[(api.vendas.gpa.digital)]
 ```
 
 São **sete processos independentes**: o site do cliente e o painel de controle (servidores estáticos), o backend e um processo por supermercado. O site do cliente usa apenas a API pública (`/api/busca`, `/api/mercados`); o painel, usado para testar e demonstrar, usa a API administrativa (`/api/admin/...`) para simular falhas e acompanhar circuitos e o registro de chamadas. Cada serviço:
@@ -35,13 +44,15 @@ São **sete processos independentes**: o site do cliente e o painel de controle 
 - mantém um cache de 5 min das respostas da API real e um **snapshot local** (~260 produtos), usado quando o site real falha ou demora mais de 4 s, ou para rodar sem internet;
 - permite simular falhas em tempo de execução (`PUT /admin/falhas`): atraso, indisponibilidade (503), ausência de resposta, falha intermitente e recuperação automática após um tempo.
 
-O backend consulta os quatro serviços **em paralelo** (`asyncio.gather`), isola a falha de cada um, consolida os produtos (ordenação por preço ou por preço por kg/L, calculado com a medida informada pela API do supermercado ou, na falta dela, a partir do nome) e devolve sempre uma resposta, mesmo parcial. Diagramas de arquitetura, casos de uso, sequência e circuit breaker estão em [arquitetura.md](../tecnica/arquitetura.md).
+O backend consulta os quatro serviços **em paralelo** (`asyncio.gather`), isola a falha de cada um, consolida os produtos (ordenação por preço ou por preço por kg/L, calculado com a medida informada pela API do supermercado ou, na falta dela, a partir do nome) e devolve sempre uma resposta, mesmo parcial. Os diagramas de casos de uso, sequência e circuit breaker estão na documentação técnica ([arquitetura](../tecnica/arquitetura.md)).
 
 ## 3. Protocolo de comunicação
 
-Escolhemos a **Alternativa A (REST com JSON)**. As quatro APIs reais já são HTTP/JSON, o navegador consome JSON nativamente e o FastAPI publica o contrato de cada componente em OpenAPI (`/docs`), o que serve como documentação executável. Os códigos de status HTTP carregam a semântica da falha (503 indisponível, 500 erro, 502 erro na API real), usada pelo retry para decidir se repete. A comunicação é efetiva entre processos: o frontend chama o backend pela rede (`fetch`), e o backend chama cada serviço pela rede (`httpx`). Endpoints e mensagens: [api.md](../tecnica/api.md).
+Escolhemos a **Alternativa A (REST com JSON)**. As quatro APIs reais já são HTTP/JSON, o navegador consome JSON nativamente e o FastAPI publica o contrato de cada componente em OpenAPI (`/docs`), o que serve como documentação executável. Os códigos de status HTTP carregam a semântica da falha (503 indisponível, 500 erro, 502 erro na API real), usada pelo retry para decidir se repete. A comunicação é efetiva entre processos: o frontend chama o backend pela rede (`fetch`), e o backend chama cada serviço pela rede (`httpx`). Os endpoints e o formato das mensagens estão na documentação técnica ([endpoints e mensagens](../tecnica/api.md)).
 
 ## 4. Mecanismos de tolerância a falhas
+
+Tabela: Mecanismos de tolerância a falhas e seus parâmetros
 
 | Mecanismo | Configuração | Justificativa resumida |
 |---|---|---|
@@ -53,7 +64,7 @@ Escolhemos a **Alternativa A (REST com JSON)**. As quatro APIs reais já são HT
 | Fallback | último resultado bom do serviço, até 10 min | Degradação controlada: o usuário vê o preço salvo, marcado como tal. |
 | Registro | cada tentativa, retry, transição de circuito, fallback | Em memória (painel), `logs/eventos.jsonl` e terminal. |
 
-Detalhes e diagramas: [tolerancia-a-falhas.md](../tecnica/tolerancia-a-falhas.md).
+Os detalhes e a justificativa de cada valor estão na documentação técnica ([tolerância a falhas](../tecnica/tolerancia-a-falhas.md)).
 
 ## 5. Metodologia dos experimentos
 
@@ -68,6 +79,8 @@ Detalhes e diagramas: [tolerancia-a-falhas.md](../tecnica/tolerancia-a-falhas.md
 ### Experimento 1 – Funcionamento normal
 
 Dez buscas com todos os serviços no ar, primeiro com o cache dos serviços vazio (cada serviço consulta o site real) e depois com o cache cheio.
+
+Tabela: Tempos de resposta com todos os serviços no ar (experimento 1)
 
 | Fase | Serviço | Tempo médio (ms) | Máximo (ms) | Sucesso | Produtos (média) |
 |---|---|---|---|---|---|
@@ -89,6 +102,8 @@ Dez buscas com todos os serviços no ar, primeiro com o cache dos serviços vazi
 ### Experimento 2 – Latência da rede
 
 Atraso artificial configurado em um serviço (Carrefour, de 0 a 8 s) e, depois, nos quatro ao mesmo tempo (0 a 2 s). Três buscas por valor.
+
+Tabela: Tempo da busca em função do atraso artificial (experimento 2)
 
 | Cenário | Atraso (ms) | Busca total (ms) | Carrefour (ms) | Demais (ms) | Timeouts do Carrefour | Serviços que responderam |
 |---|---|---|---|---|---|---|
@@ -113,6 +128,8 @@ Atraso artificial configurado em um serviço (Carrefour, de 0 a 8 s) e, depois, 
 
 Oito buscas em cada fase: normal; processo do Pão de Açúcar encerrado; processo encerrado com fallback ligado; processo de volta, mas respondendo HTTP 503.
 
+Tabela: Comportamento com o Pão de Açúcar indisponível (experimento 3)
+
 | Fase | Buscas | Tempo médio (ms) | Status do Pão de Açúcar | Demais serviços ok | Produtos por busca | Buscas com fallback | Falhas no log |
 |---|---|---|---|---|---|---|---|
 | Normal | 8 | 2,8 | sucesso (8) | 24/24 | 38,9 | 0 | 0 |
@@ -127,6 +144,8 @@ Oito buscas em cada fase: normal; processo do Pão de Açúcar encerrado; proces
 ### Experimento 4 – Falhas recorrentes e Circuit Breaker
 
 Uma busca por segundo durante 45 s; o Mateus respondeu HTTP 503 de t = 5 s a t = 25 s.
+
+Tabela: Linha do tempo do circuit breaker do Mateus (experimento 4)
 
 | t (s) | Status do Mateus | Circuito | Tentativas | Tempo (ms) | Requisições que chegaram ao serviço |
 |---|---|---|---|---|---|
@@ -154,6 +173,8 @@ Nos 20 s em que o Mateus ficou fora do ar, ele recebeu só 10 requisições (9 d
 
 N clientes (sessões HTTP independentes) disparando buscas ao mesmo tempo, 4 buscas cada. Cenário "normal" com os serviços respondendo do cache, e cenário com o Atacadão atrasando 1 s.
 
+Tabela: Latência e vazão com clientes simultâneos (experimento 5)
+
 | Cenário | Clientes | Buscas | Média (ms) | Mediana (ms) | p95 (ms) | Buscas/s | Com os 4 mercados | Erros |
 |---|---|---|---|---|---|---|---|---|
 | Normal | 1 | 4 | 10,1 | 4,7 | 26,7 | 83,3 | 4/4 | 0 |
@@ -178,6 +199,8 @@ O cenário com o Atacadão lento mostra a vantagem do modelo assíncrono: a lat�
 
 Uma busca por segundo durante 45 s. O processo do Atacadão foi encerrado em t = 5 s e iniciado novamente em t = 20 s; o backend ficou rodando o tempo todo.
 
+Tabela: Resumo da queda e da recuperação do Atacadão (experimento 6)
+
 | Medida | Valor |
 |---|---|
 | Processo encerrado em | 5 s |
@@ -188,6 +211,8 @@ Uma busca por segundo durante 45 s. O processo do Atacadão foi encerrado em t =
 | Tempo entre o restart e a recuperação | 3,7 s |
 | Buscas sem o Atacadão | 18 de 45 |
 | Buscas em que os outros 3 responderam | 45 de 45 |
+
+Tabela: Linha do tempo da recuperação do Atacadão (experimento 6)
 
 | t (s) | Status do Atacadão | Circuito | Tentativas | Tempo (ms) | Requisições que chegaram ao serviço |
 |---|---|---|---|---|---|

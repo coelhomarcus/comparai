@@ -1,0 +1,189 @@
+/*
+ * Formatação no estilo ABNT (NBR 14724), sem as partes pré-textuais obrigatórias:
+ * só capa, sumário e texto. Edite à vontade e gere de novo com `python -m tools.documentos`.
+ *
+ * Resumo das regras usadas:
+ * - A4, margens 3 cm (superior e esquerda) e 2 cm (inferior e direita);
+ * - Times New Roman 12, espaçamento 1,5, texto justificado, recuo de 1,25 cm na primeira linha;
+ * - número da página no canto superior direito, contado desde a capa e mostrado a partir do texto;
+ * - seções primárias em NEGRITO MAIÚSCULO, começando em página nova; secundárias em MAIÚSCULO;
+ *   terciárias em negrito; títulos separados do texto por um espaço de 1,5;
+ * - legenda acima das figuras e tabelas ("Figura 1 – ...") e fonte abaixo, em tamanho 10;
+ * - tabelas, legendas, fontes, notas e citações longas em tamanho menor e espaçamento simples.
+ */
+
+@page {
+  size: A4;
+  margin: 3cm 2cm 2cm 3cm;
+  @top-right {
+    content: counter(page);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 10pt;
+    vertical-align: bottom;
+    padding-bottom: 0.8cm;
+  }
+}
+
+/* Capa e sumário contam páginas, mas não mostram o número. */
+@page capa { @top-right { content: none; } }
+@page pre-textual { @top-right { content: none; } }
+
+:root {
+  --fonte: "Times New Roman", Times, serif;
+  --mono: "Courier New", Courier, monospace;
+  --recuo: 1.25cm;
+  --altura-util: 24.7cm; /* 29,7 cm da folha menos 3 cm + 2 cm de margem */
+}
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+  margin: 0;
+  color: #000;
+  font-family: var(--fonte);
+  font-size: 12pt;
+  line-height: 1.5;
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* ---------- capa ---------- */
+
+.capa {
+  page: capa;
+  height: var(--altura-util);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  text-transform: uppercase;
+}
+.capa p { margin: 0; text-indent: 0; }
+.capa-instituicao p { font-weight: bold; }
+.capa-titulo .titulo { font-weight: bold; font-size: 14pt; }
+.capa-titulo .subtitulo { margin-top: 6pt; }
+.capa-natureza {
+  text-transform: none;
+  text-align: justify;
+  font-size: 10pt;
+  line-height: 1.15;
+  margin-left: 8cm;
+}
+
+/* ---------- sumário ---------- */
+
+.sumario { page: pre-textual; break-before: page; }
+.sumario-titulo {
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 12pt;
+  margin: 0 0 18pt;
+  break-before: auto;
+}
+.sumario-linha {
+  display: flex;
+  align-items: baseline;
+  margin: 0;
+  text-indent: 0;
+  text-align: left;
+}
+.sumario-linha .num { flex: 0 0 1.6cm; }
+.sumario-linha .pontos { flex: 1; border-bottom: 1px dotted #000; margin: 0 4pt; min-width: 1cm; }
+.sumario-linha .pagina { flex: 0 0 auto; }
+.sumario-linha.nivel-1 { font-weight: bold; }
+.sumario-linha.nivel-3 { font-weight: bold; }
+
+/* ---------- texto ---------- */
+
+.texto { break-before: page; }
+
+p { margin: 0; text-indent: var(--recuo); }
+
+h1, h2, h3, h4, h5, h6 {
+  font-size: 12pt;
+  line-height: 1.5;
+  text-align: left;
+  text-indent: 0;
+  margin: 18pt 0;
+  break-after: avoid;
+  hyphens: manual;
+}
+h1 { font-weight: bold; break-before: page; margin-top: 0; }
+.texto > h1:first-child { break-before: auto; }
+h2 { font-weight: normal; }
+h3 { font-weight: bold; }
+h4 { font-weight: normal; font-style: italic; }
+h5, h6 { font-weight: normal; }
+h1.sem-numero { text-align: center; }
+
+ul, ol { margin: 0 0 0 var(--recuo); padding-left: 0.6cm; }
+li { text-indent: 0; }
+li > p { text-indent: 0; }
+
+strong { font-weight: bold; }
+a { color: inherit; text-decoration: none; }
+hr { display: none; }
+
+code { font-family: var(--mono); font-size: 10pt; }
+pre {
+  font-family: var(--mono);
+  font-size: 8.5pt;
+  line-height: 1.2;
+  text-align: left;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 9pt 0;
+  padding: 4pt 0 4pt 8pt;
+  border-left: 1.5pt solid #999;
+}
+pre code { font-size: inherit; }
+
+/* Citação longa: recuo de 4 cm, letra menor, espaçamento simples. */
+blockquote { margin: 12pt 0 12pt 4cm; font-size: 10pt; line-height: 1.15; }
+blockquote p { text-indent: 0; }
+
+/* ---------- figuras e tabelas ---------- */
+
+figure { margin: 12pt 0; break-inside: avoid; text-align: center; hyphens: manual; }
+figcaption, .legenda-tabela {
+  font-size: 10pt;
+  line-height: 1.15;
+  text-align: center;
+  text-indent: 0;
+  margin: 12pt 0 4pt;
+  break-after: avoid;
+}
+figure img { max-width: 100%; max-height: 18cm; }
+figure .mermaid { border: 0; padding: 0; margin: 0; white-space: pre; text-align: center; }
+figure .mermaid svg, figure .mermaid svg * { white-space: normal; overflow-wrap: normal; word-break: normal; }
+figure .mermaid svg { max-width: 100%; max-height: 20cm; height: auto; }
+.fonte {
+  font-size: 10pt;
+  line-height: 1.15;
+  text-align: left;
+  text-indent: 0;
+  margin: 4pt 0 12pt;
+}
+figure .fonte { text-align: center; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 6pt 0;
+  font-size: 10pt;
+  line-height: 1.15;
+  text-align: left;
+  border-top: 1pt solid #000;
+  border-bottom: 1pt solid #000;
+}
+th, td { padding: 3pt 4pt; vertical-align: top; hyphens: manual; }
+th { font-weight: bold; border-bottom: 0.75pt solid #000; }
+tr { break-inside: avoid; }
+td code, th code { font-size: 9pt; }
+.legenda-tabela + table { margin-top: 0; }
+
+/* ---------- referências ---------- */
+
+.referencias ul { list-style: none; margin: 0; padding: 0; }
+.referencias li { text-align: left; line-height: 1; margin-bottom: 12pt; }

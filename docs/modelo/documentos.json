@@ -1,0 +1,43 @@
+{
+  "capa": {
+    "instituicao": "Universidade Federal do Sul e Sudeste do Pará",
+    "faculdade": "Faculdade de Sistemas de Informação",
+    "curso": "Sistemas de Informação",
+    "integrantes": [
+      "Marcus Vinicius Rangel Coelho",
+      "Vitoria Leda Nogueira",
+      "Luis Otavio de Siqueira Pimentel",
+      "Igor Santos Souza Correa",
+      "Lucas Barros Mota"
+    ],
+    "local": "Marabá",
+    "ano": "2026"
+  },
+  "fonte_das_figuras": "Elaborado pelos autores (2026).",
+  "documentos": {
+    "relatorio": {
+      "titulo": "Comparaí",
+      "subtitulo": "Aplicação Web distribuída com integração de serviços e tolerância a falhas: relatório experimental",
+      "natureza": "Relatório experimental do Trabalho 2 da disciplina Sistemas Distribuídos, ministrada pelo Prof. Gleison de Oliveira Medeiros.",
+      "arquivos": ["relatorio/relatorio.md"],
+      "titulo_dos_arquivos": "omitir",
+      "niveis_no_sumario": 2,
+      "saida": "pdf/relatorio-experimental.pdf"
+    },
+    "tecnica": {
+      "titulo": "Comparaí",
+      "subtitulo": "Aplicação Web distribuída com integração de serviços e tolerância a falhas: documentação técnica",
+      "natureza": "Documentação técnica do Trabalho 2 da disciplina Sistemas Distribuídos, ministrada pelo Prof. Gleison de Oliveira Medeiros.",
+      "arquivos": [
+        "tecnica/introducao.md",
+        "tecnica/requisitos.md",
+        "tecnica/arquitetura.md",
+        "tecnica/api.md",
+        "tecnica/tolerancia-a-falhas.md"
+      ],
+      "titulo_dos_arquivos": "secao",
+      "niveis_no_sumario": 2,
+      "saida": "pdf/documentacao-tecnica.pdf"
+    }
+  }
+}
