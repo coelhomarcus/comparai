@@ -65,8 +65,9 @@ comparai/
     ├── enunciado/           enunciado e checklist
     ├── tecnica/             requisitos, arquitetura, API, tolerância a falhas, deploy
     ├── relatorio/           relatório, dados/ (CSV) e figuras/
+    ├── entregaveis/         versão atual de cada entregável (PDFs e slides)
     ├── apresentacao/        roteiro da demonstração
     ├── diagramas/           diagramas PlantUML e SVG
-    ├── pdf/ e modelo/       PDFs ABNT e o modelo deles
+    ├── modelo/              modelo dos PDFs ABNT
     └── referencias/         anotações das APIs reais
 ```

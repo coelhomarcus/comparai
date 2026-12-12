@@ -1,6 +1,6 @@
 # Modelo dos documentos em PDF (formato ABNT)
 
-Os PDFs em `docs/pdf/` são gerados a partir dos Markdown de `docs/`. **Não edite o PDF**: edite o Markdown (ou este modelo) e gere de novo.
+Os PDFs em `docs/entregaveis/` são gerados a partir dos Markdown de `docs/`. **Não edite o PDF**: edite o Markdown (ou este modelo) e gere de novo.
 
 ```bash
 .venv/bin/python -m tools.documentos              # gera todos
@@ -16,8 +16,8 @@ Os diagramas UML são desenhados com o **PlantUML** (`brew install plantuml`, qu
 
 | PDF | Gerado de |
 |---|---|
-| [pdf/relatorio-experimental.pdf](../pdf/relatorio-experimental.pdf) | `relatorio/relatorio.md` |
-| [pdf/documentacao-tecnica.pdf](../pdf/documentacao-tecnica.pdf) | `tecnica/introducao.md`, `requisitos.md`, `arquitetura.md`, `api.md`, `tolerancia-a-falhas.md` |
+| [entregaveis/relatorio-experimental.pdf](../entregaveis/relatorio-experimental.pdf) | `relatorio/relatorio.md` |
+| [entregaveis/documentacao-tecnica.pdf](../entregaveis/documentacao-tecnica.pdf) | `tecnica/introducao.md`, `requisitos.md`, `arquitetura.md`, `api.md`, `tolerancia-a-falhas.md` |
 
 ## O que fica em cada arquivo
 

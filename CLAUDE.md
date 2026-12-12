@@ -24,15 +24,22 @@ Comparador de preços de supermercados: frontend Web (site do cliente :8080 e pa
 | `docs/enunciado/` | enunciado e checklist | todas |
 | `docs/tecnica/` | `introducao.md`, `requisitos.md`, `arquitetura.md` (diagramas de `docs/diagramas/`), `api.md`, `tolerancia-a-falhas.md`, `deploy.md` | 4 a 8 e 10 |
 | `docs/relatorio/` | `relatorio.md`, `resultados-experimentos.md`, `dados/` e `figuras/` (os três últimos gerados por `python -m experiments`) | 9 |
-| `docs/apresentacao/` | `apresentacao.pptx` (slides editáveis, a fonte da verdade; edite no PowerPoint/Keynote/Google Slides e exporte `apresentacao.pdf` de novo), `roteiro.md` e `fontes/` (Inter e Archivo Black) | 11 e 12 |
-| `docs/pdf/` | PDFs no formato ABNT, gerados (relatório experimental e documentação técnica) | 11 (entregáveis 3 e 4) |
+| `docs/entregaveis/` | **versão atual de cada entregável**: `documentacao-tecnica.pdf`, `relatorio-experimental.pdf` (gerados, ABNT), `apresentacao.pptx` e `apresentacao.pdf` | 11 |
+| `docs/apresentacao/` | `roteiro.md` e `fontes/` (Inter e Archivo Black) | 12 |
 | `docs/modelo/` | modelo dos PDFs: `documentos.json` (capa e lista de documentos), `abnt.css`, `documento.html` | — |
 | `docs/diagramas/` | diagramas UML em PlantUML (`.puml`, estilo comum em `estilo.iuml`) e os `.svg` gerados | 10 |
 | `docs/referencias/apis-reais/` | anotações das rotas das APIs reais | — |
 
+## Entregáveis (`docs/entregaveis/`)
+
+- `docs/entregaveis/` tem **sempre a versão mais atual** de todos os entregáveis da seção 11; o `README.md` da pasta diz o que é cada arquivo e onde estão os entregáveis 1 e 2 (aplicação e código).
+- Toda mudança que afete um entregável termina com ele atualizado ali, no mesmo commit: Markdown de `docs/tecnica/` ou `docs/relatorio/` → gere os PDFs de novo (`python -m tools.documentos` já grava ali); slides → edite `apresentacao.pptx` ali e exporte `apresentacao.pdf` de novo, também ali.
+- Não guarde cópias de entregáveis em outro lugar do repositório, nem versões antigas na pasta (o histórico fica no git).
+- Entregável novo vai para essa pasta e entra no `README.md` dela e no checklist.
+
 ## PDFs no formato ABNT
 
-- Os PDFs de `docs/pdf/` são gerados por `python -m tools.documentos` a partir dos Markdown listados em `docs/modelo/documentos.json`. **Nunca edite um PDF**: edite o Markdown ou o modelo e gere de novo.
+- Os PDFs de `docs/entregaveis/` são gerados por `python -m tools.documentos` a partir dos Markdown listados em `docs/modelo/documentos.json`. **Nunca edite um PDF**: edite o Markdown ou o modelo e gere de novo.
 - Depois de mudar um Markdown que entra num PDF (relatório ou documentação técnica), gere os PDFs de novo e inclua-os no mesmo commit, para não ficarem desatualizados.
 - Siga as convenções de escrita de [docs/modelo/README.md](docs/modelo/README.md): `Tabela: legenda` antes de cada tabela e `![legenda](figura.png)` sozinho na linha. Arquivo novo que deva entrar num PDF precisa ser acrescentado em `documentos.json`.
 - Depois de gerar, confira o PDF olhando as páginas (ex.: `pdftoppm -r 50 -png`), principalmente diagramas e tabelas largas.

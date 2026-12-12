@@ -6,4 +6,4 @@ logs/
 .DS_Store
 .env
 tools/documentos/.cache/
-docs/pdf/*.html
+docs/entregaveis/*.html

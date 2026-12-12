@@ -140,7 +140,7 @@ Roda os 6 experimentos do enunciado (~5 min) e grava os CSV em `docs/relatorio/d
 .venv/bin/python -m tools.documentos
 ```
 
-Gera o [relatório experimental](docs/pdf/relatorio-experimental.pdf) e a [documentação técnica](docs/pdf/documentacao-tecnica.pdf) a partir dos Markdown de `docs/`, com capa, sumário paginado, seções numeradas e legendas de figuras e tabelas. Precisa do Google Chrome; os diagramas UML (PlantUML, em [docs/diagramas/](docs/diagramas/)) são redesenhados se tiverem mudado, o que precisa do `plantuml` (`brew install plantuml`). O modelo (capa, formatação e lista de documentos) fica em [docs/modelo/](docs/modelo/README.md).
+Gera o [relatório experimental](docs/entregaveis/relatorio-experimental.pdf) e a [documentação técnica](docs/entregaveis/documentacao-tecnica.pdf) a partir dos Markdown de `docs/`, com capa, sumário paginado, seções numeradas e legendas de figuras e tabelas. Precisa do Google Chrome; os diagramas UML (PlantUML, em [docs/diagramas/](docs/diagramas/)) são redesenhados se tiverem mudado, o que precisa do `plantuml` (`brew install plantuml`). O modelo (capa, formatação e lista de documentos) fica em [docs/modelo/](docs/modelo/README.md).
 
 ## Testes
 
@@ -168,14 +168,13 @@ Gera o [relatório experimental](docs/pdf/relatorio-experimental.pdf) e a [docum
 |---|---|
 | [docs/enunciado/trabalho2.md](docs/enunciado/trabalho2.md) | Enunciado do Trabalho 2 |
 | [docs/enunciado/checklist.md](docs/enunciado/checklist.md) | Cada exigência do enunciado: se fizemos, como e onde está |
-| [docs/pdf/](docs/pdf/) | Relatório experimental e documentação técnica em PDF, no formato ABNT (gerados) |
+| [docs/entregaveis/](docs/entregaveis/) | **Versão atual de cada entregável:** documentação técnica e relatório em PDF (ABNT) e os slides |
 | [docs/tecnica/requisitos.md](docs/tecnica/requisitos.md) | Requisitos funcionais e não funcionais |
 | [docs/tecnica/arquitetura.md](docs/tecnica/arquitetura.md) | Componentes, diagramas de arquitetura, casos de uso, sequência e circuit breaker, organização do código |
 | [docs/tecnica/api.md](docs/tecnica/api.md) | Escolha do protocolo, endpoints REST e formato de todas as mensagens |
 | [docs/tecnica/tolerancia-a-falhas.md](docs/tecnica/tolerancia-a-falhas.md) | Timeout (e justificativa), retry, circuit breaker, fallback, registro e simulação de falhas |
 | [docs/tecnica/deploy.md](docs/tecnica/deploy.md) | Deploy na VPS com Docker Compose ou no Dokploy (um contêiner por componente, um domínio só) |
 | [docs/relatorio/relatorio.md](docs/relatorio/relatorio.md) | Relatório experimental: tabelas, gráficos e análise |
-| [docs/apresentacao/apresentacao.pptx](docs/apresentacao/apresentacao.pptx) | Slides da apresentação (editáveis) |
 | [docs/apresentacao/roteiro.md](docs/apresentacao/roteiro.md) | Passo a passo da demonstração |
 | [docs/referencias/apis-reais/](docs/referencias/apis-reais/) | Anotações originais das rotas das APIs dos supermercados |
 | [docs/modelo/](docs/modelo/README.md) | Modelo dos PDFs: capa, formatação ABNT e lista de documentos |

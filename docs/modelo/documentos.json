@@ -22,7 +22,7 @@
       "arquivos": ["relatorio/relatorio.md"],
       "titulo_dos_arquivos": "omitir",
       "niveis_no_sumario": 2,
-      "saida": "pdf/relatorio-experimental.pdf"
+      "saida": "entregaveis/relatorio-experimental.pdf"
     },
     "tecnica": {
       "titulo": "Comparaí",
@@ -37,7 +37,7 @@
       ],
       "titulo_dos_arquivos": "secao",
       "niveis_no_sumario": 2,
-      "saida": "pdf/documentacao-tecnica.pdf"
+      "saida": "entregaveis/documentacao-tecnica.pdf"
     }
   }
 }

@@ -149,7 +149,7 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 | Mecanismos de tolerância a falhas | ✅ | Timeout, retry, circuit breaker, fallback, registro e simulação | [tecnica/tolerancia-a-falhas.md](../tecnica/tolerancia-a-falhas.md) |
 | Diagrama do circuit breaker | ✅ | Máquina de estados UML: fechado, aberto e meio-aberto, com as transições (PlantUML) | [tolerancia-a-falhas.md §4](../tecnica/tolerancia-a-falhas.md), [diagramas/circuit-breaker.puml](../diagramas/circuit-breaker.puml) |
 
-> Os diagramas são PlantUML em [docs/diagramas/](../diagramas/), desenhados em SVG: aparecem no GitHub e nos PDFs ([pdf/documentacao-tecnica.pdf](../pdf/documentacao-tecnica.pdf)) como figuras numeradas.
+> Os diagramas são PlantUML em [docs/diagramas/](../diagramas/), desenhados em SVG: aparecem no GitHub e nos PDFs ([entregaveis/documentacao-tecnica.pdf](../entregaveis/documentacao-tecnica.pdf)) como figuras numeradas.
 
 ## 11. Entregáveis
 
@@ -157,9 +157,9 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 |---|---|---|---|
 | 1. Aplicação Web funcional | ✅ | `start.py` sobe os 4 serviços, o backend, o site e o painel; também há deploy com Docker | [start.py](../../start.py), [tecnica/deploy.md](../tecnica/deploy.md) |
 | 2. Código-fonte com instruções de instalação e execução | ✅ | Código organizado por componente; instalação e execução no README | [README](../../README.md), [arquitetura.md, organização do código](../tecnica/arquitetura.md) |
-| 3. Documentação técnica | ✅ | Arquitetura, requisitos, protocolo, recuperação e modelagem; também em PDF no formato ABNT, com capa, sumário e diagramas | [docs/tecnica/](../tecnica/), [pdf/documentacao-tecnica.pdf](../pdf/documentacao-tecnica.pdf) |
-| 4. Relatório experimental | ✅ | Experimentos, tabelas, gráficos e análise; também em PDF no formato ABNT | [relatorio/relatorio.md](../relatorio/relatorio.md), [pdf/relatorio-experimental.pdf](../pdf/relatorio-experimental.pdf) |
-| 5. Apresentação e demonstração prática | ✅ · ⏳ | Slides editáveis (18, no estilo do template, com os mesmos 6 gráficos simples dos experimentos, editáveis e notas do apresentador) e roteiro da demonstração; a demonstração acontece no dia | [apresentacao/apresentacao.pptx](../apresentacao/apresentacao.pptx), [apresentacao.pdf](../apresentacao/apresentacao.pdf), [roteiro.md](../apresentacao/roteiro.md) |
+| 3. Documentação técnica | ✅ | Arquitetura, requisitos, protocolo, recuperação e modelagem; também em PDF no formato ABNT, com capa, sumário e diagramas | [docs/tecnica/](../tecnica/), [entregaveis/documentacao-tecnica.pdf](../entregaveis/documentacao-tecnica.pdf) |
+| 4. Relatório experimental | ✅ | Experimentos, tabelas, gráficos e análise; também em PDF no formato ABNT | [relatorio/relatorio.md](../relatorio/relatorio.md), [entregaveis/relatorio-experimental.pdf](../entregaveis/relatorio-experimental.pdf) |
+| 5. Apresentação e demonstração prática | ✅ · ⏳ | Slides editáveis (18, no estilo do template, com os mesmos 6 gráficos simples dos experimentos, editáveis e notas do apresentador) e roteiro da demonstração; a demonstração acontece no dia | [entregaveis/apresentacao.pptx](../entregaveis/apresentacao.pptx), [apresentacao.pdf](../entregaveis/apresentacao.pdf), [roteiro.md](../apresentacao/roteiro.md) |
 
 ## 12. Apresentação
 
