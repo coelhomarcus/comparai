@@ -168,13 +168,13 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 | Todos os integrantes participam | ✅ dividido · ⏳ | Cada um tem sua parte: Vitória (introdução, slides 1 a 3), Igor (arquitetura e tolerância a falhas, 4 a 8), Lucas (experimentos 1 a 3, 9 a 12), Luis (experimentos 4 a 6, 13 a 15) e Marcus (demonstração ao vivo e conclusão, slides 16 a 18 e roteiro §1 a §7) | [roteiro, divisão da apresentação](../apresentacao/roteiro.md#divisão-da-apresentação) |
 | 5. Interface Web em funcionamento | ✅ | Site do cliente e painel lado a lado | [roteiro §1](../apresentacao/roteiro.md) |
 | 6. Comunicação frontend ↔ backend | ✅ | `/api/busca` e `/docs` do backend | [roteiro §1](../apresentacao/roteiro.md) |
-| 7. Comunicação backend ↔ serviços | ✅ | `lsof` nas portas, `curl` direto num serviço, `/docs` do serviço | [roteiro §1](../apresentacao/roteiro.md) |
+| 7. Comunicação backend ↔ serviços | ✅ | Caixas do painel (um processo por serviço) e "Try it out" no `/docs` do serviço (`:5003/docs`); `lsof` nas portas como extra opcional | [roteiro §1](../apresentacao/roteiro.md) |
 | 8. Consulta com todos os serviços | ✅ | Busca "arroz 5kg", 4 luzes verdes | [roteiro §2](../apresentacao/roteiro.md) |
 | 9. Latência artificial | ✅ | Atraso de 2 s e de 7 s no Carrefour (com timeout) | [roteiro §3](../apresentacao/roteiro.md) |
-| 10. Interrupção de um serviço | ✅ | `pkill` no Pão de Açúcar | [roteiro §4](../apresentacao/roteiro.md) |
+| 10. Interrupção de um serviço | ✅ | Pão de Açúcar em **Fora do ar** no painel (HTTP 503); encerrar o processo com `pkill` fica como extra opcional | [roteiro §4](../apresentacao/roteiro.md) |
 | 11. Resultados parciais | ✅ | "3 de 4 supermercados" e selo "preço salvo" | [roteiro §4](../apresentacao/roteiro.md) |
 | 12. Circuit breaker | ✅ | Abre, bloqueia, meio-aberto e reabre | [roteiro §5](../apresentacao/roteiro.md) |
-| 13. Recuperação de um serviço | ✅ | Sobe o processo de novo e o circuito fecha sem reiniciar o backend | [roteiro §6](../apresentacao/roteiro.md) |
+| 13. Recuperação de um serviço | ✅ | Pão de Açúcar volta para **Normal** no painel e o circuito fecha no teste, sem reiniciar o backend; também a volta automática após 20 s | [roteiro §6](../apresentacao/roteiro.md) |
 
 ## O que falta
 

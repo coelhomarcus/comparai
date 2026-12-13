@@ -122,7 +122,7 @@ O site fica em `https://comparai.seudominio.com` e o painel em `https://comparai
 - **Domínio grátis do Dokploy (sslip.io):** também funciona, mas só em HTTP.
 - **Deploy automático:** ligue *Autodeploy* para fazer o deploy a cada push no branch.
 - **Logs:** cada contêiner tem os seus na aba *Logs*.
-- **Derrubar um supermercado na demonstração:** pare o contêiner dele (por exemplo `mateus`) na aba de serviços do Dokploy ou com `docker stop` no terminal da VPS.
+- **Derrubar um supermercado na demonstração:** use **Fora do ar** no painel, como no roteiro. Para encerrar o processo de verdade, pare o contêiner dele (por exemplo `mateus`) na aba de serviços do Dokploy ou com `docker stop` no terminal da VPS.
 
 ## Testar no próprio computador
 
