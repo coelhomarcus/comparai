@@ -16,7 +16,7 @@ Cada exigência do [enunciado do Trabalho 2](trabalho2.md), se está feita, como
 | 9. Experimentos e resultados | ✅ |
 | 10. Modelagem e documentação | ✅ |
 | 11. Entregáveis | ✅ slides em PowerPoint editável · documentação e relatório também em PDF (ABNT) |
-| 12. Apresentação | ✅ roteiro pronto · ⏳ demonstração e participação de todos |
+| 12. Apresentação | ✅ roteiro pronto e partes divididas · ⏳ demonstração no dia |
 
 ---
 
@@ -165,7 +165,7 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 
 | Item obrigatório | Status | Como vamos mostrar | Onde no roteiro |
 |---|---|---|---|
-| Todos os integrantes participam | ⏳ | Dividir as partes do roteiro entre os integrantes | — |
+| Todos os integrantes participam | ✅ dividido · ⏳ | Cada um tem sua parte: Vitória (introdução, slides 1 a 3), Igor (arquitetura e tolerância a falhas, 4 a 8), Lucas (experimentos 1 a 3, 9 a 12), Luis (experimentos 4 a 6 e conclusão, 13 a 15, 17 e 18) e Marcus (demonstração ao vivo, slide 16 e roteiro §1 a §7) | [roteiro, divisão da apresentação](../apresentacao/roteiro.md#divisão-da-apresentação) |
 | 5. Interface Web em funcionamento | ✅ | Site do cliente e painel lado a lado | [roteiro §1](../apresentacao/roteiro.md) |
 | 6. Comunicação frontend ↔ backend | ✅ | `/api/busca` e `/docs` do backend | [roteiro §1](../apresentacao/roteiro.md) |
 | 7. Comunicação backend ↔ serviços | ✅ | `lsof` nas portas, `curl` direto num serviço, `/docs` do serviço | [roteiro §1](../apresentacao/roteiro.md) |
@@ -178,4 +178,4 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 
 ## O que falta
 
-1. **Dividir o roteiro e os slides entre os integrantes**: todos precisam participar.
+Só a apresentação em si, no dia: cada integrante ensaia a sua parte ([roteiro, divisão da apresentação](../apresentacao/roteiro.md#divisão-da-apresentação)).

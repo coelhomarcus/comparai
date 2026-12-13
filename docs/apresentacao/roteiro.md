@@ -4,6 +4,21 @@ Cobre todos os itens obrigatórios da seção 12 do enunciado. Tempo estimado: 1
 
 O sistema tem duas interfaces: o **site do cliente** (o que o comprador vê) e o **painel de controle** (onde ligamos as falhas e acompanhamos timeout, retry e circuit breaker). Na apresentação as duas ficam lado a lado: as ações de busca acontecem no site do cliente, e as falhas são ligadas e observadas no painel.
 
+## Divisão da apresentação
+
+O enunciado (seção 12) exige que todos os integrantes participem. Quem apresenta cada parte também está nas notas de cada slide de [apresentacao.pptx](../entregaveis/apresentacao.pptx).
+
+Tabela: Quem apresenta cada parte
+
+| Parte | Slides | Quem apresenta |
+|---|---|---|
+| Introdução: o grupo, o roteiro e a proposta do Comparaí | 1 a 3 | Vitória Leda Nogueira |
+| Arquitetura, comunicação REST/JSON, tolerância a falhas, circuit breaker e simulação de falhas | 4 a 8 | Igor Santos Souza Correa |
+| Visão dos experimentos e experimentos 1 a 3 | 9 a 12 | Lucas Barros Mota |
+| Experimentos 4 a 6 | 13 a 15 | Luis Otavio de Siqueira Pimentel |
+| Demonstração ao vivo: seções 1 a 7 deste roteiro (itens 5 a 13) | 16 | Marcus Vinicius Rangel Coelho |
+| Conclusão e perguntas | 17 e 18 | Luis Otavio de Siqueira Pimentel |
+
 ## Antes de começar
 
 1. Terminal 1: `.venv/bin/python start.py` (sem internet na sala: `start.py --fonte snapshot`).
