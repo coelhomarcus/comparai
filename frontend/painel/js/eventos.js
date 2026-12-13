@@ -1,7 +1,7 @@
 // Registro de chamadas: espelho do log de falhas do backend (/api/admin/eventos).
 // Também avisa o painel sobre a busca mais recente feita por qualquer cliente.
 
-import { el, tempo } from "/comum/formato.js";
+import { el, hora, tempo } from "/comum/formato.js";
 import { MODOS, admin } from "./api.js";
 
 const lista = document.getElementById("eventos");
@@ -55,7 +55,7 @@ function descrever(e) {
 
 function linha(e) {
   const [classe, ...conteudo] = descrever(e);
-  return el("li", { class: `evento ev-${classe}` }, el("time", {}, e.data_hora.slice(11, 19)), ...conteudo);
+  return el("li", { class: `evento ev-${classe}` }, el("time", {}, hora(e.data_hora)), ...conteudo);
 }
 
 function visivel(e) {

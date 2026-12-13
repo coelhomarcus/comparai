@@ -56,7 +56,7 @@ class Aggregator:
                 r.origem = antigo.origem
                 r.fallback = {
                     "origem": "cache_backend",
-                    "salvo_em": datetime.fromtimestamp(quando).isoformat(timespec="seconds"),
+                    "salvo_em": datetime.fromtimestamp(quando).astimezone().isoformat(timespec="seconds"),
                     "idade_s": round(time.time() - quando),
                 }
                 self.eventos.registrar(
@@ -84,7 +84,7 @@ class Aggregator:
         return {
             "id_requisicao": id_requisicao,
             "termo": termo,
-            "data_hora": datetime.now().isoformat(timespec="seconds"),
+            "data_hora": datetime.now().astimezone().isoformat(timespec="seconds"),
             "tempo_total_ms": round(tempo_total, 1),
             "resumo": {
                 "servicos_consultados": len(resultados),

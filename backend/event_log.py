@@ -36,7 +36,7 @@ class EventLog:
     def registrar(self, tipo: str, servico: str | None, **dados: Any) -> dict[str, Any]:
         evento = {
             "seq": next(self._seq),
-            "data_hora": datetime.now().isoformat(timespec="milliseconds"),
+            "data_hora": datetime.now().astimezone().isoformat(timespec="milliseconds"),
             "tipo": tipo,
             "servico": servico,
             **dados,

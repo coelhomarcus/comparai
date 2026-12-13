@@ -179,7 +179,7 @@ Tabela: Rotas da API administrativa do backend
 Exemplos de eventos do registro, também gravados em `logs/eventos.jsonl`:
 
 ```json
-{"seq": 812, "data_hora": "2026-12-07T15:32:40.517", "tipo": "chamada", "servico": "carrefour", "tentativa": 1,
+{"seq": 812, "data_hora": "2026-12-07T15:32:40.517-03:00", "tipo": "chamada", "servico": "carrefour", "tentativa": 1,
  "resultado": "erro_http", "tempo_ms": 17.2, "http_status": 503, "circuito": "fechado", "disponivel": false}
 {"seq": 813, "tipo": "retry", "servico": "carrefour", "proxima_tentativa": 2, "espera_ms": 221}
 {"seq": 820, "tipo": "circuito", "servico": "carrefour", "de": "fechado", "para": "aberto", "motivo": "3 falhas seguidas"}
