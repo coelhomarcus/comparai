@@ -17,7 +17,7 @@ Tabela: Quem apresenta cada parte
 | Visão dos experimentos e experimentos 1 a 3 | 9 a 12 | Lucas Barros Mota |
 | Experimentos 4 a 6 | 13 a 15 | Luis Otavio de Siqueira Pimentel |
 | Demonstração ao vivo: seções 1 a 7 deste roteiro (itens 5 a 13) | 16 | Marcus Vinicius Rangel Coelho |
-| Conclusão e perguntas | 17 e 18 | Luis Otavio de Siqueira Pimentel |
+| Conclusão e perguntas | 17 e 18 | Marcus Vinicius Rangel Coelho |
 
 ## Antes de começar
 

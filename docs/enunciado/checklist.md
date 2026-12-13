@@ -165,7 +165,7 @@ Todos rodam com `python -m experiments`, que sobe o sistema, executa e grava CSV
 
 | Item obrigatório | Status | Como vamos mostrar | Onde no roteiro |
 |---|---|---|---|
-| Todos os integrantes participam | ✅ dividido · ⏳ | Cada um tem sua parte: Vitória (introdução, slides 1 a 3), Igor (arquitetura e tolerância a falhas, 4 a 8), Lucas (experimentos 1 a 3, 9 a 12), Luis (experimentos 4 a 6 e conclusão, 13 a 15, 17 e 18) e Marcus (demonstração ao vivo, slide 16 e roteiro §1 a §7) | [roteiro, divisão da apresentação](../apresentacao/roteiro.md#divisão-da-apresentação) |
+| Todos os integrantes participam | ✅ dividido · ⏳ | Cada um tem sua parte: Vitória (introdução, slides 1 a 3), Igor (arquitetura e tolerância a falhas, 4 a 8), Lucas (experimentos 1 a 3, 9 a 12), Luis (experimentos 4 a 6, 13 a 15) e Marcus (demonstração ao vivo e conclusão, slides 16 a 18 e roteiro §1 a §7) | [roteiro, divisão da apresentação](../apresentacao/roteiro.md#divisão-da-apresentação) |
 | 5. Interface Web em funcionamento | ✅ | Site do cliente e painel lado a lado | [roteiro §1](../apresentacao/roteiro.md) |
 | 6. Comunicação frontend ↔ backend | ✅ | `/api/busca` e `/docs` do backend | [roteiro §1](../apresentacao/roteiro.md) |
 | 7. Comunicação backend ↔ serviços | ✅ | `lsof` nas portas, `curl` direto num serviço, `/docs` do serviço | [roteiro §1](../apresentacao/roteiro.md) |
